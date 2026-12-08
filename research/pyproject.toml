@@ -1,0 +1,28 @@
+# Purpose: Defines package metadata, dependencies, the command-line entry point and test settings.
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "marketmind-forecasting-2026"
+version = "0.1.0"
+description = "Forecasting, staking and calibration system for the 2026 MarketMind Challenge."
+requires-python = ">=3.11"
+dependencies = ["PyYAML>=6,<7"]
+
+[project.optional-dependencies]
+analysis = ["numpy>=1.26", "pandas>=2.1", "scipy>=1.11", "matplotlib>=3.8", "jupyter>=1", "ipykernel>=6", "pypdf>=6,<7"]
+dev = ["pytest>=8", "numpy>=1.26", "pandas>=2.1", "scipy>=1.11", "matplotlib>=3.8", "jupyter>=1", "ipykernel>=6", "pypdf>=6,<7"]
+
+document = ["pypdf>=6,<7"]
+
+[project.scripts]
+marketmind = "marketmind.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

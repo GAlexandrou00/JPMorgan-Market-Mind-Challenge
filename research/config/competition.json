@@ -1,0 +1,41 @@
+{
+  "competition": {
+    "name": "MarketMind Challenge",
+    "year": 2026
+  },
+  "provenance": {
+    "source": "docs/execution_brief.md",
+    "status": "User-supplied competition transcription; not independently verified"
+  },
+  "rounds": {
+    "total": 6,
+    "questions_per_round": 10,
+    "starting_coins_per_round": 10000,
+    "minimum_answers_for_next_balance": 1,
+    "fresh_allocation_each_round": true
+  },
+  "staking": {
+    "min_stake_per_trade": 250,
+    "max_stake_per_trade": 2500,
+    "unallocated_coins_lost": true,
+    "trades_removable_after_placement": false,
+    "forecasts_editable_before_round_lock": true,
+    "stakes_editable_before_round_lock": true
+  },
+  "points": {
+    "points_per_answer": 2,
+    "round_points_cap": 40,
+    "bonuses_per_round": 4
+  },
+  "confidence": {
+    "minimum": 0,
+    "maximum": 100,
+    "scoring_role_confirmed": false
+  },
+  "known_unknowns": [
+    "Exact scoring significance, if any, of the confidence slider.",
+    "Exact conditions required to earn each bonus.",
+    "Whether displayed payout values scale strictly proportionally with stake.",
+    "Whether displayed payout amounts represent gross return including stake or profit excluding stake."
+  ]
+}

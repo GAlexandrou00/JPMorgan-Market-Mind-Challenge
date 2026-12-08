@@ -1,0 +1,462 @@
+{
+  "round": 1,
+  "question_id": "Q01",
+  "method": "I anchored the headline CPI forecast on the matched annual nowcast and scored a discrete distribution around it. Wider and shifted laws test the uncertainty. The available evidence did not establish a matched-horizon forecast-error calibration.",
+  "versions": {
+    "desktop_20261007_v1": {
+      "format": "frozen_law",
+      "input": {
+        "schema_version": 1,
+        "question_id": "Q01",
+        "answer": "3.6",
+        "unit": "percentage_points",
+        "forecast_decimal_places": 1,
+        "data_cutoff": "2026-10-07T17:56:00Z",
+        "data_cutoff_basis": "Original research cutoff",
+        "method": "Deterministic frozen research probability-law scoring; no refit, live data update or calibration claim",
+        "source_proposal_sha256": "45079547f268003bf0a30095d89993f596284ce32c7eabb1a5d2925a5e87ab53",
+        "law": {
+          "type": "discrete",
+          "nodes": [
+            {
+              "value": "3.0",
+              "weight": ".01"
+            },
+            {
+              "value": "3.2",
+              "weight": ".02"
+            },
+            {
+              "value": "3.3",
+              "weight": ".02"
+            },
+            {
+              "value": "3.4",
+              "weight": ".10"
+            },
+            {
+              "value": "3.5",
+              "weight": ".20"
+            },
+            {
+              "value": "3.6",
+              "weight": ".30"
+            },
+            {
+              "value": "3.7",
+              "weight": ".20"
+            },
+            {
+              "value": "3.8",
+              "weight": ".10"
+            },
+            {
+              "value": "3.9",
+              "weight": ".02"
+            },
+            {
+              "value": "4.0",
+              "weight": ".02"
+            },
+            {
+              "value": "4.2",
+              "weight": ".01"
+            }
+          ]
+        },
+        "expected_probabilities": {
+          "bullseye": "0.70",
+          "partial_only": "0.20",
+          "miss": "0.10"
+        },
+        "stress_cases": [
+          {
+            "name": "0:base_judgment",
+            "method": "RECALCULATED_FROZEN_STRESS_LAW",
+            "law": {
+              "type": "discrete",
+              "nodes": [
+                {
+                  "value": "3.0",
+                  "weight": ".01"
+                },
+                {
+                  "value": "3.2",
+                  "weight": ".02"
+                },
+                {
+                  "value": "3.3",
+                  "weight": ".02"
+                },
+                {
+                  "value": "3.4",
+                  "weight": ".10"
+                },
+                {
+                  "value": "3.5",
+                  "weight": ".20"
+                },
+                {
+                  "value": "3.6",
+                  "weight": ".30"
+                },
+                {
+                  "value": "3.7",
+                  "weight": ".20"
+                },
+                {
+                  "value": "3.8",
+                  "weight": ".10"
+                },
+                {
+                  "value": "3.9",
+                  "weight": ".02"
+                },
+                {
+                  "value": "4.0",
+                  "weight": ".02"
+                },
+                {
+                  "value": "4.2",
+                  "weight": ".01"
+                }
+              ]
+            }
+          },
+          {
+            "name": "0:wide_stress",
+            "method": "RECALCULATED_FROZEN_STRESS_LAW",
+            "law": {
+              "type": "discrete",
+              "nodes": [
+                {
+                  "value": "3.0",
+                  "weight": ".025"
+                },
+                {
+                  "value": "3.2",
+                  "weight": ".05"
+                },
+                {
+                  "value": "3.3",
+                  "weight": ".05"
+                },
+                {
+                  "value": "3.4",
+                  "weight": ".125"
+                },
+                {
+                  "value": "3.5",
+                  "weight": ".15"
+                },
+                {
+                  "value": "3.6",
+                  "weight": ".20"
+                },
+                {
+                  "value": "3.7",
+                  "weight": ".15"
+                },
+                {
+                  "value": "3.8",
+                  "weight": ".125"
+                },
+                {
+                  "value": "3.9",
+                  "weight": ".05"
+                },
+                {
+                  "value": "4.0",
+                  "weight": ".05"
+                },
+                {
+                  "value": "4.2",
+                  "weight": ".025"
+                }
+              ]
+            }
+          },
+          {
+            "name": "0:narrow_sensitivity",
+            "method": "RECALCULATED_FROZEN_STRESS_LAW",
+            "law": {
+              "type": "discrete",
+              "nodes": [
+                {
+                  "value": "3.0",
+                  "weight": ".005"
+                },
+                {
+                  "value": "3.2",
+                  "weight": ".01"
+                },
+                {
+                  "value": "3.3",
+                  "weight": ".01"
+                },
+                {
+                  "value": "3.4",
+                  "weight": ".05"
+                },
+                {
+                  "value": "3.5",
+                  "weight": ".25"
+                },
+                {
+                  "value": "3.6",
+                  "weight": ".35"
+                },
+                {
+                  "value": "3.7",
+                  "weight": ".25"
+                },
+                {
+                  "value": "3.8",
+                  "weight": ".05"
+                },
+                {
+                  "value": "3.9",
+                  "weight": ".01"
+                },
+                {
+                  "value": "4.0",
+                  "weight": ".01"
+                },
+                {
+                  "value": "4.2",
+                  "weight": ".005"
+                }
+              ]
+            }
+          },
+          {
+            "name": "0:center_down_0.1",
+            "method": "RECALCULATED_FROZEN_STRESS_LAW",
+            "law": {
+              "type": "discrete",
+              "nodes": [
+                {
+                  "value": "2.9",
+                  "weight": ".01"
+                },
+                {
+                  "value": "3.1",
+                  "weight": ".02"
+                },
+                {
+                  "value": "3.2",
+                  "weight": ".02"
+                },
+                {
+                  "value": "3.3",
+                  "weight": ".10"
+                },
+                {
+                  "value": "3.4",
+                  "weight": ".20"
+                },
+                {
+                  "value": "3.5",
+                  "weight": ".30"
+                },
+                {
+                  "value": "3.6",
+                  "weight": ".20"
+                },
+                {
+                  "value": "3.7",
+                  "weight": ".10"
+                },
+                {
+                  "value": "3.8",
+                  "weight": ".02"
+                },
+                {
+                  "value": "3.9",
+                  "weight": ".02"
+                },
+                {
+                  "value": "4.1",
+                  "weight": ".01"
+                }
+              ]
+            }
+          },
+          {
+            "name": "0:center_up_0.1",
+            "method": "RECALCULATED_FROZEN_STRESS_LAW",
+            "law": {
+              "type": "discrete",
+              "nodes": [
+                {
+                  "value": "3.1",
+                  "weight": ".01"
+                },
+                {
+                  "value": "3.3",
+                  "weight": ".02"
+                },
+                {
+                  "value": "3.4",
+                  "weight": ".02"
+                },
+                {
+                  "value": "3.5",
+                  "weight": ".10"
+                },
+                {
+                  "value": "3.6",
+                  "weight": ".20"
+                },
+                {
+                  "value": "3.7",
+                  "weight": ".30"
+                },
+                {
+                  "value": "3.8",
+                  "weight": ".20"
+                },
+                {
+                  "value": "3.9",
+                  "weight": ".10"
+                },
+                {
+                  "value": "4.0",
+                  "weight": ".02"
+                },
+                {
+                  "value": "4.1",
+                  "weight": ".02"
+                },
+                {
+                  "value": "4.3",
+                  "weight": ".01"
+                }
+              ]
+            }
+          },
+          {
+            "name": "wide_center_-.1",
+            "method": "RECALCULATED_FROZEN_STRESS_LAW",
+            "law": {
+              "type": "discrete",
+              "nodes": [
+                {
+                  "value": "2.9",
+                  "weight": ".025"
+                },
+                {
+                  "value": "3.1",
+                  "weight": ".05"
+                },
+                {
+                  "value": "3.2",
+                  "weight": ".05"
+                },
+                {
+                  "value": "3.3",
+                  "weight": ".125"
+                },
+                {
+                  "value": "3.4",
+                  "weight": ".15"
+                },
+                {
+                  "value": "3.5",
+                  "weight": ".20"
+                },
+                {
+                  "value": "3.6",
+                  "weight": ".15"
+                },
+                {
+                  "value": "3.7",
+                  "weight": ".125"
+                },
+                {
+                  "value": "3.8",
+                  "weight": ".05"
+                },
+                {
+                  "value": "3.9",
+                  "weight": ".05"
+                },
+                {
+                  "value": "4.1",
+                  "weight": ".025"
+                }
+              ]
+            }
+          },
+          {
+            "name": "wide_center_.1",
+            "method": "RECALCULATED_FROZEN_STRESS_LAW",
+            "law": {
+              "type": "discrete",
+              "nodes": [
+                {
+                  "value": "3.1",
+                  "weight": ".025"
+                },
+                {
+                  "value": "3.3",
+                  "weight": ".05"
+                },
+                {
+                  "value": "3.4",
+                  "weight": ".05"
+                },
+                {
+                  "value": "3.5",
+                  "weight": ".125"
+                },
+                {
+                  "value": "3.6",
+                  "weight": ".15"
+                },
+                {
+                  "value": "3.7",
+                  "weight": ".20"
+                },
+                {
+                  "value": "3.8",
+                  "weight": ".15"
+                },
+                {
+                  "value": "3.9",
+                  "weight": ".125"
+                },
+                {
+                  "value": "4.0",
+                  "weight": ".05"
+                },
+                {
+                  "value": "4.1",
+                  "weight": ".05"
+                },
+                {
+                  "value": "4.3",
+                  "weight": ".025"
+                }
+              ]
+            }
+          }
+        ],
+        "risk_warnings": [
+          "High probability uncertainty: Good current CPI anchor; no matched forecast-error calibration. Do not treat 70% as dependable.",
+          "Sensitivity ranges are not confidence intervals",
+          "Confidence slider is not an event probability",
+          "Payout accounting remains unconfirmed; observed scaling evidence is separate"
+        ],
+        "limitations": "low_to_moderate; no matched forecast residual archive"
+      },
+      "original_input_sha256": "4b4dba27408705ee7a0d9fa4102b602847cb696d6a2a72ae923cbbbdb19e02fd"
+    }
+  },
+  "source_calculations": {
+    "desktop_20261007_v1": {
+      "script": "source_models/desktop_20261007_v1/calculate.py",
+      "inputs": []
+    }
+  }
+}

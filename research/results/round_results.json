@@ -1,0 +1,85 @@
+[
+  {
+    "round": 1,
+    "entered": 10,
+    "skipped": 0,
+    "stake_coins": 10000,
+    "net_coins": 625,
+    "final_balance_coins": 10625,
+    "round_rank": 418,
+    "events": {
+      "bullseye": 3,
+      "partial_only": 2,
+      "miss": 5
+    }
+  },
+  {
+    "round": 2,
+    "entered": 10,
+    "skipped": 0,
+    "stake_coins": 10000,
+    "net_coins": 8501,
+    "final_balance_coins": 18501,
+    "round_rank": 60,
+    "events": {
+      "partial_only": 4,
+      "bullseye": 4,
+      "miss": 2
+    }
+  },
+  {
+    "round": 3,
+    "entered": 10,
+    "skipped": 0,
+    "stake_coins": 10000,
+    "net_coins": 3625,
+    "final_balance_coins": 13625,
+    "round_rank": 153,
+    "events": {
+      "miss": 7,
+      "bullseye": 2,
+      "partial_only": 1
+    }
+  },
+  {
+    "round": 4,
+    "entered": 5,
+    "skipped": 5,
+    "stake_coins": 10000,
+    "net_coins": 7420,
+    "final_balance_coins": 17420,
+    "round_rank": 4,
+    "events": {
+      "partial_only": 2,
+      "bullseye": 2,
+      "miss": 1
+    }
+  },
+  {
+    "round": 5,
+    "entered": 5,
+    "skipped": 5,
+    "stake_coins": 10000,
+    "net_coins": 7653,
+    "final_balance_coins": 17653,
+    "round_rank": 111,
+    "events": {
+      "miss": 1,
+      "bullseye": 2,
+      "partial_only": 2
+    }
+  },
+  {
+    "round": 6,
+    "entered": 5,
+    "skipped": 5,
+    "stake_coins": 10000,
+    "net_coins": 14625,
+    "final_balance_coins": 24625,
+    "round_rank": 7,
+    "events": {
+      "bullseye": 3,
+      "partial_only": 2
+    }
+  }
+]

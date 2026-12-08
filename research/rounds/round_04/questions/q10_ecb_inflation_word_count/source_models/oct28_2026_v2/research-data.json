@@ -1,0 +1,291 @@
+{
+  "step": "1",
+  "low": 0,
+  "high": 200,
+  "tail_right": 300,
+  "candidate_answers": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "52",
+    "53",
+    "54",
+    "55",
+    "56",
+    "57",
+    "58",
+    "59",
+    "60",
+    "61",
+    "62",
+    "63",
+    "64",
+    "65",
+    "66",
+    "67",
+    "68",
+    "69",
+    "70",
+    "71",
+    "72",
+    "73",
+    "74",
+    "75",
+    "76",
+    "77",
+    "78",
+    "79",
+    "80",
+    "81",
+    "82",
+    "83",
+    "84",
+    "85",
+    "86",
+    "87",
+    "88",
+    "89",
+    "90",
+    "91",
+    "92",
+    "93",
+    "94",
+    "95",
+    "96",
+    "97",
+    "98",
+    "99",
+    "100"
+  ],
+  "observations": {
+    "statement_counts": [
+      {
+        "date": "250130",
+        "count_heading_included": 36,
+        "count_heading_excluded": 35,
+        "words": 1485,
+        "projection": false,
+        "source": "ecb_250130.raw"
+      },
+      {
+        "date": "250417",
+        "count_heading_included": 34,
+        "count_heading_excluded": 33,
+        "words": 1547,
+        "projection": false,
+        "source": "ecb_250417.raw"
+      },
+      {
+        "date": "250724",
+        "count_heading_included": 25,
+        "count_heading_excluded": 24,
+        "words": 1312,
+        "projection": false,
+        "source": "ecb_250724.raw"
+      },
+      {
+        "date": "251030",
+        "count_heading_included": 26,
+        "count_heading_excluded": 25,
+        "words": 1523,
+        "projection": false,
+        "source": "ecb_251030.raw"
+      },
+      {
+        "date": "260205",
+        "count_heading_included": 26,
+        "count_heading_excluded": 25,
+        "words": 1356,
+        "projection": false,
+        "source": "ecb_260205.raw"
+      },
+      {
+        "date": "260319",
+        "count_heading_included": 40,
+        "count_heading_excluded": 39,
+        "words": 1824,
+        "projection": true,
+        "source": "ecb_260319.raw"
+      },
+      {
+        "date": "260430",
+        "count_heading_included": 35,
+        "count_heading_excluded": 34,
+        "words": 1660,
+        "projection": false,
+        "source": "ecb_260430.raw"
+      },
+      {
+        "date": "260611",
+        "count_heading_included": 37,
+        "count_heading_excluded": 36,
+        "words": 1909,
+        "projection": true,
+        "source": "ecb_260611.raw"
+      },
+      {
+        "date": "260723",
+        "count_heading_included": 28,
+        "count_heading_excluded": 27,
+        "words": 1545,
+        "projection": false,
+        "source": "ecb_260723.raw"
+      },
+      {
+        "date": "260910",
+        "count_heading_included": 37,
+        "count_heading_excluded": 36,
+        "words": 1783,
+        "projection": true,
+        "source": "ecb_260910.raw"
+      }
+    ],
+    "recent_nonprojection_dates": [
+      "260430",
+      "260723"
+    ],
+    "september_policy": "Official Sept10 statement raised rates25bp, headline2026 projection3.0%,2027 2.5%; energy and second-round uncertainty.",
+    "external_forecast_context": "MUFG primary analyst preview27Oct expects pause2.50%,December~20bp priced, further50bp eventual tightening; source web-extraction available, direct HTML403. It forecasts policy, not token count."
+  },
+  "central": [
+    {
+      "weight": 0.7,
+      "mean": "recent_nonprojection_mean",
+      "sd": 4.5,
+      "name": "Ordinary nonprojection October statement"
+    },
+    {
+      "weight": 0.2,
+      "mean": 36,
+      "sd": 5,
+      "name": "More extensive energy/inflation explanation"
+    },
+    {
+      "weight": 0.1,
+      "mean": 26,
+      "sd": 4,
+      "name": "Compact statement or less repetition"
+    }
+  ],
+  "stress": {
+    "compact_nonprojection": [
+      {
+        "weight": 0.8,
+        "mean": 28,
+        "sd": 4.5
+      },
+      {
+        "weight": 0.2,
+        "mean": 35,
+        "sd": 5
+      }
+    ],
+    "extended_inflation_focus": [
+      {
+        "weight": 0.8,
+        "mean": 37,
+        "sd": 5
+      },
+      {
+        "weight": 0.2,
+        "mean": 30,
+        "sd": 5
+      }
+    ],
+    "editing_dispersion": [
+      {
+        "weight": 1,
+        "mean": "recent_nonprojection_mean",
+        "sd": 7
+      }
+    ],
+    "exclude_inflation_heading": [
+      {
+        "weight": 0.7,
+        "mean": "recent_nonprojection_mean_minus_one",
+        "sd": 4.5
+      },
+      {
+        "weight": 0.2,
+        "mean": 35,
+        "sd": 5
+      },
+      {
+        "weight": 0.1,
+        "mean": 25,
+        "sd": 4
+      }
+    ]
+  },
+  "bands": [
+    ".9",
+    "3"
+  ],
+  "payouts": [
+    3000,
+    2000,
+    0
+  ],
+  "assumptions": {
+    "probability_status": "Judgmental predictive laws anchored in matched records; no out-of-sample calibration established. Numerical reproduction is not calibration.",
+    "confidence_mapping": "P(bullseye)+P(partial-only), integer percentage rounding half-up; official confidence effect UNKNOWN.",
+    "payout_assumption": "Numeric displayed tier returns only; any gross/proportional return assumption is conditional on docs/round4_intake_20261023/payout-audit.json, not universally verified.",
+    "void_probability": 0,
+    "publication_assumption": "Central/stress laws conditional on normal publication/auction. No empirically defensible void estimate; 0 is a planning assumption, not verified impossibility.",
+    "moment_limitation": "Extreme tail buckets preserve all candidate scoring classifications; moments treating bucket labels as actual tail values are approximate.",
+    "parameter_basis": "10 exact statements counted excluding Q&A,7 nonprojection. Latest energy-shock nonprojection April35 andJuly28 average31.5; nonprojection2025-26 SD4.79. Ordinary scale4.5 similar to empirical spread, plus explicit compact/extended paths.70/20/10 weights are editorial judgments, not calibrated frequencies. Projection statements40/37/37 remain context, not silently pooled with October.",
+    "tail_convention": "Nonnegative rounded integer mixture, latent negatives clamped0. Grid0..200 and>200.5 bucket300, uniformly miss for candidates0..100. All case-insensitive standalone inflation tokens included, including section heading; inflationary excluded.",
+    "source_gaps": "Heading inclusion and corrections not explicitly resolved. Heading-exclusion alternate shifts law by1. No token-count consensus or market-implied token forecast; policy forecasts only contextual. New paragraph structure and macro commentary can move count substantially."
+  },
+  "question_id": "Q10",
+  "information_cutoff": "2026-10-28T20:53:00+00:00"
+}

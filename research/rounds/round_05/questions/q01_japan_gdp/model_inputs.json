@@ -1,0 +1,1973 @@
+{
+  "round": 5,
+  "question_id": "Q01",
+  "method": "I anchored annualised GDP growth on the exact-quarter preview and used a Student-t law. Its scale was informed by a tiny set of releases, not matched forecast errors. Two clean residuals were insufficient to estimate bias or tails.",
+  "versions": {
+    "nov04_2026_v1": {
+      "format": "registered_law",
+      "law": {
+        "kind": "reported_v1",
+        "latent": {
+          "kind": "student_mixture_v1",
+          "locations": [
+            0.08
+          ],
+          "scales": [
+            1.4826
+          ],
+          "dfs": [
+            5.0
+          ],
+          "weights": [
+            1.0
+          ],
+          "support": [
+            null,
+            null
+          ],
+          "support_mode": "CONDITION",
+          "transform": "IDENTITY",
+          "recipe": {}
+        },
+        "quantum": "0.1",
+        "reporting_kind": "ROUND",
+        "tie_rule": "HALF_UP",
+        "negative_value_rule": "SYMMETRIC"
+      },
+      "payoff": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "0.57",
+        "partial_tolerance": "1",
+        "bullseye_payout_at_reference_stake": 2500,
+        "partial_payout_at_reference_stake": 1750,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": true,
+        "scaling_rule": "proportional",
+        "scaling_confirmation_source": "CONDITIONAL planning: observed historical gross proportional case, not universal Round5 evidence",
+        "payout_semantics": "gross",
+        "semantics_confirmation_source": "CONDITIONAL historical-case planning only"
+      },
+      "answers": [
+        "-8.0",
+        "-7.9",
+        "-7.8",
+        "-7.7",
+        "-7.6",
+        "-7.5",
+        "-7.4",
+        "-7.3",
+        "-7.2",
+        "-7.1",
+        "-7.0",
+        "-6.9",
+        "-6.8",
+        "-6.7",
+        "-6.6",
+        "-6.5",
+        "-6.4",
+        "-6.3",
+        "-6.2",
+        "-6.1",
+        "-6.0",
+        "-5.9",
+        "-5.8",
+        "-5.7",
+        "-5.6",
+        "-5.5",
+        "-5.4",
+        "-5.3",
+        "-5.2",
+        "-5.1",
+        "-5.0",
+        "-4.9",
+        "-4.8",
+        "-4.7",
+        "-4.6",
+        "-4.5",
+        "-4.4",
+        "-4.3",
+        "-4.2",
+        "-4.1",
+        "-4.0",
+        "-3.9",
+        "-3.8",
+        "-3.7",
+        "-3.6",
+        "-3.5",
+        "-3.4",
+        "-3.3",
+        "-3.2",
+        "-3.1",
+        "-3.0",
+        "-2.9",
+        "-2.8",
+        "-2.7",
+        "-2.6",
+        "-2.5",
+        "-2.4",
+        "-2.3",
+        "-2.2",
+        "-2.1",
+        "-2.0",
+        "-1.9",
+        "-1.8",
+        "-1.7",
+        "-1.6",
+        "-1.5",
+        "-1.4",
+        "-1.3",
+        "-1.2",
+        "-1.1",
+        "-1.0",
+        "-0.9",
+        "-0.8",
+        "-0.7",
+        "-0.6",
+        "-0.5",
+        "-0.4",
+        "-0.3",
+        "-0.2",
+        "-0.1",
+        "0.0",
+        "0.1",
+        "0.2",
+        "0.3",
+        "0.4",
+        "0.5",
+        "0.6",
+        "0.7",
+        "0.8",
+        "0.9",
+        "1.0",
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4",
+        "1.5",
+        "1.6",
+        "1.7",
+        "1.8",
+        "1.9",
+        "2.0",
+        "2.1",
+        "2.2",
+        "2.3",
+        "2.4",
+        "2.5",
+        "2.6",
+        "2.7",
+        "2.8",
+        "2.9",
+        "3.0",
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "3.5",
+        "3.6",
+        "3.7",
+        "3.8",
+        "3.9",
+        "4.0",
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4",
+        "4.5",
+        "4.6",
+        "4.7",
+        "4.8",
+        "4.9",
+        "5.0",
+        "5.1",
+        "5.2",
+        "5.3",
+        "5.4",
+        "5.5",
+        "5.6",
+        "5.7",
+        "5.8",
+        "5.9",
+        "6.0",
+        "6.1",
+        "6.2",
+        "6.3",
+        "6.4",
+        "6.5",
+        "6.6",
+        "6.7",
+        "6.8",
+        "6.9",
+        "7.0",
+        "7.1",
+        "7.2",
+        "7.3",
+        "7.4",
+        "7.5",
+        "7.6",
+        "7.7",
+        "7.8",
+        "7.9",
+        "8.0"
+      ],
+      "answer_domain": {
+        "minimum": "-8",
+        "maximum": "8",
+        "quantum": "0.1"
+      },
+      "decimal_places": 1,
+      "dataset": {
+        "rows": []
+      },
+      "model_spec": {},
+      "parameter_basis": [
+        {
+          "parameter_id": "location",
+          "scope_model_hash": "3d6fb770f804dbace3bc92c32da73488ed4251d18a98e35bf5214e1d325aa5fd",
+          "value_or_distribution_ref": ".08",
+          "units": "percentage_points",
+          "role": "predictive_prior",
+          "basis": "JUDGMENT",
+          "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+          "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+        },
+        {
+          "parameter_id": "scale",
+          "scope_model_hash": "3d6fb770f804dbace3bc92c32da73488ed4251d18a98e35bf5214e1d325aa5fd",
+          "value_or_distribution_ref": "1.4826",
+          "units": "percentage_points",
+          "role": "predictive_prior",
+          "basis": "JUDGMENT",
+          "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+          "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+        },
+        {
+          "parameter_id": "df",
+          "scope_model_hash": "3d6fb770f804dbace3bc92c32da73488ed4251d18a98e35bf5214e1d325aa5fd",
+          "value_or_distribution_ref": 5,
+          "units": "percentage_points",
+          "role": "predictive_prior",
+          "basis": "JUDGMENT",
+          "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+          "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+        },
+        {
+          "parameter_id": "support",
+          "scope_model_hash": "3d6fb770f804dbace3bc92c32da73488ed4251d18a98e35bf5214e1d325aa5fd",
+          "value_or_distribution_ref": [
+            null,
+            null
+          ],
+          "units": "percentage_points",
+          "role": "predictive_prior",
+          "basis": "JUDGMENT",
+          "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+          "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+        }
+      ],
+      "limitations": [
+        "Native independent scientific reviewer tool isolation unavailable; source research and deterministic recipes continue.",
+        "Gross/proportional payout, cash forfeiture and inclusive absolute bands require explicit conditional planning.",
+        "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails."
+      ],
+      "answer": "0.1",
+      "data_cutoff": "2026-11-04T17:21:39.861101+00:00",
+      "publication": {
+        "void_probability": null,
+        "valid_resolution_probability": null,
+        "conditional_case": "GIVEN_VALID_RESOLUTION"
+      },
+      "fit": {
+        "law": {
+          "kind": "reported_v1",
+          "latent": {
+            "kind": "student_mixture_v1",
+            "locations": [
+              0.08
+            ],
+            "scales": [
+              1.4826
+            ],
+            "dfs": [
+              5.0
+            ],
+            "weights": [
+              1.0
+            ],
+            "support": [
+              null,
+              null
+            ],
+            "support_mode": "CONDITION",
+            "transform": "IDENTITY",
+            "recipe": {}
+          },
+          "quantum": "0.1",
+          "reporting_kind": "ROUND",
+          "tie_rule": "HALF_UP",
+          "negative_value_rule": "SYMMETRIC"
+        },
+        "recipe": {
+          "kind": "reported_v1",
+          "latent": {
+            "kind": "student_mixture_v1",
+            "locations": [
+              0.08
+            ],
+            "scales": [
+              1.4826
+            ],
+            "dfs": [
+              5.0
+            ],
+            "weights": [
+              1.0
+            ],
+            "support": [
+              null,
+              null
+            ],
+            "support_mode": "CONDITION",
+            "transform": "IDENTITY",
+            "recipe": {}
+          },
+          "quantum": "0.1",
+          "reporting_kind": "ROUND",
+          "tie_rule": "HALF_UP",
+          "negative_value_rule": "SYMMETRIC"
+        },
+        "parameters": {
+          "location": ".08",
+          "scale": "1.4826",
+          "df": 5,
+          "support": [
+            null,
+            null
+          ]
+        },
+        "parameter_basis": [
+          {
+            "parameter_id": "location",
+            "scope_model_hash": "3d6fb770f804dbace3bc92c32da73488ed4251d18a98e35bf5214e1d325aa5fd",
+            "value_or_distribution_ref": ".08",
+            "units": "percentage_points",
+            "role": "predictive_prior",
+            "basis": "JUDGMENT",
+            "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+            "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+          },
+          {
+            "parameter_id": "scale",
+            "scope_model_hash": "3d6fb770f804dbace3bc92c32da73488ed4251d18a98e35bf5214e1d325aa5fd",
+            "value_or_distribution_ref": "1.4826",
+            "units": "percentage_points",
+            "role": "predictive_prior",
+            "basis": "JUDGMENT",
+            "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+            "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+          },
+          {
+            "parameter_id": "df",
+            "scope_model_hash": "3d6fb770f804dbace3bc92c32da73488ed4251d18a98e35bf5214e1d325aa5fd",
+            "value_or_distribution_ref": 5,
+            "units": "percentage_points",
+            "role": "predictive_prior",
+            "basis": "JUDGMENT",
+            "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+            "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+          },
+          {
+            "parameter_id": "support",
+            "scope_model_hash": "3d6fb770f804dbace3bc92c32da73488ed4251d18a98e35bf5214e1d325aa5fd",
+            "value_or_distribution_ref": [
+              null,
+              null
+            ],
+            "units": "percentage_points",
+            "role": "predictive_prior",
+            "basis": "JUDGMENT",
+            "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+            "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+          }
+        ],
+        "diagnostics": {
+          "judgmental": true
+        },
+        "evidence_class": "JUDGMENTAL",
+        "fit_hash": "3d6fb770f804dbace3bc92c32da73488ed4251d18a98e35bf5214e1d325aa5fd"
+      },
+      "sensitivity_cases": {
+        "stresses/Q01_scale_0.5": {
+          "law": {
+            "kind": "reported_v1",
+            "latent": {
+              "kind": "student_mixture_v1",
+              "locations": [
+                0.08
+              ],
+              "scales": [
+                0.7413
+              ],
+              "dfs": [
+                5.0
+              ],
+              "weights": [
+                1.0
+              ],
+              "support": [
+                null,
+                null
+              ],
+              "support_mode": "CONDITION",
+              "transform": "IDENTITY",
+              "recipe": {}
+            },
+            "quantum": "0.1",
+            "reporting_kind": "ROUND",
+            "tie_rule": "HALF_UP",
+            "negative_value_rule": "SYMMETRIC"
+          },
+          "payoff": {
+            "reference_stake": 1000,
+            "bullseye_tolerance": "0.57",
+            "partial_tolerance": "1",
+            "bullseye_payout_at_reference_stake": 2500,
+            "partial_payout_at_reference_stake": 1750,
+            "miss_payout_at_reference_stake": 0,
+            "scaling_confirmed": true,
+            "scaling_rule": "proportional",
+            "scaling_confirmation_source": "CONDITIONAL planning: observed historical gross proportional case, not universal Round5 evidence",
+            "payout_semantics": "gross",
+            "semantics_confirmation_source": "CONDITIONAL historical-case planning only"
+          },
+          "answer": "0.1",
+          "probabilities": {
+            "bullseye": "0.5083549561848751",
+            "partial_only": "0.2756985847703899",
+            "miss": "0.215946459044735",
+            "void": "0"
+          },
+          "model_spec": {},
+          "parameter_basis": [
+            {
+              "parameter_id": "location",
+              "scope_model_hash": "9e0608de419a517d6006bcde4af8fdbf0801fee789297cd57b07866a7637df22",
+              "value_or_distribution_ref": ".08",
+              "units": "percentage_points",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "scale",
+              "scope_model_hash": "9e0608de419a517d6006bcde4af8fdbf0801fee789297cd57b07866a7637df22",
+              "value_or_distribution_ref": "0.7413",
+              "units": "percentage_points",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "df",
+              "scope_model_hash": "9e0608de419a517d6006bcde4af8fdbf0801fee789297cd57b07866a7637df22",
+              "value_or_distribution_ref": 5,
+              "units": "percentage_points",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "support",
+              "scope_model_hash": "9e0608de419a517d6006bcde4af8fdbf0801fee789297cd57b07866a7637df22",
+              "value_or_distribution_ref": [
+                null,
+                null
+              ],
+              "units": "percentage_points",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            }
+          ]
+        },
+        "stresses/Q01_scale_2": {
+          "law": {
+            "kind": "reported_v1",
+            "latent": {
+              "kind": "student_mixture_v1",
+              "locations": [
+                0.08
+              ],
+              "scales": [
+                2.9652
+              ],
+              "dfs": [
+                5.0
+              ],
+              "weights": [
+                1.0
+              ],
+              "support": [
+                null,
+                null
+              ],
+              "support_mode": "CONDITION",
+              "transform": "IDENTITY",
+              "recipe": {}
+            },
+            "quantum": "0.1",
+            "reporting_kind": "ROUND",
+            "tie_rule": "HALF_UP",
+            "negative_value_rule": "SYMMETRIC"
+          },
+          "payoff": {
+            "reference_stake": 1000,
+            "bullseye_tolerance": "0.57",
+            "partial_tolerance": "1",
+            "bullseye_payout_at_reference_stake": 2500,
+            "partial_payout_at_reference_stake": 1750,
+            "miss_payout_at_reference_stake": 0,
+            "scaling_confirmed": true,
+            "scaling_rule": "proportional",
+            "scaling_confirmation_source": "CONDITIONAL planning: observed historical gross proportional case, not universal Round5 evidence",
+            "payout_semantics": "gross",
+            "semantics_confirmation_source": "CONDITIONAL historical-case planning only"
+          },
+          "answer": "0.1",
+          "probabilities": {
+            "bullseye": "0.13985786723831795",
+            "partial_only": "0.12243359473333781",
+            "miss": "0.73770853802834424",
+            "void": "0"
+          },
+          "model_spec": {},
+          "parameter_basis": [
+            {
+              "parameter_id": "location",
+              "scope_model_hash": "2550fcfff2caab6497c78c9448e10a05bde4afc3d16fe38898e9e9cb5be5e1aa",
+              "value_or_distribution_ref": ".08",
+              "units": "percentage_points",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "scale",
+              "scope_model_hash": "2550fcfff2caab6497c78c9448e10a05bde4afc3d16fe38898e9e9cb5be5e1aa",
+              "value_or_distribution_ref": "2.9652",
+              "units": "percentage_points",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "df",
+              "scope_model_hash": "2550fcfff2caab6497c78c9448e10a05bde4afc3d16fe38898e9e9cb5be5e1aa",
+              "value_or_distribution_ref": 5,
+              "units": "percentage_points",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "support",
+              "scope_model_hash": "2550fcfff2caab6497c78c9448e10a05bde4afc3d16fe38898e9e9cb5be5e1aa",
+              "value_or_distribution_ref": [
+                null,
+                null
+              ],
+              "units": "percentage_points",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            }
+          ]
+        }
+      }
+    },
+    "nov04_2026_v2": {
+      "format": "registered_law",
+      "law": {
+        "kind": "reported_v1",
+        "latent": {
+          "kind": "student_mixture_v1",
+          "locations": [
+            0.08
+          ],
+          "scales": [
+            1.4826
+          ],
+          "dfs": [
+            5.0
+          ],
+          "weights": [
+            1.0
+          ],
+          "support": [
+            -100,
+            null
+          ],
+          "support_mode": "CONDITION",
+          "transform": "IDENTITY",
+          "recipe": {}
+        },
+        "quantum": "0.1",
+        "reporting_kind": "ROUND",
+        "tie_rule": "HALF_UP",
+        "negative_value_rule": "SYMMETRIC"
+      },
+      "payoff": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "0.57",
+        "partial_tolerance": "1",
+        "bullseye_payout_at_reference_stake": 2500,
+        "partial_payout_at_reference_stake": 1750,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": true,
+        "scaling_rule": "proportional",
+        "scaling_confirmation_source": "CONDITIONAL planning: observed historical gross proportional case, not universal Round5 evidence",
+        "payout_semantics": "gross",
+        "semantics_confirmation_source": "CONDITIONAL historical-case planning only"
+      },
+      "answers": [
+        "-8.0",
+        "-7.9",
+        "-7.8",
+        "-7.7",
+        "-7.6",
+        "-7.5",
+        "-7.4",
+        "-7.3",
+        "-7.2",
+        "-7.1",
+        "-7.0",
+        "-6.9",
+        "-6.8",
+        "-6.7",
+        "-6.6",
+        "-6.5",
+        "-6.4",
+        "-6.3",
+        "-6.2",
+        "-6.1",
+        "-6.0",
+        "-5.9",
+        "-5.8",
+        "-5.7",
+        "-5.6",
+        "-5.5",
+        "-5.4",
+        "-5.3",
+        "-5.2",
+        "-5.1",
+        "-5.0",
+        "-4.9",
+        "-4.8",
+        "-4.7",
+        "-4.6",
+        "-4.5",
+        "-4.4",
+        "-4.3",
+        "-4.2",
+        "-4.1",
+        "-4.0",
+        "-3.9",
+        "-3.8",
+        "-3.7",
+        "-3.6",
+        "-3.5",
+        "-3.4",
+        "-3.3",
+        "-3.2",
+        "-3.1",
+        "-3.0",
+        "-2.9",
+        "-2.8",
+        "-2.7",
+        "-2.6",
+        "-2.5",
+        "-2.4",
+        "-2.3",
+        "-2.2",
+        "-2.1",
+        "-2.0",
+        "-1.9",
+        "-1.8",
+        "-1.7",
+        "-1.6",
+        "-1.5",
+        "-1.4",
+        "-1.3",
+        "-1.2",
+        "-1.1",
+        "-1.0",
+        "-0.9",
+        "-0.8",
+        "-0.7",
+        "-0.6",
+        "-0.5",
+        "-0.4",
+        "-0.3",
+        "-0.2",
+        "-0.1",
+        "0.0",
+        "0.1",
+        "0.2",
+        "0.3",
+        "0.4",
+        "0.5",
+        "0.6",
+        "0.7",
+        "0.8",
+        "0.9",
+        "1.0",
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4",
+        "1.5",
+        "1.6",
+        "1.7",
+        "1.8",
+        "1.9",
+        "2.0",
+        "2.1",
+        "2.2",
+        "2.3",
+        "2.4",
+        "2.5",
+        "2.6",
+        "2.7",
+        "2.8",
+        "2.9",
+        "3.0",
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "3.5",
+        "3.6",
+        "3.7",
+        "3.8",
+        "3.9",
+        "4.0",
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4",
+        "4.5",
+        "4.6",
+        "4.7",
+        "4.8",
+        "4.9",
+        "5.0",
+        "5.1",
+        "5.2",
+        "5.3",
+        "5.4",
+        "5.5",
+        "5.6",
+        "5.7",
+        "5.8",
+        "5.9",
+        "6.0",
+        "6.1",
+        "6.2",
+        "6.3",
+        "6.4",
+        "6.5",
+        "6.6",
+        "6.7",
+        "6.8",
+        "6.9",
+        "7.0",
+        "7.1",
+        "7.2",
+        "7.3",
+        "7.4",
+        "7.5",
+        "7.6",
+        "7.7",
+        "7.8",
+        "7.9",
+        "8.0"
+      ],
+      "answer_domain": {
+        "minimum": "-8",
+        "maximum": "8",
+        "quantum": "0.1"
+      },
+      "decimal_places": 1,
+      "dataset": {
+        "rows": []
+      },
+      "model_spec": {},
+      "parameter_basis": [
+        {
+          "parameter_id": "location",
+          "scope_model_hash": "8742ca692d46274bf7f216b6c216948880dda235e7d617d3a40272936aabc21f",
+          "value_or_distribution_ref": ".08",
+          "units": "percentage_points",
+          "role": "predictive_prior",
+          "basis": "JUDGMENT",
+          "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+          "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+        },
+        {
+          "parameter_id": "scale",
+          "scope_model_hash": "8742ca692d46274bf7f216b6c216948880dda235e7d617d3a40272936aabc21f",
+          "value_or_distribution_ref": "1.4826",
+          "units": "percentage_points",
+          "role": "predictive_prior",
+          "basis": "JUDGMENT",
+          "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+          "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+        },
+        {
+          "parameter_id": "df",
+          "scope_model_hash": "8742ca692d46274bf7f216b6c216948880dda235e7d617d3a40272936aabc21f",
+          "value_or_distribution_ref": 5,
+          "units": "percentage_points",
+          "role": "predictive_prior",
+          "basis": "JUDGMENT",
+          "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+          "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+        },
+        {
+          "parameter_id": "support",
+          "scope_model_hash": "8742ca692d46274bf7f216b6c216948880dda235e7d617d3a40272936aabc21f",
+          "value_or_distribution_ref": [
+            -100,
+            null
+          ],
+          "units": "percentage_points",
+          "role": "predictive_prior",
+          "basis": "JUDGMENT",
+          "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+          "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+        }
+      ],
+      "limitations": [
+        "Native independent scientific reviewer tool isolation unavailable; source research and deterministic recipes continue.",
+        "Gross/proportional payout, cash forfeiture and inclusive absolute bands require explicit conditional planning.",
+        "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+        "HALF_UP is a conditional reporting convention, not newly verified publisher tie policy. Latent continuous laws have zero exact tie mass, so HALF_UP/HALF_EVEN/HALF_DOWN induce the identical reported law. Truncation is a separate structural stress. Reporting-rule VERIFIED inside this planning branch means the convention is fixed for the conditional calculation; original intake remains unconfirmed."
+      ],
+      "answer": "0.1",
+      "data_cutoff": "2026-11-04T17:21:39.861101+00:00",
+      "publication": {
+        "void_probability": null,
+        "valid_resolution_probability": null,
+        "conditional_case": "GIVEN_VALID_RESOLUTION"
+      },
+      "fit": {
+        "law": {
+          "kind": "reported_v1",
+          "latent": {
+            "kind": "student_mixture_v1",
+            "locations": [
+              0.08
+            ],
+            "scales": [
+              1.4826
+            ],
+            "dfs": [
+              5.0
+            ],
+            "weights": [
+              1.0
+            ],
+            "support": [
+              -100,
+              null
+            ],
+            "support_mode": "CONDITION",
+            "transform": "IDENTITY",
+            "recipe": {}
+          },
+          "quantum": "0.1",
+          "reporting_kind": "ROUND",
+          "tie_rule": "HALF_UP",
+          "negative_value_rule": "SYMMETRIC"
+        },
+        "recipe": {
+          "kind": "reported_v1",
+          "latent": {
+            "kind": "student_mixture_v1",
+            "locations": [
+              0.08
+            ],
+            "scales": [
+              1.4826
+            ],
+            "dfs": [
+              5.0
+            ],
+            "weights": [
+              1.0
+            ],
+            "support": [
+              -100,
+              null
+            ],
+            "support_mode": "CONDITION",
+            "transform": "IDENTITY",
+            "recipe": {}
+          },
+          "quantum": "0.1",
+          "reporting_kind": "ROUND",
+          "tie_rule": "HALF_UP",
+          "negative_value_rule": "SYMMETRIC"
+        },
+        "parameters": {
+          "location": ".08",
+          "scale": "1.4826",
+          "df": 5,
+          "support": [
+            -100,
+            null
+          ]
+        },
+        "parameter_basis": [
+          {
+            "parameter_id": "location",
+            "scope_model_hash": "8742ca692d46274bf7f216b6c216948880dda235e7d617d3a40272936aabc21f",
+            "value_or_distribution_ref": ".08",
+            "units": "percentage_points",
+            "role": "predictive_prior",
+            "basis": "JUDGMENT",
+            "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+            "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+          },
+          {
+            "parameter_id": "scale",
+            "scope_model_hash": "8742ca692d46274bf7f216b6c216948880dda235e7d617d3a40272936aabc21f",
+            "value_or_distribution_ref": "1.4826",
+            "units": "percentage_points",
+            "role": "predictive_prior",
+            "basis": "JUDGMENT",
+            "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+            "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+          },
+          {
+            "parameter_id": "df",
+            "scope_model_hash": "8742ca692d46274bf7f216b6c216948880dda235e7d617d3a40272936aabc21f",
+            "value_or_distribution_ref": 5,
+            "units": "percentage_points",
+            "role": "predictive_prior",
+            "basis": "JUDGMENT",
+            "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+            "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+          },
+          {
+            "parameter_id": "support",
+            "scope_model_hash": "8742ca692d46274bf7f216b6c216948880dda235e7d617d3a40272936aabc21f",
+            "value_or_distribution_ref": [
+              -100,
+              null
+            ],
+            "units": "percentage_points",
+            "role": "predictive_prior",
+            "basis": "JUDGMENT",
+            "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+            "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+          }
+        ],
+        "diagnostics": {
+          "judgmental": true
+        },
+        "evidence_class": "JUDGMENTAL",
+        "fit_hash": "8742ca692d46274bf7f216b6c216948880dda235e7d617d3a40272936aabc21f"
+      },
+      "sensitivity_cases": {
+        "stresses/Q01_reporting_truncate": {
+          "law": {
+            "kind": "reported_v1",
+            "latent": {
+              "kind": "student_mixture_v1",
+              "locations": [
+                0.08
+              ],
+              "scales": [
+                1.4826
+              ],
+              "dfs": [
+                5.0
+              ],
+              "weights": [
+                1.0
+              ],
+              "support": [
+                -100,
+                null
+              ],
+              "support_mode": "CONDITION",
+              "transform": "IDENTITY",
+              "recipe": {}
+            },
+            "quantum": "0.1",
+            "reporting_kind": "TRUNCATE",
+            "tie_rule": "HALF_UP",
+            "negative_value_rule": "SYMMETRIC"
+          },
+          "payoff": {
+            "reference_stake": 1000,
+            "bullseye_tolerance": "0.57",
+            "partial_tolerance": "1",
+            "bullseye_payout_at_reference_stake": 2500,
+            "partial_payout_at_reference_stake": 1750,
+            "miss_payout_at_reference_stake": 0,
+            "scaling_confirmed": true,
+            "scaling_rule": "proportional",
+            "scaling_confirmation_source": "CONDITIONAL planning: observed historical gross proportional case, not universal Round5 evidence",
+            "payout_semantics": "gross",
+            "semantics_confirmation_source": "CONDITIONAL historical-case planning only"
+          },
+          "answer": "0.1",
+          "probabilities": {
+            "bullseye": "0.29753657331391636",
+            "partial_only": "0.21093985971885814",
+            "miss": "0.4915235669672255",
+            "void": "0"
+          },
+          "model_spec": {},
+          "parameter_basis": [
+            {
+              "parameter_id": "location",
+              "scope_model_hash": "8742ca692d46274bf7f216b6c216948880dda235e7d617d3a40272936aabc21f",
+              "value_or_distribution_ref": ".08",
+              "units": "percentage_points",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "scale",
+              "scope_model_hash": "8742ca692d46274bf7f216b6c216948880dda235e7d617d3a40272936aabc21f",
+              "value_or_distribution_ref": "1.4826",
+              "units": "percentage_points",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "df",
+              "scope_model_hash": "8742ca692d46274bf7f216b6c216948880dda235e7d617d3a40272936aabc21f",
+              "value_or_distribution_ref": 5,
+              "units": "percentage_points",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "support",
+              "scope_model_hash": "8742ca692d46274bf7f216b6c216948880dda235e7d617d3a40272936aabc21f",
+              "value_or_distribution_ref": [
+                -100,
+                null
+              ],
+              "units": "percentage_points",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            }
+          ]
+        },
+        "stresses/Q01_scale_0.5": {
+          "law": {
+            "kind": "reported_v1",
+            "latent": {
+              "kind": "student_mixture_v1",
+              "locations": [
+                0.08
+              ],
+              "scales": [
+                0.7413
+              ],
+              "dfs": [
+                5.0
+              ],
+              "weights": [
+                1.0
+              ],
+              "support": [
+                -100,
+                null
+              ],
+              "support_mode": "CONDITION",
+              "transform": "IDENTITY",
+              "recipe": {}
+            },
+            "quantum": "0.1",
+            "reporting_kind": "ROUND",
+            "tie_rule": "HALF_UP",
+            "negative_value_rule": "SYMMETRIC"
+          },
+          "payoff": {
+            "reference_stake": 1000,
+            "bullseye_tolerance": "0.57",
+            "partial_tolerance": "1",
+            "bullseye_payout_at_reference_stake": 2500,
+            "partial_payout_at_reference_stake": 1750,
+            "miss_payout_at_reference_stake": 0,
+            "scaling_confirmed": true,
+            "scaling_rule": "proportional",
+            "scaling_confirmation_source": "CONDITIONAL planning: observed historical gross proportional case, not universal Round5 evidence",
+            "payout_semantics": "gross",
+            "semantics_confirmation_source": "CONDITIONAL historical-case planning only"
+          },
+          "answer": "0.1",
+          "probabilities": {
+            "bullseye": "0.5083549562923777",
+            "partial_only": "0.2756985848286924",
+            "miss": "0.2159464588789299",
+            "void": "0"
+          },
+          "model_spec": {},
+          "parameter_basis": [
+            {
+              "parameter_id": "location",
+              "scope_model_hash": "c3edca098702cb247994d9f2811a065961766fbfe311976528829d5389d5e033",
+              "value_or_distribution_ref": ".08",
+              "units": "percentage_points",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "scale",
+              "scope_model_hash": "c3edca098702cb247994d9f2811a065961766fbfe311976528829d5389d5e033",
+              "value_or_distribution_ref": "0.7413",
+              "units": "percentage_points",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "df",
+              "scope_model_hash": "c3edca098702cb247994d9f2811a065961766fbfe311976528829d5389d5e033",
+              "value_or_distribution_ref": 5,
+              "units": "percentage_points",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "support",
+              "scope_model_hash": "c3edca098702cb247994d9f2811a065961766fbfe311976528829d5389d5e033",
+              "value_or_distribution_ref": [
+                -100,
+                null
+              ],
+              "units": "percentage_points",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            }
+          ]
+        },
+        "stresses/Q01_scale_2": {
+          "law": {
+            "kind": "reported_v1",
+            "latent": {
+              "kind": "student_mixture_v1",
+              "locations": [
+                0.08
+              ],
+              "scales": [
+                2.9652
+              ],
+              "dfs": [
+                5.0
+              ],
+              "weights": [
+                1.0
+              ],
+              "support": [
+                -100,
+                null
+              ],
+              "support_mode": "CONDITION",
+              "transform": "IDENTITY",
+              "recipe": {}
+            },
+            "quantum": "0.1",
+            "reporting_kind": "ROUND",
+            "tie_rule": "HALF_UP",
+            "negative_value_rule": "SYMMETRIC"
+          },
+          "payoff": {
+            "reference_stake": 1000,
+            "bullseye_tolerance": "0.57",
+            "partial_tolerance": "1",
+            "bullseye_payout_at_reference_stake": 2500,
+            "partial_payout_at_reference_stake": 1750,
+            "miss_payout_at_reference_stake": 0,
+            "scaling_confirmed": true,
+            "scaling_rule": "proportional",
+            "scaling_confirmation_source": "CONDITIONAL planning: observed historical gross proportional case, not universal Round5 evidence",
+            "payout_semantics": "gross",
+            "semantics_confirmation_source": "CONDITIONAL historical-case planning only"
+          },
+          "answer": "0.1",
+          "probabilities": {
+            "bullseye": "0.13985789725884284",
+            "partial_only": "0.12243362101373851",
+            "miss": "0.73770848172741865",
+            "void": "0"
+          },
+          "model_spec": {},
+          "parameter_basis": [
+            {
+              "parameter_id": "location",
+              "scope_model_hash": "23f8a253c599a7537d3bd1cfe2fa24be06458c2b1899538111819ec6e1d9b8b1",
+              "value_or_distribution_ref": ".08",
+              "units": "percentage_points",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "scale",
+              "scope_model_hash": "23f8a253c599a7537d3bd1cfe2fa24be06458c2b1899538111819ec6e1d9b8b1",
+              "value_or_distribution_ref": "2.9652",
+              "units": "percentage_points",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "df",
+              "scope_model_hash": "23f8a253c599a7537d3bd1cfe2fa24be06458c2b1899538111819ec6e1d9b8b1",
+              "value_or_distribution_ref": 5,
+              "units": "percentage_points",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "support",
+              "scope_model_hash": "23f8a253c599a7537d3bd1cfe2fa24be06458c2b1899538111819ec6e1d9b8b1",
+              "value_or_distribution_ref": [
+                -100,
+                null
+              ],
+              "units": "percentage_points",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            }
+          ]
+        }
+      }
+    },
+    "nov04_2026_v3": {
+      "format": "registered_law",
+      "law": {
+        "kind": "reported_v1",
+        "latent": {
+          "kind": "student_mixture_v1",
+          "locations": [
+            0.08
+          ],
+          "scales": [
+            1.4826
+          ],
+          "dfs": [
+            5.0
+          ],
+          "weights": [
+            1.0
+          ],
+          "support": [
+            -100,
+            null
+          ],
+          "support_mode": "CONDITION",
+          "transform": "IDENTITY",
+          "recipe": {}
+        },
+        "quantum": "0.1",
+        "reporting_kind": "ROUND",
+        "tie_rule": "HALF_UP",
+        "negative_value_rule": "SYMMETRIC"
+      },
+      "payoff": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "0.57",
+        "partial_tolerance": "1",
+        "bullseye_payout_at_reference_stake": 2500,
+        "partial_payout_at_reference_stake": 1750,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": true,
+        "scaling_rule": "proportional",
+        "scaling_confirmation_source": "CONDITIONAL planning: observed historical gross proportional case, not universal Round5 evidence",
+        "payout_semantics": "gross",
+        "semantics_confirmation_source": "CONDITIONAL historical-case planning only"
+      },
+      "answers": [
+        "-8.0",
+        "-7.9",
+        "-7.8",
+        "-7.7",
+        "-7.6",
+        "-7.5",
+        "-7.4",
+        "-7.3",
+        "-7.2",
+        "-7.1",
+        "-7.0",
+        "-6.9",
+        "-6.8",
+        "-6.7",
+        "-6.6",
+        "-6.5",
+        "-6.4",
+        "-6.3",
+        "-6.2",
+        "-6.1",
+        "-6.0",
+        "-5.9",
+        "-5.8",
+        "-5.7",
+        "-5.6",
+        "-5.5",
+        "-5.4",
+        "-5.3",
+        "-5.2",
+        "-5.1",
+        "-5.0",
+        "-4.9",
+        "-4.8",
+        "-4.7",
+        "-4.6",
+        "-4.5",
+        "-4.4",
+        "-4.3",
+        "-4.2",
+        "-4.1",
+        "-4.0",
+        "-3.9",
+        "-3.8",
+        "-3.7",
+        "-3.6",
+        "-3.5",
+        "-3.4",
+        "-3.3",
+        "-3.2",
+        "-3.1",
+        "-3.0",
+        "-2.9",
+        "-2.8",
+        "-2.7",
+        "-2.6",
+        "-2.5",
+        "-2.4",
+        "-2.3",
+        "-2.2",
+        "-2.1",
+        "-2.0",
+        "-1.9",
+        "-1.8",
+        "-1.7",
+        "-1.6",
+        "-1.5",
+        "-1.4",
+        "-1.3",
+        "-1.2",
+        "-1.1",
+        "-1.0",
+        "-0.9",
+        "-0.8",
+        "-0.7",
+        "-0.6",
+        "-0.5",
+        "-0.4",
+        "-0.3",
+        "-0.2",
+        "-0.1",
+        "0.0",
+        "0.1",
+        "0.2",
+        "0.3",
+        "0.4",
+        "0.5",
+        "0.6",
+        "0.7",
+        "0.8",
+        "0.9",
+        "1.0",
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4",
+        "1.5",
+        "1.6",
+        "1.7",
+        "1.8",
+        "1.9",
+        "2.0",
+        "2.1",
+        "2.2",
+        "2.3",
+        "2.4",
+        "2.5",
+        "2.6",
+        "2.7",
+        "2.8",
+        "2.9",
+        "3.0",
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "3.5",
+        "3.6",
+        "3.7",
+        "3.8",
+        "3.9",
+        "4.0",
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4",
+        "4.5",
+        "4.6",
+        "4.7",
+        "4.8",
+        "4.9",
+        "5.0",
+        "5.1",
+        "5.2",
+        "5.3",
+        "5.4",
+        "5.5",
+        "5.6",
+        "5.7",
+        "5.8",
+        "5.9",
+        "6.0",
+        "6.1",
+        "6.2",
+        "6.3",
+        "6.4",
+        "6.5",
+        "6.6",
+        "6.7",
+        "6.8",
+        "6.9",
+        "7.0",
+        "7.1",
+        "7.2",
+        "7.3",
+        "7.4",
+        "7.5",
+        "7.6",
+        "7.7",
+        "7.8",
+        "7.9",
+        "8.0"
+      ],
+      "answer_domain": {
+        "minimum": "-8",
+        "maximum": "8",
+        "quantum": "0.1"
+      },
+      "decimal_places": 1,
+      "dataset": {
+        "rows": []
+      },
+      "model_spec": {},
+      "parameter_basis": [
+        {
+          "parameter_id": "location",
+          "scope_model_hash": "8742ca692d46274bf7f216b6c216948880dda235e7d617d3a40272936aabc21f",
+          "value_or_distribution_ref": ".08",
+          "units": "percentage_points",
+          "role": "predictive_prior",
+          "basis": "JUDGMENT",
+          "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+          "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+        },
+        {
+          "parameter_id": "scale",
+          "scope_model_hash": "8742ca692d46274bf7f216b6c216948880dda235e7d617d3a40272936aabc21f",
+          "value_or_distribution_ref": "1.4826",
+          "units": "percentage_points",
+          "role": "predictive_prior",
+          "basis": "JUDGMENT",
+          "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+          "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+        },
+        {
+          "parameter_id": "df",
+          "scope_model_hash": "8742ca692d46274bf7f216b6c216948880dda235e7d617d3a40272936aabc21f",
+          "value_or_distribution_ref": 5,
+          "units": "percentage_points",
+          "role": "predictive_prior",
+          "basis": "JUDGMENT",
+          "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+          "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+        },
+        {
+          "parameter_id": "support",
+          "scope_model_hash": "8742ca692d46274bf7f216b6c216948880dda235e7d617d3a40272936aabc21f",
+          "value_or_distribution_ref": [
+            -100,
+            null
+          ],
+          "units": "percentage_points",
+          "role": "predictive_prior",
+          "basis": "JUDGMENT",
+          "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+          "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+        }
+      ],
+      "limitations": [
+        "Native independent scientific reviewer tool isolation unavailable; source research and deterministic recipes continue.",
+        "Gross/proportional payout, cash forfeiture and inclusive absolute bands require explicit conditional planning.",
+        "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+        "HALF_UP is a conditional reporting convention, not newly verified publisher tie policy. Latent continuous laws have zero exact tie mass, so HALF_UP/HALF_EVEN/HALF_DOWN induce the identical reported law. Truncation is a separate structural stress. Reporting-rule VERIFIED inside this planning branch means the convention is fixed for the conditional calculation; original intake remains unconfirmed."
+      ],
+      "answer": "0.1",
+      "data_cutoff": "2026-11-04T17:21:39.861101+00:00",
+      "publication": {
+        "void_probability": null,
+        "valid_resolution_probability": null,
+        "conditional_case": "GIVEN_VALID_RESOLUTION"
+      },
+      "fit": {
+        "law": {
+          "kind": "reported_v1",
+          "latent": {
+            "kind": "student_mixture_v1",
+            "locations": [
+              0.08
+            ],
+            "scales": [
+              1.4826
+            ],
+            "dfs": [
+              5.0
+            ],
+            "weights": [
+              1.0
+            ],
+            "support": [
+              -100,
+              null
+            ],
+            "support_mode": "CONDITION",
+            "transform": "IDENTITY",
+            "recipe": {}
+          },
+          "quantum": "0.1",
+          "reporting_kind": "ROUND",
+          "tie_rule": "HALF_UP",
+          "negative_value_rule": "SYMMETRIC"
+        },
+        "recipe": {
+          "kind": "reported_v1",
+          "latent": {
+            "kind": "student_mixture_v1",
+            "locations": [
+              0.08
+            ],
+            "scales": [
+              1.4826
+            ],
+            "dfs": [
+              5.0
+            ],
+            "weights": [
+              1.0
+            ],
+            "support": [
+              -100,
+              null
+            ],
+            "support_mode": "CONDITION",
+            "transform": "IDENTITY",
+            "recipe": {}
+          },
+          "quantum": "0.1",
+          "reporting_kind": "ROUND",
+          "tie_rule": "HALF_UP",
+          "negative_value_rule": "SYMMETRIC"
+        },
+        "parameters": {
+          "location": ".08",
+          "scale": "1.4826",
+          "df": 5,
+          "support": [
+            -100,
+            null
+          ]
+        },
+        "parameter_basis": [
+          {
+            "parameter_id": "location",
+            "scope_model_hash": "8742ca692d46274bf7f216b6c216948880dda235e7d617d3a40272936aabc21f",
+            "value_or_distribution_ref": ".08",
+            "units": "percentage_points",
+            "role": "predictive_prior",
+            "basis": "JUDGMENT",
+            "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+            "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+          },
+          {
+            "parameter_id": "scale",
+            "scope_model_hash": "8742ca692d46274bf7f216b6c216948880dda235e7d617d3a40272936aabc21f",
+            "value_or_distribution_ref": "1.4826",
+            "units": "percentage_points",
+            "role": "predictive_prior",
+            "basis": "JUDGMENT",
+            "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+            "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+          },
+          {
+            "parameter_id": "df",
+            "scope_model_hash": "8742ca692d46274bf7f216b6c216948880dda235e7d617d3a40272936aabc21f",
+            "value_or_distribution_ref": 5,
+            "units": "percentage_points",
+            "role": "predictive_prior",
+            "basis": "JUDGMENT",
+            "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+            "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+          },
+          {
+            "parameter_id": "support",
+            "scope_model_hash": "8742ca692d46274bf7f216b6c216948880dda235e7d617d3a40272936aabc21f",
+            "value_or_distribution_ref": [
+              -100,
+              null
+            ],
+            "units": "percentage_points",
+            "role": "predictive_prior",
+            "basis": "JUDGMENT",
+            "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+            "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+          }
+        ],
+        "diagnostics": {
+          "judgmental": true
+        },
+        "evidence_class": "JUDGMENTAL",
+        "fit_hash": "8742ca692d46274bf7f216b6c216948880dda235e7d617d3a40272936aabc21f"
+      },
+      "sensitivity_cases": {
+        "stresses/Q01_reporting_truncate": {
+          "law": {
+            "kind": "reported_v1",
+            "latent": {
+              "kind": "student_mixture_v1",
+              "locations": [
+                0.08
+              ],
+              "scales": [
+                1.4826
+              ],
+              "dfs": [
+                5.0
+              ],
+              "weights": [
+                1.0
+              ],
+              "support": [
+                -100,
+                null
+              ],
+              "support_mode": "CONDITION",
+              "transform": "IDENTITY",
+              "recipe": {}
+            },
+            "quantum": "0.1",
+            "reporting_kind": "TRUNCATE",
+            "tie_rule": "HALF_UP",
+            "negative_value_rule": "SYMMETRIC"
+          },
+          "payoff": {
+            "reference_stake": 1000,
+            "bullseye_tolerance": "0.57",
+            "partial_tolerance": "1",
+            "bullseye_payout_at_reference_stake": 2500,
+            "partial_payout_at_reference_stake": 1750,
+            "miss_payout_at_reference_stake": 0,
+            "scaling_confirmed": true,
+            "scaling_rule": "proportional",
+            "scaling_confirmation_source": "CONDITIONAL planning: observed historical gross proportional case, not universal Round5 evidence",
+            "payout_semantics": "gross",
+            "semantics_confirmation_source": "CONDITIONAL historical-case planning only"
+          },
+          "answer": "0.1",
+          "probabilities": {
+            "bullseye": "0.29753657331391636",
+            "partial_only": "0.21093985971885814",
+            "miss": "0.4915235669672255",
+            "void": "0"
+          },
+          "model_spec": {},
+          "parameter_basis": [
+            {
+              "parameter_id": "location",
+              "scope_model_hash": "8742ca692d46274bf7f216b6c216948880dda235e7d617d3a40272936aabc21f",
+              "value_or_distribution_ref": ".08",
+              "units": "percentage_points",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "scale",
+              "scope_model_hash": "8742ca692d46274bf7f216b6c216948880dda235e7d617d3a40272936aabc21f",
+              "value_or_distribution_ref": "1.4826",
+              "units": "percentage_points",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "df",
+              "scope_model_hash": "8742ca692d46274bf7f216b6c216948880dda235e7d617d3a40272936aabc21f",
+              "value_or_distribution_ref": 5,
+              "units": "percentage_points",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "support",
+              "scope_model_hash": "8742ca692d46274bf7f216b6c216948880dda235e7d617d3a40272936aabc21f",
+              "value_or_distribution_ref": [
+                -100,
+                null
+              ],
+              "units": "percentage_points",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            }
+          ]
+        },
+        "stresses/Q01_scale_0.5": {
+          "law": {
+            "kind": "reported_v1",
+            "latent": {
+              "kind": "student_mixture_v1",
+              "locations": [
+                0.08
+              ],
+              "scales": [
+                0.7413
+              ],
+              "dfs": [
+                5.0
+              ],
+              "weights": [
+                1.0
+              ],
+              "support": [
+                -100,
+                null
+              ],
+              "support_mode": "CONDITION",
+              "transform": "IDENTITY",
+              "recipe": {}
+            },
+            "quantum": "0.1",
+            "reporting_kind": "ROUND",
+            "tie_rule": "HALF_UP",
+            "negative_value_rule": "SYMMETRIC"
+          },
+          "payoff": {
+            "reference_stake": 1000,
+            "bullseye_tolerance": "0.57",
+            "partial_tolerance": "1",
+            "bullseye_payout_at_reference_stake": 2500,
+            "partial_payout_at_reference_stake": 1750,
+            "miss_payout_at_reference_stake": 0,
+            "scaling_confirmed": true,
+            "scaling_rule": "proportional",
+            "scaling_confirmation_source": "CONDITIONAL planning: observed historical gross proportional case, not universal Round5 evidence",
+            "payout_semantics": "gross",
+            "semantics_confirmation_source": "CONDITIONAL historical-case planning only"
+          },
+          "answer": "0.1",
+          "probabilities": {
+            "bullseye": "0.5083549562923777",
+            "partial_only": "0.2756985848286924",
+            "miss": "0.2159464588789299",
+            "void": "0"
+          },
+          "model_spec": {},
+          "parameter_basis": [
+            {
+              "parameter_id": "location",
+              "scope_model_hash": "c3edca098702cb247994d9f2811a065961766fbfe311976528829d5389d5e033",
+              "value_or_distribution_ref": ".08",
+              "units": "percentage_points",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "scale",
+              "scope_model_hash": "c3edca098702cb247994d9f2811a065961766fbfe311976528829d5389d5e033",
+              "value_or_distribution_ref": "0.7413",
+              "units": "percentage_points",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "df",
+              "scope_model_hash": "c3edca098702cb247994d9f2811a065961766fbfe311976528829d5389d5e033",
+              "value_or_distribution_ref": 5,
+              "units": "percentage_points",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "support",
+              "scope_model_hash": "c3edca098702cb247994d9f2811a065961766fbfe311976528829d5389d5e033",
+              "value_or_distribution_ref": [
+                -100,
+                null
+              ],
+              "units": "percentage_points",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            }
+          ]
+        },
+        "stresses/Q01_scale_2": {
+          "law": {
+            "kind": "reported_v1",
+            "latent": {
+              "kind": "student_mixture_v1",
+              "locations": [
+                0.08
+              ],
+              "scales": [
+                2.9652
+              ],
+              "dfs": [
+                5.0
+              ],
+              "weights": [
+                1.0
+              ],
+              "support": [
+                -100,
+                null
+              ],
+              "support_mode": "CONDITION",
+              "transform": "IDENTITY",
+              "recipe": {}
+            },
+            "quantum": "0.1",
+            "reporting_kind": "ROUND",
+            "tie_rule": "HALF_UP",
+            "negative_value_rule": "SYMMETRIC"
+          },
+          "payoff": {
+            "reference_stake": 1000,
+            "bullseye_tolerance": "0.57",
+            "partial_tolerance": "1",
+            "bullseye_payout_at_reference_stake": 2500,
+            "partial_payout_at_reference_stake": 1750,
+            "miss_payout_at_reference_stake": 0,
+            "scaling_confirmed": true,
+            "scaling_rule": "proportional",
+            "scaling_confirmation_source": "CONDITIONAL planning: observed historical gross proportional case, not universal Round5 evidence",
+            "payout_semantics": "gross",
+            "semantics_confirmation_source": "CONDITIONAL historical-case planning only"
+          },
+          "answer": "0.1",
+          "probabilities": {
+            "bullseye": "0.13985789725884284",
+            "partial_only": "0.12243362101373851",
+            "miss": "0.73770848172741865",
+            "void": "0"
+          },
+          "model_spec": {},
+          "parameter_basis": [
+            {
+              "parameter_id": "location",
+              "scope_model_hash": "23f8a253c599a7537d3bd1cfe2fa24be06458c2b1899538111819ec6e1d9b8b1",
+              "value_or_distribution_ref": ".08",
+              "units": "percentage_points",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "scale",
+              "scope_model_hash": "23f8a253c599a7537d3bd1cfe2fa24be06458c2b1899538111819ec6e1d9b8b1",
+              "value_or_distribution_ref": "2.9652",
+              "units": "percentage_points",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "df",
+              "scope_model_hash": "23f8a253c599a7537d3bd1cfe2fa24be06458c2b1899538111819ec6e1d9b8b1",
+              "value_or_distribution_ref": 5,
+              "units": "percentage_points",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "support",
+              "scope_model_hash": "23f8a253c599a7537d3bd1cfe2fa24be06458c2b1899538111819ec6e1d9b8b1",
+              "value_or_distribution_ref": [
+                -100,
+                null
+              ],
+              "units": "percentage_points",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "JCER October Q3 annualized anchor0.08. Judgment scale1.4826 equals robust scale of three collected first GDP releases[-1.8,2.1,1.1]; NOT forecast-error calibration. df5 recipe convention. Two clean matched residuals[.62,.30] are insufficient to estimate bias/tails.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

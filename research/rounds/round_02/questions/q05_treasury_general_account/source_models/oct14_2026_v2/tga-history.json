@@ -1,0 +1,146 @@
+{
+  "observations": [
+    {
+      "observed_at": "2026-08-19",
+      "release_date": "2026-08-20",
+      "millions": 936406,
+      "billions": 936.406,
+      "url": "https://www.federalreserve.gov/releases/h41/20260820/",
+      "field": "Table5 U.S. Treasury General Account Wednesday level",
+      "acquisition": "Manual transcription from web-tool primary HTML table; last5 also crosschecked FRED WDTGAL"
+    },
+    {
+      "observed_at": "2026-08-26",
+      "release_date": "2026-08-27",
+      "millions": 959435,
+      "billions": 959.435,
+      "url": "https://www.federalreserve.gov/releases/h41/20260827/",
+      "field": "Table5 U.S. Treasury General Account Wednesday level",
+      "acquisition": "Manual transcription from web-tool primary HTML table; last5 also crosschecked FRED WDTGAL"
+    },
+    {
+      "observed_at": "2026-09-02",
+      "release_date": "2026-09-03",
+      "millions": 944364,
+      "billions": 944.364,
+      "url": "https://www.federalreserve.gov/releases/h41/20260903/",
+      "field": "Table5 U.S. Treasury General Account Wednesday level",
+      "acquisition": "Manual transcription from web-tool primary HTML table; last5 also crosschecked FRED WDTGAL"
+    },
+    {
+      "observed_at": "2026-09-09",
+      "release_date": "2026-09-10",
+      "millions": 843705,
+      "billions": 843.705,
+      "url": "https://www.federalreserve.gov/releases/h41/20260910/",
+      "field": "Table5 U.S. Treasury General Account Wednesday level",
+      "acquisition": "Manual transcription from web-tool primary HTML table; last5 also crosschecked FRED WDTGAL"
+    },
+    {
+      "observed_at": "2026-09-16",
+      "release_date": "2026-09-17",
+      "millions": 991708,
+      "billions": 991.708,
+      "url": "https://www.federalreserve.gov/releases/h41/20260917/",
+      "field": "Table5 U.S. Treasury General Account Wednesday level",
+      "acquisition": "Manual transcription from web-tool primary HTML table; last5 also crosschecked FRED WDTGAL"
+    },
+    {
+      "observed_at": "2026-09-23",
+      "release_date": "2026-09-24",
+      "millions": 947317,
+      "billions": 947.317,
+      "url": "https://www.federalreserve.gov/releases/h41/20260924/",
+      "field": "Table5 U.S. Treasury General Account Wednesday level",
+      "acquisition": "Manual transcription from web-tool primary HTML table; last5 also crosschecked FRED WDTGAL"
+    },
+    {
+      "observed_at": "2026-09-30",
+      "release_date": "2026-10-01",
+      "millions": 984046,
+      "billions": 984.046,
+      "url": "https://www.federalreserve.gov/releases/h41/20261001/",
+      "field": "Table5 U.S. Treasury General Account Wednesday level",
+      "acquisition": "Manual transcription from web-tool primary HTML table; last5 also crosschecked FRED WDTGAL"
+    },
+    {
+      "observed_at": "2026-10-07",
+      "release_date": "2026-10-08",
+      "millions": 885783,
+      "billions": 885.783,
+      "url": "https://www.federalreserve.gov/releases/h41/20261008/",
+      "field": "Table5 U.S. Treasury General Account Wednesday level",
+      "acquisition": "Manual transcription from web-tool primary HTML table; last5 also crosschecked FRED WDTGAL"
+    }
+  ],
+  "calculations": {
+    "run_at_utc": "2026-10-13T13:21:00.990987+00:00",
+    "scope": "Small real descriptive arithmetic, NOT production backtest or calibrated forecast",
+    "sample_size": 6,
+    "horizon": "2 weekly intervals, Wednesday-to-Wednesday",
+    "changes": [
+      {
+        "origin": "2026-08-19",
+        "target": "2026-09-02",
+        "change_billions": 7.958
+      },
+      {
+        "origin": "2026-08-26",
+        "target": "2026-09-09",
+        "change_billions": -115.73
+      },
+      {
+        "origin": "2026-09-02",
+        "target": "2026-09-16",
+        "change_billions": 47.344
+      },
+      {
+        "origin": "2026-09-09",
+        "target": "2026-09-23",
+        "change_billions": 103.612
+      },
+      {
+        "origin": "2026-09-16",
+        "target": "2026-09-30",
+        "change_billions": -7.662
+      },
+      {
+        "origin": "2026-09-23",
+        "target": "2026-10-07",
+        "change_billions": -61.534
+      }
+    ],
+    "mean_change_bn": -4.335333333333335,
+    "median_change_bn": 0.14800000000000013,
+    "persistence_absolute_change_mae_bn": 57.306666666666665,
+    "persistence_rmse_bn": 71.03849067465703,
+    "min_change_bn": -115.73,
+    "max_change_bn": 103.612,
+    "count_abs_change_le_28": 2,
+    "count_abs_change_le_50": 3,
+    "limitations": [
+      "6 overlapping observations, effective sample smaller",
+      "August/September cash calendars not matched to October21",
+      "Known retrospective releases; not recreated exact competition-cutoff folds",
+      "Do not interpret counts as calibrated bullseye/partial probabilities"
+    ],
+    "historical_october_checks": [
+      {
+        "origin": "2023-10-04",
+        "target": "2023-10-18",
+        "origin_bn": 678.959,
+        "target_bn": 841.103,
+        "change_bn": 162.144,
+        "limitation": "ThirdWednesday match but post-debt-limit rebuilding regime differs"
+      },
+      {
+        "origin": "2024-10-09",
+        "target": "2024-10-23",
+        "origin_bn": 787.395,
+        "target_bn": 817.41,
+        "change_bn": 30.015,
+        "limitation": "FourthWednesday target, not third; date/calendar mismatch"
+      }
+    ]
+  }
+}

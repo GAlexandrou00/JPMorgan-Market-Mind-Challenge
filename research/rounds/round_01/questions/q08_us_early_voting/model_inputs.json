@@ -1,0 +1,912 @@
+{
+  "round": 1,
+  "question_id": "Q08",
+  "method": "I combined participation and reporting-lag scenarios for the early-vote total. The revised answer was 44.2 million; the earlier 44.7 proposal remains available. Reporting lags and uncertain source timestamps limit the interpretation.",
+  "versions": {
+    "desktop_20261007_v1": {
+      "format": "frozen_law",
+      "input": {
+        "schema_version": 1,
+        "question_id": "Q08",
+        "answer": "44.2",
+        "unit": "millions_of_ballots",
+        "forecast_decimal_places": 1,
+        "data_cutoff": "2026-10-07T18:13:36.369216+00:00",
+        "data_cutoff_basis": "Original research cutoff",
+        "method": "Deterministic frozen research probability-law scoring; no refit, live data update or calibration claim",
+        "source_proposal_sha256": "3f367eb9a484ff45dce4797f30f7fcf525c2c4c402b98430f865cd3f7e7c5fbf",
+        "law": {
+          "type": "continuous_mixture",
+          "components": [
+            {
+              "kind": "uniform_difference",
+              "participation_lower": "40",
+              "participation_upper": "44",
+              "lag_lower": "0",
+              "lag_upper": "1",
+              "weight": "0.028500"
+            },
+            {
+              "kind": "uniform_difference",
+              "participation_lower": "40",
+              "participation_upper": "44",
+              "lag_lower": "1",
+              "lag_upper": "3",
+              "weight": "0.071250"
+            },
+            {
+              "kind": "uniform_difference",
+              "participation_lower": "40",
+              "participation_upper": "44",
+              "lag_lower": "3",
+              "lag_upper": "6",
+              "weight": "0.035625"
+            },
+            {
+              "kind": "uniform_difference",
+              "participation_lower": "40",
+              "participation_upper": "44",
+              "lag_lower": "6",
+              "lag_upper": "10",
+              "weight": "0.007125"
+            },
+            {
+              "kind": "uniform_difference",
+              "participation_lower": "44",
+              "participation_upper": "48",
+              "lag_lower": "0",
+              "lag_upper": "1",
+              "weight": "0.076000"
+            },
+            {
+              "kind": "uniform_difference",
+              "participation_lower": "44",
+              "participation_upper": "48",
+              "lag_lower": "1",
+              "lag_upper": "3",
+              "weight": "0.190000"
+            },
+            {
+              "kind": "uniform_difference",
+              "participation_lower": "44",
+              "participation_upper": "48",
+              "lag_lower": "3",
+              "lag_upper": "6",
+              "weight": "0.095000"
+            },
+            {
+              "kind": "uniform_difference",
+              "participation_lower": "44",
+              "participation_upper": "48",
+              "lag_lower": "6",
+              "lag_upper": "10",
+              "weight": "0.019000"
+            },
+            {
+              "kind": "uniform_difference",
+              "participation_lower": "48",
+              "participation_upper": "52",
+              "lag_lower": "0",
+              "lag_upper": "1",
+              "weight": "0.057000"
+            },
+            {
+              "kind": "uniform_difference",
+              "participation_lower": "48",
+              "participation_upper": "52",
+              "lag_lower": "1",
+              "lag_upper": "3",
+              "weight": "0.142500"
+            },
+            {
+              "kind": "uniform_difference",
+              "participation_lower": "48",
+              "participation_upper": "52",
+              "lag_lower": "3",
+              "lag_upper": "6",
+              "weight": "0.071250"
+            },
+            {
+              "kind": "uniform_difference",
+              "participation_lower": "48",
+              "participation_upper": "52",
+              "lag_lower": "6",
+              "lag_upper": "10",
+              "weight": "0.014250"
+            },
+            {
+              "kind": "uniform_difference",
+              "participation_lower": "52",
+              "participation_upper": "58",
+              "lag_lower": "0",
+              "lag_upper": "1",
+              "weight": "0.028500"
+            },
+            {
+              "kind": "uniform_difference",
+              "participation_lower": "52",
+              "participation_upper": "58",
+              "lag_lower": "1",
+              "lag_upper": "3",
+              "weight": "0.071250"
+            },
+            {
+              "kind": "uniform_difference",
+              "participation_lower": "52",
+              "participation_upper": "58",
+              "lag_lower": "3",
+              "lag_upper": "6",
+              "weight": "0.035625"
+            },
+            {
+              "kind": "uniform_difference",
+              "participation_lower": "52",
+              "participation_upper": "58",
+              "lag_lower": "6",
+              "lag_upper": "10",
+              "weight": "0.007125"
+            },
+            {
+              "kind": "uniform",
+              "lower": "28",
+              "upper": "38",
+              "weight": "0.05",
+              "interpretation": "Last available stale national snapshot; replaces participation-minus-lag branch, not additional subtraction"
+            }
+          ]
+        },
+        "expected_probabilities": {
+          "bullseye": "0.13890583333333334",
+          "partial_only": "0.6231920833333333",
+          "miss": "0.23790208333333332"
+        },
+        "stress_cases": [
+          {
+            "name": "base",
+            "method": "RECALCULATED_FROZEN_STRESS_LAW",
+            "law": {
+              "type": "continuous_mixture",
+              "components": [
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "40",
+                  "participation_upper": "44",
+                  "lag_lower": "0",
+                  "lag_upper": "1",
+                  "weight": "0.028500"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "40",
+                  "participation_upper": "44",
+                  "lag_lower": "1",
+                  "lag_upper": "3",
+                  "weight": "0.071250"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "40",
+                  "participation_upper": "44",
+                  "lag_lower": "3",
+                  "lag_upper": "6",
+                  "weight": "0.035625"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "40",
+                  "participation_upper": "44",
+                  "lag_lower": "6",
+                  "lag_upper": "10",
+                  "weight": "0.007125"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "44",
+                  "participation_upper": "48",
+                  "lag_lower": "0",
+                  "lag_upper": "1",
+                  "weight": "0.076000"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "44",
+                  "participation_upper": "48",
+                  "lag_lower": "1",
+                  "lag_upper": "3",
+                  "weight": "0.190000"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "44",
+                  "participation_upper": "48",
+                  "lag_lower": "3",
+                  "lag_upper": "6",
+                  "weight": "0.095000"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "44",
+                  "participation_upper": "48",
+                  "lag_lower": "6",
+                  "lag_upper": "10",
+                  "weight": "0.019000"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "48",
+                  "participation_upper": "52",
+                  "lag_lower": "0",
+                  "lag_upper": "1",
+                  "weight": "0.057000"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "48",
+                  "participation_upper": "52",
+                  "lag_lower": "1",
+                  "lag_upper": "3",
+                  "weight": "0.142500"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "48",
+                  "participation_upper": "52",
+                  "lag_lower": "3",
+                  "lag_upper": "6",
+                  "weight": "0.071250"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "48",
+                  "participation_upper": "52",
+                  "lag_lower": "6",
+                  "lag_upper": "10",
+                  "weight": "0.014250"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "52",
+                  "participation_upper": "58",
+                  "lag_lower": "0",
+                  "lag_upper": "1",
+                  "weight": "0.028500"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "52",
+                  "participation_upper": "58",
+                  "lag_lower": "1",
+                  "lag_upper": "3",
+                  "weight": "0.071250"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "52",
+                  "participation_upper": "58",
+                  "lag_lower": "3",
+                  "lag_upper": "6",
+                  "weight": "0.035625"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "52",
+                  "participation_upper": "58",
+                  "lag_lower": "6",
+                  "lag_upper": "10",
+                  "weight": "0.007125"
+                },
+                {
+                  "kind": "uniform",
+                  "lower": "28",
+                  "upper": "38",
+                  "weight": ".05",
+                  "interpretation": "Last available stale national snapshot; replaces participation-minus-lag branch, not additional subtraction"
+                }
+              ]
+            }
+          },
+          {
+            "name": "lag_plus2",
+            "method": "RECALCULATED_FROZEN_STRESS_LAW",
+            "law": {
+              "type": "continuous_mixture",
+              "components": [
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "40",
+                  "participation_upper": "44",
+                  "lag_lower": "2",
+                  "lag_upper": "3",
+                  "weight": "0.028500"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "40",
+                  "participation_upper": "44",
+                  "lag_lower": "3",
+                  "lag_upper": "5",
+                  "weight": "0.071250"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "40",
+                  "participation_upper": "44",
+                  "lag_lower": "5",
+                  "lag_upper": "8",
+                  "weight": "0.035625"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "40",
+                  "participation_upper": "44",
+                  "lag_lower": "8",
+                  "lag_upper": "12",
+                  "weight": "0.007125"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "44",
+                  "participation_upper": "48",
+                  "lag_lower": "2",
+                  "lag_upper": "3",
+                  "weight": "0.076000"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "44",
+                  "participation_upper": "48",
+                  "lag_lower": "3",
+                  "lag_upper": "5",
+                  "weight": "0.190000"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "44",
+                  "participation_upper": "48",
+                  "lag_lower": "5",
+                  "lag_upper": "8",
+                  "weight": "0.095000"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "44",
+                  "participation_upper": "48",
+                  "lag_lower": "8",
+                  "lag_upper": "12",
+                  "weight": "0.019000"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "48",
+                  "participation_upper": "52",
+                  "lag_lower": "2",
+                  "lag_upper": "3",
+                  "weight": "0.057000"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "48",
+                  "participation_upper": "52",
+                  "lag_lower": "3",
+                  "lag_upper": "5",
+                  "weight": "0.142500"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "48",
+                  "participation_upper": "52",
+                  "lag_lower": "5",
+                  "lag_upper": "8",
+                  "weight": "0.071250"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "48",
+                  "participation_upper": "52",
+                  "lag_lower": "8",
+                  "lag_upper": "12",
+                  "weight": "0.014250"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "52",
+                  "participation_upper": "58",
+                  "lag_lower": "2",
+                  "lag_upper": "3",
+                  "weight": "0.028500"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "52",
+                  "participation_upper": "58",
+                  "lag_lower": "3",
+                  "lag_upper": "5",
+                  "weight": "0.071250"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "52",
+                  "participation_upper": "58",
+                  "lag_lower": "5",
+                  "lag_upper": "8",
+                  "weight": "0.035625"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "52",
+                  "participation_upper": "58",
+                  "lag_lower": "8",
+                  "lag_upper": "12",
+                  "weight": "0.007125"
+                },
+                {
+                  "kind": "uniform",
+                  "lower": "28",
+                  "upper": "38",
+                  "weight": ".05",
+                  "interpretation": "Last available stale national snapshot; replaces participation-minus-lag branch, not additional subtraction"
+                }
+              ]
+            }
+          },
+          {
+            "name": "participation_plus1",
+            "method": "RECALCULATED_FROZEN_STRESS_LAW",
+            "law": {
+              "type": "continuous_mixture",
+              "components": [
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "41",
+                  "participation_upper": "45",
+                  "lag_lower": "0",
+                  "lag_upper": "1",
+                  "weight": "0.028500"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "41",
+                  "participation_upper": "45",
+                  "lag_lower": "1",
+                  "lag_upper": "3",
+                  "weight": "0.071250"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "41",
+                  "participation_upper": "45",
+                  "lag_lower": "3",
+                  "lag_upper": "6",
+                  "weight": "0.035625"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "41",
+                  "participation_upper": "45",
+                  "lag_lower": "6",
+                  "lag_upper": "10",
+                  "weight": "0.007125"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "45",
+                  "participation_upper": "49",
+                  "lag_lower": "0",
+                  "lag_upper": "1",
+                  "weight": "0.076000"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "45",
+                  "participation_upper": "49",
+                  "lag_lower": "1",
+                  "lag_upper": "3",
+                  "weight": "0.190000"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "45",
+                  "participation_upper": "49",
+                  "lag_lower": "3",
+                  "lag_upper": "6",
+                  "weight": "0.095000"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "45",
+                  "participation_upper": "49",
+                  "lag_lower": "6",
+                  "lag_upper": "10",
+                  "weight": "0.019000"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "49",
+                  "participation_upper": "53",
+                  "lag_lower": "0",
+                  "lag_upper": "1",
+                  "weight": "0.057000"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "49",
+                  "participation_upper": "53",
+                  "lag_lower": "1",
+                  "lag_upper": "3",
+                  "weight": "0.142500"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "49",
+                  "participation_upper": "53",
+                  "lag_lower": "3",
+                  "lag_upper": "6",
+                  "weight": "0.071250"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "49",
+                  "participation_upper": "53",
+                  "lag_lower": "6",
+                  "lag_upper": "10",
+                  "weight": "0.014250"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "53",
+                  "participation_upper": "59",
+                  "lag_lower": "0",
+                  "lag_upper": "1",
+                  "weight": "0.028500"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "53",
+                  "participation_upper": "59",
+                  "lag_lower": "1",
+                  "lag_upper": "3",
+                  "weight": "0.071250"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "53",
+                  "participation_upper": "59",
+                  "lag_lower": "3",
+                  "lag_upper": "6",
+                  "weight": "0.035625"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "53",
+                  "participation_upper": "59",
+                  "lag_lower": "6",
+                  "lag_upper": "10",
+                  "weight": "0.007125"
+                },
+                {
+                  "kind": "uniform",
+                  "lower": "28",
+                  "upper": "38",
+                  "weight": ".05",
+                  "interpretation": "Last available stale national snapshot; replaces participation-minus-lag branch, not additional subtraction"
+                }
+              ]
+            }
+          },
+          {
+            "name": "stale10pct",
+            "method": "RECALCULATED_FROZEN_STRESS_LAW",
+            "law": {
+              "type": "continuous_mixture",
+              "components": [
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "40",
+                  "participation_upper": "44",
+                  "lag_lower": "0",
+                  "lag_upper": "1",
+                  "weight": "0.027000"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "40",
+                  "participation_upper": "44",
+                  "lag_lower": "1",
+                  "lag_upper": "3",
+                  "weight": "0.067500"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "40",
+                  "participation_upper": "44",
+                  "lag_lower": "3",
+                  "lag_upper": "6",
+                  "weight": "0.033750"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "40",
+                  "participation_upper": "44",
+                  "lag_lower": "6",
+                  "lag_upper": "10",
+                  "weight": "0.006750"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "44",
+                  "participation_upper": "48",
+                  "lag_lower": "0",
+                  "lag_upper": "1",
+                  "weight": "0.072000"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "44",
+                  "participation_upper": "48",
+                  "lag_lower": "1",
+                  "lag_upper": "3",
+                  "weight": "0.180000"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "44",
+                  "participation_upper": "48",
+                  "lag_lower": "3",
+                  "lag_upper": "6",
+                  "weight": "0.090000"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "44",
+                  "participation_upper": "48",
+                  "lag_lower": "6",
+                  "lag_upper": "10",
+                  "weight": "0.018000"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "48",
+                  "participation_upper": "52",
+                  "lag_lower": "0",
+                  "lag_upper": "1",
+                  "weight": "0.054000"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "48",
+                  "participation_upper": "52",
+                  "lag_lower": "1",
+                  "lag_upper": "3",
+                  "weight": "0.135000"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "48",
+                  "participation_upper": "52",
+                  "lag_lower": "3",
+                  "lag_upper": "6",
+                  "weight": "0.067500"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "48",
+                  "participation_upper": "52",
+                  "lag_lower": "6",
+                  "lag_upper": "10",
+                  "weight": "0.013500"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "52",
+                  "participation_upper": "58",
+                  "lag_lower": "0",
+                  "lag_upper": "1",
+                  "weight": "0.027000"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "52",
+                  "participation_upper": "58",
+                  "lag_lower": "1",
+                  "lag_upper": "3",
+                  "weight": "0.067500"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "52",
+                  "participation_upper": "58",
+                  "lag_lower": "3",
+                  "lag_upper": "6",
+                  "weight": "0.033750"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "52",
+                  "participation_upper": "58",
+                  "lag_lower": "6",
+                  "lag_upper": "10",
+                  "weight": "0.006750"
+                },
+                {
+                  "kind": "uniform",
+                  "lower": "28",
+                  "upper": "38",
+                  "weight": ".10",
+                  "interpretation": "Last available stale national snapshot; replaces participation-minus-lag branch, not additional subtraction"
+                }
+              ]
+            }
+          },
+          {
+            "name": "combined_lag2_stale10",
+            "method": "RECALCULATED_FROZEN_STRESS_LAW",
+            "law": {
+              "type": "continuous_mixture",
+              "components": [
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "40",
+                  "participation_upper": "44",
+                  "lag_lower": "2",
+                  "lag_upper": "3",
+                  "weight": "0.027000"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "40",
+                  "participation_upper": "44",
+                  "lag_lower": "3",
+                  "lag_upper": "5",
+                  "weight": "0.067500"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "40",
+                  "participation_upper": "44",
+                  "lag_lower": "5",
+                  "lag_upper": "8",
+                  "weight": "0.033750"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "40",
+                  "participation_upper": "44",
+                  "lag_lower": "8",
+                  "lag_upper": "12",
+                  "weight": "0.006750"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "44",
+                  "participation_upper": "48",
+                  "lag_lower": "2",
+                  "lag_upper": "3",
+                  "weight": "0.072000"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "44",
+                  "participation_upper": "48",
+                  "lag_lower": "3",
+                  "lag_upper": "5",
+                  "weight": "0.180000"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "44",
+                  "participation_upper": "48",
+                  "lag_lower": "5",
+                  "lag_upper": "8",
+                  "weight": "0.090000"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "44",
+                  "participation_upper": "48",
+                  "lag_lower": "8",
+                  "lag_upper": "12",
+                  "weight": "0.018000"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "48",
+                  "participation_upper": "52",
+                  "lag_lower": "2",
+                  "lag_upper": "3",
+                  "weight": "0.054000"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "48",
+                  "participation_upper": "52",
+                  "lag_lower": "3",
+                  "lag_upper": "5",
+                  "weight": "0.135000"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "48",
+                  "participation_upper": "52",
+                  "lag_lower": "5",
+                  "lag_upper": "8",
+                  "weight": "0.067500"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "48",
+                  "participation_upper": "52",
+                  "lag_lower": "8",
+                  "lag_upper": "12",
+                  "weight": "0.013500"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "52",
+                  "participation_upper": "58",
+                  "lag_lower": "2",
+                  "lag_upper": "3",
+                  "weight": "0.027000"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "52",
+                  "participation_upper": "58",
+                  "lag_lower": "3",
+                  "lag_upper": "5",
+                  "weight": "0.067500"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "52",
+                  "participation_upper": "58",
+                  "lag_lower": "5",
+                  "lag_upper": "8",
+                  "weight": "0.033750"
+                },
+                {
+                  "kind": "uniform_difference",
+                  "participation_lower": "52",
+                  "participation_upper": "58",
+                  "lag_lower": "8",
+                  "lag_upper": "12",
+                  "weight": "0.006750"
+                },
+                {
+                  "kind": "uniform",
+                  "lower": "28",
+                  "upper": "38",
+                  "weight": ".10",
+                  "interpretation": "Last available stale national snapshot; replaces participation-minus-lag branch, not additional subtraction"
+                }
+              ]
+            }
+          }
+        ],
+        "risk_warnings": [
+          "High: Participation and reporting-lag weights uncalibrated; all bands conditional on resolvable headline.",
+          "Sensitivity ranges are not confidence intervals",
+          "Confidence slider is not an event probability",
+          "Payout accounting remains unconfirmed; observed scaling evidence is separate"
+        ],
+        "limitations": [
+          "2022 about40.8m is secondary approximate midday observation, not exact noon",
+          "2018 and2022 final vintages do not identify election-eve noon",
+          "Upstream state pipeline not publicly obtained; front-end latest-row carry-forward directly corroborated by code/comment",
+          "Current Oct7 count cannot be linearly extrapolated through later voting-window starts",
+          "No fitted turnout, latency, outage weights or forecast-error validation",
+          "Returned/received not identical to fully accepted in every state; headline governs",
+          "Complete outage fallback and displayed-value rounding unspecified"
+        ]
+      },
+      "original_input_sha256": "cfdde4a9d7c5794bbefa4c4929fb425ac8286720e075c87601ffe920e541d5c1"
+    }
+  },
+  "source_calculations": {
+    "desktop_20261007_v1": {
+      "script": "source_models/desktop_20261007_v1/calculate.py",
+      "inputs": [
+        "US2026.csv"
+      ]
+    }
+  }
+}

@@ -1,0 +1,934 @@
+{
+  "round": {
+    "number": 6,
+    "complete": true,
+    "started_at": "2026-11-09T03:39:12.048981+00:00",
+    "started_at_kind": "Local intake record creation, not official competition start; existing project loader convention.",
+    "competition_started_at": null,
+    "timezone": "Europe/London",
+    "expected_lock_at": null,
+    "lock_time_confirmed": false,
+    "confirmed_lock_at": null,
+    "definition_updated_at": "2026-11-09T03:39:12.048981+00:00",
+    "round_number_source": "Participant labels the ten supplied screenshots Round 6.",
+    "timing_source": "No round opening/locking timestamp appears in the ten screenshots.",
+    "intake_scope": "Screenshot transcription only; no research, forecast, probability, stake decision, approval, submission or outcome."
+  },
+  "dashboard_observation": {
+    "starting_coins": 10000,
+    "available_observed": 10000,
+    "already_staked_observed": 0,
+    "min_stake": 250,
+    "max_stake": 2500,
+    "stake_slider_default_observed": 1000,
+    "forecast_fields": "All blank",
+    "confidence_required": true,
+    "confidence_range": [
+      0,
+      100
+    ],
+    "confidence_initial_status_exact": "Not set — drag to answer",
+    "confidence_scoring_role": "UNKNOWN",
+    "points_observed": null,
+    "bonuses_observed": null,
+    "source_page": "https://jpmorgan.amplifyme.com/",
+    "no_actual_bets_note": "A default 1,000 slider is not a chosen/submitted stake. All shown forms have blank forecasts, confidence not set, and zero already staked."
+  },
+  "provenance": {
+    "recorded_at": "2026-11-09T03:39:12.048981+00:00",
+    "source": "Ten participant-supplied screenshots",
+    "official_text_status": "Platform wording transcribed exactly; release dates/background claims not independently verified.",
+    "evidence_manifest": "data/round_06/evidence/20261109/manifest.json",
+    "normalization": "Line wraps and bullet layout normalized; wording, signs, precision, numeric tolerances and payouts retained."
+  },
+  "questions": [
+    {
+      "question_id": "Q01",
+      "title": "India October headline CPI inflation",
+      "title_provenance": "Analytical label; verbatim official question retained below.",
+      "wording": "On Thursday, November 12, India’s Ministry of Statistics and Programme Implementation will publish consumer price inflation for October. What will be the official headline annual inflation rate reported for October?",
+      "analysis_category": "India October headline CPI inflation",
+      "analysis_category_provenance": "Intake organizational label, not an official competition category.",
+      "unit": "percentage_points",
+      "forecast_decimal_places": 2,
+      "input_exact": "Enter your prediction to two decimal places, e.g., 2.35%",
+      "resolution": {
+        "authority": "India Ministry of Statistics and Programme Implementation (MoSPI)",
+        "definition": "Resolves on the headline year-on-year inflation rate for the All-India CPI (Combined), October 2026, as first published by MoSPI on November 12, to two decimal places. Later revisions do not change the result.",
+        "scheduled_at": "2026-11-12T16:00:00+05:30",
+        "scheduled_date": "2026-11-12",
+        "first_publication_only": true,
+        "time_kind": "scheduled_publication_or_announcement",
+        "timestamp_basis": "Date/time transcribed from question, Background or How this resolves; numeric offset is a timezone conversion. Null means no exact time shown.",
+        "source_url_in_ui": null,
+        "source_link_status": "Authority named in screenshot; no authoritative data-source URL shown.",
+        "correction_rule_exact": "Later revisions do not change the result.",
+        "reference_period": "2026-10",
+        "comparison": "Year-on-year",
+        "population": "All-India rural and urban combined"
+      },
+      "background_exact": [
+        "The All-India Consumer Price Index (Combined) measures the change in prices paid by households across rural and urban India.",
+        "It is published by the Ministry of Statistics and Programme Implementation (MoSPI) at 16:00 India time on Thursday, November 12.",
+        "The Reserve Bank of India targets 4% inflation, with a tolerance band of two percentage points either side.",
+        "A published survey median exists for this figure."
+      ],
+      "consensus_forecast_published": true,
+      "confidence_prompt_exact": "How confident are you that your forecast lands within ±0.25%?",
+      "confidence_event": "Within partial tolerance, including the nested bullseye event; endpoint inclusivity not explicitly defined in the screenshot.",
+      "confidence_required": true,
+      "confidence_range": [
+        0,
+        100
+      ],
+      "confidence_initial_status_exact": "Not set — drag to answer",
+      "confidence_endpoint_labels_exact": [
+        "Not at all (0)",
+        "Certain (100)"
+      ],
+      "stake_initial_reference": 1000,
+      "min_stake": 250,
+      "max_stake": 2500,
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "0.14",
+        "partial_tolerance": "0.25",
+        "bullseye_payout_at_reference_stake": 2500,
+        "partial_payout_at_reference_stake": 1750,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±0.14%",
+        "partial_display_exact": "within ±0.25%",
+        "promotional_badge_exact": "Earn up to 1.5x",
+        "miss_display_exact": "0 • stake lost",
+        "band_interpretation_status": "Numeric widths preserved exactly. Absolute-error and inclusive-endpoint classification are existing project conventions, not newly verified interface mechanics."
+      },
+      "bonus": null,
+      "notes": [
+        "Target is headline Combined CPI, not core CPI, food inflation or month-on-month change.",
+        "Displayed percent tolerances are stored on the entered percentage-number scale, i.e. percentage points under the project convention."
+      ],
+      "source": {
+        "document": "data/round_06/official-intake-reference.json",
+        "section": "Q01",
+        "source_page": "https://jpmorgan.amplifyme.com/",
+        "screenshot": "data/round_06/evidence/20261109/Q01.png",
+        "original_filename": "Screenshot 2026-11-09 at 03.29.39.png",
+        "screenshot_sha256": "80132f659625f771c1e0de8f447b45fb6d3b2f500c374076839cdfd31030493f",
+        "captured_at": null,
+        "capture_filename_wall_clock": "2026-11-09T03:29:39",
+        "status": "Transcribed from participant-supplied screenshot; not independently verified against the publisher or live site."
+      },
+      "research_inputs_needed": [
+        "MoSPI first-release CPI Combined history and October 2025 base.",
+        "Current survey median, field dates and pre-lock availability.",
+        "Matched-horizon vintage forecast errors; food, fuel and rural/urban component evidence."
+      ],
+      "analysis_path": "questions/q01_india_inflation/analysis.md"
+    },
+    {
+      "question_id": "Q02",
+      "title": "Canada October headline CPI inflation",
+      "title_provenance": "Analytical label; verbatim official question retained below.",
+      "wording": "On Monday, November 16, Statistics Canada will publish the Consumer Price Index for October. What will be the official headline annual inflation rate reported for October?",
+      "analysis_category": "Canada October headline CPI inflation",
+      "analysis_category_provenance": "Intake organizational label, not an official competition category.",
+      "unit": "percentage_points",
+      "forecast_decimal_places": 1,
+      "input_exact": "Enter your prediction to one decimal place, e.g., 2.4%",
+      "resolution": {
+        "authority": "Statistics Canada",
+        "definition": "Resolves on the headline year-on-year change in the all-items Consumer Price Index for October 2026, not seasonally adjusted, as first published by Statistics Canada on November 16, to one decimal place. Later revisions do not change the result.",
+        "scheduled_at": "2026-11-16T08:30:00-05:00",
+        "scheduled_date": "2026-11-16",
+        "first_publication_only": true,
+        "time_kind": "scheduled_publication_or_announcement",
+        "timestamp_basis": "Date/time transcribed from question, Background or How this resolves; numeric offset is a timezone conversion. Null means no exact time shown.",
+        "source_url_in_ui": null,
+        "source_link_status": "Authority named in screenshot; no authoritative data-source URL shown.",
+        "correction_rule_exact": "Later revisions do not change the result.",
+        "reference_period": "2026-10",
+        "comparison": "Year-on-year",
+        "seasonally_adjusted": false
+      },
+      "background_exact": [
+        "The Consumer Price Index measures the change in prices paid by Canadian households for a fixed basket of goods and services, including food, shelter, transport and clothing.",
+        "Statistics Canada publishes it at 08:30 Eastern time on Monday, November 16, in its daily bulletin, The Daily.",
+        "The Bank of Canada targets 2% inflation, within a range of 1% to 3%.",
+        "A published survey median exists for this figure."
+      ],
+      "consensus_forecast_published": true,
+      "confidence_prompt_exact": "How confident are you that your forecast lands within ±0.2%?",
+      "confidence_event": "Within partial tolerance, including the nested bullseye event; endpoint inclusivity not explicitly defined in the screenshot.",
+      "confidence_required": true,
+      "confidence_range": [
+        0,
+        100
+      ],
+      "confidence_initial_status_exact": "Not set — drag to answer",
+      "confidence_endpoint_labels_exact": [
+        "Not at all (0)",
+        "Certain (100)"
+      ],
+      "stake_initial_reference": 1000,
+      "min_stake": 250,
+      "max_stake": 2500,
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "0.11",
+        "partial_tolerance": "0.2",
+        "bullseye_payout_at_reference_stake": 2500,
+        "partial_payout_at_reference_stake": 1750,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±0.11%",
+        "partial_display_exact": "within ±0.2%",
+        "promotional_badge_exact": "Earn up to 1.5x",
+        "miss_display_exact": "0 • stake lost",
+        "band_interpretation_status": "Numeric widths preserved exactly. Absolute-error and inclusive-endpoint classification are existing project conventions, not newly verified interface mechanics."
+      },
+      "bonus": null,
+      "notes": [],
+      "source": {
+        "document": "data/round_06/official-intake-reference.json",
+        "section": "Q02",
+        "source_page": "https://jpmorgan.amplifyme.com/",
+        "screenshot": "data/round_06/evidence/20261109/Q02.png",
+        "original_filename": "Screenshot 2026-11-09 at 03.29.47.png",
+        "screenshot_sha256": "d6e35ac7b83e82b2d214cd86642828c3ec999c428ac462821aceabceabb54bb2",
+        "captured_at": null,
+        "capture_filename_wall_clock": "2026-11-09T03:29:47",
+        "status": "Transcribed from participant-supplied screenshot; not independently verified against the publisher or live site."
+      },
+      "research_inputs_needed": [
+        "Statistics Canada first-release all-items CPI history, October 2025 base and current index weights.",
+        "Current survey median and forecast vintages.",
+        "Matched-horizon forecast errors and gasoline, shelter and food component evidence."
+      ],
+      "analysis_path": "questions/q02_canada_inflation/analysis.md"
+    },
+    {
+      "question_id": "Q03",
+      "title": "Hospices de Beaune auction hammer total",
+      "title_provenance": "Analytical label; verbatim official question retained below.",
+      "wording": "Every year on the third Sunday of November, the Hospices de Beaune in Burgundy holds the world’s best-known charity wine auction, selling barrels from its own vineyards. It is watched as a barometer of demand for fine wine. What will be the total hammer price of the 2026 auction on Sunday, November 15, in € millions?",
+      "analysis_category": "Hospices de Beaune auction hammer total",
+      "analysis_category_provenance": "Intake organizational label, not an official competition category.",
+      "unit": "eur_millions",
+      "forecast_decimal_places": 1,
+      "input_exact": "Enter your prediction in € millions to one decimal place, e.g., 22.5",
+      "resolution": {
+        "authority": "Hospices de Beaune and Sotheby’s",
+        "definition": "Resolves on the total hammer price of the 2026 Hospices de Beaune wine auction held on November 15, including the Presidents’ Barrel and excluding buyers’ premium, as announced by the Hospices de Beaune and Sotheby’s at the close of the sale, in € millions to one decimal place.",
+        "scheduled_at": null,
+        "scheduled_date": "2026-11-15",
+        "first_publication_only": null,
+        "time_kind": "scheduled_publication_or_announcement",
+        "timestamp_basis": "Date/time transcribed from question, Background or How this resolves; numeric offset is a timezone conversion. Null means no exact time shown.",
+        "source_url_in_ui": null,
+        "source_link_status": "Authority named in screenshot; no authoritative data-source URL shown.",
+        "correction_rule_exact": null,
+        "included": [
+          "Presidents’ Barrel"
+        ],
+        "excluded": [
+          "Buyers’ premium"
+        ],
+        "announcement_time_description": "At close of sale / auction evening; no exact clock time supplied."
+      },
+      "background_exact": [
+        "The Hospices de Beaune is a historic charitable hospital founded in 1443; the auction proceeds fund its hospital and care work.",
+        "The wine is sold by the barrel, still young, to merchants and private buyers, who then mature and bottle it themselves; one special lot, the Presidents’ Barrel, is sold each year for named charities.",
+        "The sale is run with Sotheby’s, and the hammer total (the sum of winning bids, before buyers’ fees) is announced on the evening of the auction, Sunday, November 15.",
+        "No consensus forecast is published for the total."
+      ],
+      "consensus_forecast_published": false,
+      "confidence_prompt_exact": "How confident are you that your forecast lands within ±3?",
+      "confidence_event": "Within partial tolerance, including the nested bullseye event; endpoint inclusivity not explicitly defined in the screenshot.",
+      "confidence_required": true,
+      "confidence_range": [
+        0,
+        100
+      ],
+      "confidence_initial_status_exact": "Not set — drag to answer",
+      "confidence_endpoint_labels_exact": [
+        "Not at all (0)",
+        "Certain (100)"
+      ],
+      "stake_initial_reference": 1000,
+      "min_stake": 250,
+      "max_stake": 2500,
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "0.39",
+        "partial_tolerance": "3",
+        "bullseye_payout_at_reference_stake": 3500,
+        "partial_payout_at_reference_stake": 2250,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±0.39",
+        "partial_display_exact": "within ±3",
+        "promotional_badge_exact": "Earn up to 2.5x",
+        "miss_display_exact": "0 • stake lost",
+        "band_interpretation_status": "Numeric widths preserved exactly. Absolute-error and inclusive-endpoint classification are existing project conventions, not newly verified interface mechanics."
+      },
+      "bonus": null,
+      "notes": [],
+      "source": {
+        "document": "data/round_06/official-intake-reference.json",
+        "section": "Q03",
+        "source_page": "https://jpmorgan.amplifyme.com/",
+        "screenshot": "data/round_06/evidence/20261109/Q03.png",
+        "original_filename": "Screenshot 2026-11-09 at 03.29.56.png",
+        "screenshot_sha256": "5fb335bc3698cb532ba578b641a537234970fa87ff68ee40e791b56d9855e2d2",
+        "captured_at": null,
+        "capture_filename_wall_clock": "2026-11-09T03:29:56",
+        "status": "Transcribed from participant-supplied screenshot; not independently verified against the publisher or live site."
+      },
+      "research_inputs_needed": [
+        "2026 auction catalogue: barrel/lot count, wine mix, estimates and Presidents’ Barrel information.",
+        "Comparable historical hammer totals, volumes and average barrel prices, with fees consistently excluded.",
+        "Vintage, harvest size and current fine-wine demand evidence."
+      ],
+      "analysis_path": "questions/q03_hospices_de_beaune_auction/analysis.md"
+    },
+    {
+      "question_id": "Q04",
+      "title": "Singapore October electronics NODX growth",
+      "title_provenance": "Analytical label; verbatim official question retained below.",
+      "wording": "Singapore is a hub for semiconductor assembly and testing, and its monthly export figures are an early signal of global electronics demand. By what percentage will Singapore’s electronics non-oil domestic exports in October change compared with October 2025, as reported by Enterprise Singapore on Tuesday, November 17?",
+      "analysis_category": "Singapore October electronics NODX growth",
+      "analysis_category_provenance": "Intake organizational label, not an official competition category.",
+      "unit": "percentage_points",
+      "forecast_decimal_places": 1,
+      "input_exact": "Enter your prediction to one decimal place; negative if exports fell, e.g., 18.5 or -4.0",
+      "resolution": {
+        "authority": "Enterprise Singapore",
+        "definition": "Resolves on the year-on-year percentage change in electronics NODX for October 2026, as published by Enterprise Singapore on November 17, to one decimal place.",
+        "scheduled_at": "2026-11-17T08:30:00+08:00",
+        "scheduled_date": "2026-11-17",
+        "first_publication_only": null,
+        "time_kind": "scheduled_publication_or_announcement",
+        "timestamp_basis": "Date/time transcribed from question, Background or How this resolves; numeric offset is a timezone conversion. Null means no exact time shown.",
+        "source_url_in_ui": null,
+        "source_link_status": "Authority named in screenshot; no authoritative data-source URL shown.",
+        "correction_rule_exact": null,
+        "reference_period": "2026-10",
+        "comparison_period": "2025-10",
+        "comparison": "Year-on-year",
+        "negative_value_meaning": "Exports fell."
+      },
+      "background_exact": [
+        "Non-oil domestic exports (NODX) are goods made in Singapore and shipped abroad, excluding oil and re-exports of goods made elsewhere.",
+        "Enterprise Singapore publishes NODX on the 17th of each month at 08:30 Singapore time, split into electronics and non-electronics.",
+        "Electronics NODX covers integrated circuits, PCs, disk media, telecom equipment and parts.",
+        "No consensus forecast is published for the electronics component."
+      ],
+      "consensus_forecast_published": false,
+      "confidence_prompt_exact": "How confident are you that your forecast lands within ±10%?",
+      "confidence_event": "Within partial tolerance, including the nested bullseye event; endpoint inclusivity not explicitly defined in the screenshot.",
+      "confidence_required": true,
+      "confidence_range": [
+        0,
+        100
+      ],
+      "confidence_initial_status_exact": "Not set — drag to answer",
+      "confidence_endpoint_labels_exact": [
+        "Not at all (0)",
+        "Certain (100)"
+      ],
+      "stake_initial_reference": 1000,
+      "min_stake": 250,
+      "max_stake": 2500,
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "3.1",
+        "partial_tolerance": "10",
+        "bullseye_payout_at_reference_stake": 3000,
+        "partial_payout_at_reference_stake": 2000,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±3.1%",
+        "partial_display_exact": "within ±10%",
+        "promotional_badge_exact": "Earn up to 2x",
+        "miss_display_exact": "0 • stake lost",
+        "band_interpretation_status": "Numeric widths preserved exactly. Absolute-error and inclusive-endpoint classification are existing project conventions, not newly verified interface mechanics."
+      },
+      "bonus": null,
+      "notes": [
+        "Target is the electronics component, not total NODX.",
+        "Preserve ±3.1% and ±10% as shown; absolute entered-number interpretation is a project convention."
+      ],
+      "source": {
+        "document": "data/round_06/official-intake-reference.json",
+        "section": "Q04",
+        "source_page": "https://jpmorgan.amplifyme.com/",
+        "screenshot": "data/round_06/evidence/20261109/Q04.png",
+        "original_filename": "Screenshot 2026-11-09 at 03.30.02.png",
+        "screenshot_sha256": "2ba2d1b98f9142cb1cd2c414ea580d89838aa666611775aa87919bb56c4e5859",
+        "captured_at": null,
+        "capture_filename_wall_clock": "2026-11-09T03:30:02",
+        "status": "Transcribed from participant-supplied screenshot; not independently verified against the publisher or live site."
+      },
+      "research_inputs_needed": [
+        "Electronics-only NODX value and first-release growth history, including October 2025 base.",
+        "Electronics/semiconductor trade indicators available before lock; assess mismatch to electronics NODX.",
+        "Comparable residuals and separate electronics from total NODX, oil and re-exports."
+      ],
+      "analysis_path": "questions/q04_singapore_electronics_exports/analysis.md"
+    },
+    {
+      "question_id": "Q05",
+      "title": "ICE-certified Arabica coffee stock change",
+      "title_provenance": "Analytical label; verbatim official question retained below.",
+      "wording": "Coffee that can be delivered against the benchmark Arabica futures contract must be graded and stored in warehouses licensed by the exchange, and ICE publishes how much is held there every day. By how many bags will ICE-certified Arabica coffee stocks change between the report of Wednesday, November 11 and the report of Friday, November 20?",
+      "analysis_category": "ICE-certified Arabica coffee stock change",
+      "analysis_category_provenance": "Intake organizational label, not an official competition category.",
+      "unit": "bags_60kg",
+      "forecast_decimal_places": 0,
+      "input_exact": "Enter your prediction as a whole number of 60-kg bags; negative if stocks fell, e.g., -12500 or 8000",
+      "resolution": {
+        "authority": "ICE Futures US daily Coffee “C” certified stock reports",
+        "definition": "Resolves on the ICE Coffee “C” certified stocks figure, in 60-kg bags, in ICE’s daily certified stock report dated November 20, 2026, minus the figure in the report dated November 11, 2026. If no report is dated November 11, the most recent report before it is used.",
+        "scheduled_at": null,
+        "scheduled_date": "2026-11-20",
+        "first_publication_only": null,
+        "time_kind": "scheduled_publication_or_announcement",
+        "timestamp_basis": "Date/time transcribed from question, Background or How this resolves; numeric offset is a timezone conversion. Null means no exact time shown.",
+        "source_url_in_ui": null,
+        "source_link_status": "Authority named in screenshot; no authoritative data-source URL shown.",
+        "correction_rule_exact": null,
+        "baseline_report_date": "2026-11-11",
+        "end_report_date": "2026-11-20",
+        "baseline_fallback": "Most recent report before November 11 if none is dated November 11.",
+        "calculation": "November 20 stock level minus baseline stock level",
+        "negative_value_meaning": "Stocks fell."
+      },
+      "background_exact": [
+        "ICE Futures US runs the Coffee “C” contract, the world benchmark for Arabica coffee.",
+        "Certified stocks are bags that have passed the exchange’s grading and sit in licensed warehouses in the US and Europe, ready for delivery against the contract.",
+        "ICE publishes the certified stock level every trading day; it rises when newly graded coffee is added and falls when coffee is withdrawn.",
+        "No consensus forecast is published for certified stocks."
+      ],
+      "consensus_forecast_published": false,
+      "confidence_prompt_exact": "How confident are you that your forecast lands within ±18000?",
+      "confidence_event": "Within partial tolerance, including the nested bullseye event; endpoint inclusivity not explicitly defined in the screenshot.",
+      "confidence_required": true,
+      "confidence_range": [
+        0,
+        100
+      ],
+      "confidence_initial_status_exact": "Not set — drag to answer",
+      "confidence_endpoint_labels_exact": [
+        "Not at all (0)",
+        "Certain (100)"
+      ],
+      "stake_initial_reference": 1000,
+      "min_stake": 250,
+      "max_stake": 2500,
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "10000",
+        "partial_tolerance": "18000",
+        "bullseye_payout_at_reference_stake": 2500,
+        "partial_payout_at_reference_stake": 1750,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±10000",
+        "partial_display_exact": "within ±18000",
+        "promotional_badge_exact": "Earn up to 1.5x",
+        "miss_display_exact": "0 • stake lost",
+        "band_interpretation_status": "Numeric widths preserved exactly. Absolute-error and inclusive-endpoint classification are existing project conventions, not newly verified interface mechanics."
+      },
+      "bonus": null,
+      "notes": [],
+      "source": {
+        "document": "data/round_06/official-intake-reference.json",
+        "section": "Q05",
+        "source_page": "https://jpmorgan.amplifyme.com/",
+        "screenshot": "data/round_06/evidence/20261109/Q05.png",
+        "original_filename": "Screenshot 2026-11-09 at 03.30.09.png",
+        "screenshot_sha256": "7533846509d371f524245cbceca1d1f9af0c1c040bd2495542ee527103083c77",
+        "captured_at": null,
+        "capture_filename_wall_clock": "2026-11-09T03:30:09",
+        "status": "Transcribed from participant-supplied screenshot; not independently verified against the publisher or live site."
+      },
+      "research_inputs_needed": [
+        "Exact November 11 baseline report, or most recent earlier report if absent.",
+        "Daily certified-stock history, additions/withdrawals and any grading/pending-stock evidence.",
+        "November 20 report for final settlement; do not substitute Robusta or general inventories."
+      ],
+      "analysis_path": "questions/q05_arabica_coffee_stock_change/analysis.md"
+    },
+    {
+      "question_id": "Q06",
+      "title": "Japan October visitors from mainland China",
+      "title_provenance": "Analytical label; verbatim official question retained below.",
+      "wording": "Mainland China has been one of Japan’s largest sources of tourists, and travel between the two countries is closely watched as a measure of both consumer demand and diplomatic relations. How many visitors from mainland China will the Japan National Tourism Organization report for October, in its estimate due on Wednesday, November 18, in thousands?",
+      "analysis_category": "Japan October visitors from mainland China",
+      "analysis_category_provenance": "Intake organizational label, not an official competition category.",
+      "unit": "thousand_visitors",
+      "forecast_decimal_places": 0,
+      "input_exact": "Enter your prediction in thousands of visitors as a whole number, e.g., 450",
+      "resolution": {
+        "authority": "Japan National Tourism Organization (JNTO)",
+        "definition": "Resolves on JNTO’s preliminary estimate of visitor arrivals from China (mainland) for October 2026, as first published on November 18, rounded to the nearest thousand.",
+        "scheduled_at": null,
+        "scheduled_date": "2026-11-18",
+        "first_publication_only": true,
+        "time_kind": "scheduled_publication_or_announcement",
+        "timestamp_basis": "Date/time transcribed from question, Background or How this resolves; numeric offset is a timezone conversion. Null means no exact time shown.",
+        "source_url_in_ui": null,
+        "source_link_status": "Authority named in screenshot; no authoritative data-source URL shown.",
+        "correction_rule_exact": null,
+        "reference_period": "2026-10",
+        "population": "China (mainland), country of residence",
+        "excluded": [
+          "Hong Kong",
+          "Taiwan"
+        ],
+        "raw_unit": "persons",
+        "conversion_to_answer_unit": "Divide persons by 1000 and round to nearest whole thousand.",
+        "tie_breaking_rule": null
+      },
+      "background_exact": [
+        "The Japan National Tourism Organization (JNTO) publishes monthly estimates of foreign visitor arrivals by country of residence, usually on a Wednesday in the middle of the following month.",
+        "The figures are based on immigration records and count people arriving in Japan, not trips booked.",
+        "Mainland China is reported separately from Hong Kong and Taiwan.",
+        "No consensus forecast is published for this figure."
+      ],
+      "consensus_forecast_published": false,
+      "confidence_prompt_exact": "How confident are you that your forecast lands within ±60?",
+      "confidence_event": "Within partial tolerance, including the nested bullseye event; endpoint inclusivity not explicitly defined in the screenshot.",
+      "confidence_required": true,
+      "confidence_range": [
+        0,
+        100
+      ],
+      "confidence_initial_status_exact": "Not set — drag to answer",
+      "confidence_endpoint_labels_exact": [
+        "Not at all (0)",
+        "Certain (100)"
+      ],
+      "stake_initial_reference": 1000,
+      "min_stake": 250,
+      "max_stake": 2500,
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "19",
+        "partial_tolerance": "60",
+        "bullseye_payout_at_reference_stake": 3000,
+        "partial_payout_at_reference_stake": 2000,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±19",
+        "partial_display_exact": "within ±60",
+        "promotional_badge_exact": "Earn up to 2x",
+        "miss_display_exact": "0 • stake lost",
+        "band_interpretation_status": "Numeric widths preserved exactly. Absolute-error and inclusive-endpoint classification are existing project conventions, not newly verified interface mechanics."
+      },
+      "bonus": null,
+      "notes": [],
+      "source": {
+        "document": "data/round_06/official-intake-reference.json",
+        "section": "Q06",
+        "source_page": "https://jpmorgan.amplifyme.com/",
+        "screenshot": "data/round_06/evidence/20261109/Q06.png",
+        "original_filename": "Screenshot 2026-11-09 at 03.30.16.png",
+        "screenshot_sha256": "07e1f493be0501a2789bdb3d20ad784bcdbb266748d1217acdf04a2cfa5e89ef",
+        "captured_at": null,
+        "capture_filename_wall_clock": "2026-11-09T03:30:16",
+        "status": "Transcribed from participant-supplied screenshot; not independently verified against the publisher or live site."
+      },
+      "research_inputs_needed": [
+        "JNTO mainland-China monthly arrivals, preliminary vintages and October seasonality.",
+        "Golden Week timing, routes/capacity, immigration and diplomatic/travel-policy evidence available before lock.",
+        "Convert raw persons to thousands, then follow stated rounding; exclude Hong Kong and Taiwan."
+      ],
+      "analysis_path": "questions/q06_japan_visitors_from_china/analysis.md"
+    },
+    {
+      "question_id": "Q07",
+      "title": "Japan weekly foreign equity net purchases",
+      "title_provenance": "Analytical label; verbatim official question retained below.",
+      "wording": "Japan’s Ministry of Finance reports every Thursday how much foreign investors bought or sold of Japanese shares in the previous week. What will be non-residents’ net purchases of Japanese equities for the week of Sunday, November 8 to Saturday, November 14, as published on Thursday, November 19, in ¥ billions?",
+      "analysis_category": "Japan weekly foreign equity net purchases",
+      "analysis_category_provenance": "Intake organizational label, not an official competition category.",
+      "unit": "jpy_billions",
+      "forecast_decimal_places": 0,
+      "input_exact": "Enter your prediction in ¥ billions as a whole number; negative if foreigners were net sellers, e.g., 350 or -420",
+      "resolution": {
+        "authority": "Japan Ministry of Finance — International Transactions in Securities",
+        "definition": "Resolves on non-residents’ net purchases of Japanese equity and investment fund shares for the week of November 8–14, 2026, as published by Japan’s Ministry of Finance on November 19, converted to ¥ billions and rounded to the nearest whole number.",
+        "scheduled_at": "2026-11-19T08:50:00+09:00",
+        "scheduled_date": "2026-11-19",
+        "first_publication_only": null,
+        "time_kind": "scheduled_publication_or_announcement",
+        "timestamp_basis": "Date/time transcribed from question, Background or How this resolves; numeric offset is a timezone conversion. Null means no exact time shown.",
+        "source_url_in_ui": null,
+        "source_link_status": "Authority named in screenshot; no authoritative data-source URL shown.",
+        "correction_rule_exact": null,
+        "reference_period_start": "2026-11-08",
+        "reference_period_end": "2026-11-14",
+        "raw_unit": "JPY 100 million",
+        "conversion_to_answer_unit": "Divide original reported value by 10; round to nearest whole JPY billion.",
+        "negative_value_meaning": "Foreigners were net sellers.",
+        "tie_breaking_rule": null
+      },
+      "background_exact": [
+        "Foreign investors are the largest buyers and sellers on the Tokyo Stock Exchange, so their weekly flows are closely followed in Japan.",
+        "The Ministry of Finance publishes “International Transactions in Securities” weekly, at 08:50 Tokyo time on Thursdays, based on reports from major investors.",
+        "Net purchases are purchases minus sales of Japanese equity and investment fund shares by non-residents; the Ministry reports figures in units of ¥100 million.",
+        "No consensus forecast is published for these flows."
+      ],
+      "consensus_forecast_published": false,
+      "confidence_prompt_exact": "How confident are you that your forecast lands within ±450?",
+      "confidence_event": "Within partial tolerance, including the nested bullseye event; endpoint inclusivity not explicitly defined in the screenshot.",
+      "confidence_required": true,
+      "confidence_range": [
+        0,
+        100
+      ],
+      "confidence_initial_status_exact": "Not set — drag to answer",
+      "confidence_endpoint_labels_exact": [
+        "Not at all (0)",
+        "Certain (100)"
+      ],
+      "stake_initial_reference": 1000,
+      "min_stake": 250,
+      "max_stake": 2500,
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "60",
+        "partial_tolerance": "450",
+        "bullseye_payout_at_reference_stake": 3500,
+        "partial_payout_at_reference_stake": 2250,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±60",
+        "partial_display_exact": "within ±450",
+        "promotional_badge_exact": "Earn up to 2.5x",
+        "miss_display_exact": "0 • stake lost",
+        "band_interpretation_status": "Numeric widths preserved exactly. Absolute-error and inclusive-endpoint classification are existing project conventions, not newly verified interface mechanics."
+      },
+      "bonus": null,
+      "notes": [],
+      "source": {
+        "document": "data/round_06/official-intake-reference.json",
+        "section": "Q07",
+        "source_page": "https://jpmorgan.amplifyme.com/",
+        "screenshot": "data/round_06/evidence/20261109/Q07.png",
+        "original_filename": "Screenshot 2026-11-09 at 03.30.23.png",
+        "screenshot_sha256": "bdbbbabbc1aeccc49ea57d04cf345efcb3fb45bed3dcd3d16441592e2feec568",
+        "captured_at": null,
+        "capture_filename_wall_clock": "2026-11-09T03:30:23",
+        "status": "Transcribed from participant-supplied screenshot; not independently verified against the publisher or live site."
+      },
+      "research_inputs_needed": [
+        "Ministry of Finance non-resident equity and investment-fund weekly net purchases in original units.",
+        "Reference-week November 8–14 market flows, price/FX moves and trading calendar; assess proxies separately.",
+        "Convert ¥100 million units to ¥ billions by dividing by 10, then round; preserve sign."
+      ],
+      "analysis_path": "questions/q07_japan_foreign_equity_flows/analysis.md"
+    },
+    {
+      "question_id": "Q08",
+      "title": "US Thanksgiving dinner cost for ten",
+      "title_provenance": "Analytical label; verbatim official question retained below.",
+      "wording": "Every November, the American Farm Bureau Federation surveys the price of a classic Thanksgiving dinner: turkey, stuffing, sweet potatoes, cranberries, pumpkin pie and more. What will the Farm Bureau report on Wednesday, November 18 as the average cost of the 2026 Thanksgiving dinner for ten people, in US dollars?",
+      "analysis_category": "US Thanksgiving dinner cost for ten",
+      "analysis_category_provenance": "Intake organizational label, not an official competition category.",
+      "unit": "usd",
+      "forecast_decimal_places": 2,
+      "input_exact": "Enter your prediction in US dollars to two decimal places, e.g., 57.40",
+      "resolution": {
+        "authority": "American Farm Bureau Federation",
+        "definition": "Resolves on the average cost of the classic Thanksgiving dinner for ten people, as published in the American Farm Bureau Federation’s 2026 Thanksgiving dinner survey on November 18, in US dollars to two decimal places. Additional items on the Farm Bureau’s expanded menu are not included.",
+        "scheduled_at": null,
+        "scheduled_date": "2026-11-18",
+        "first_publication_only": null,
+        "time_kind": "scheduled_publication_or_announcement",
+        "timestamp_basis": "Date/time transcribed from question, Background or How this resolves; numeric offset is a timezone conversion. Null means no exact time shown.",
+        "source_url_in_ui": null,
+        "source_link_status": "Authority named in screenshot; no authoritative data-source URL shown.",
+        "correction_rule_exact": null,
+        "population": "Classic Thanksgiving dinner for ten people",
+        "excluded": [
+          "Additional expanded-menu items"
+        ]
+      },
+      "background_exact": [
+        "The American Farm Bureau Federation has run its Thanksgiving dinner survey every year since 1986, using volunteer shoppers across the country.",
+        "The classic menu stays the same each year, so the total is a simple, consistent measure of food price inflation.",
+        "The 2026 result is published on Wednesday, November 18.",
+        "No consensus forecast is published for this figure."
+      ],
+      "consensus_forecast_published": false,
+      "confidence_prompt_exact": "How confident are you that your forecast lands within ±2.2?",
+      "confidence_event": "Within partial tolerance, including the nested bullseye event; endpoint inclusivity not explicitly defined in the screenshot.",
+      "confidence_required": true,
+      "confidence_range": [
+        0,
+        100
+      ],
+      "confidence_initial_status_exact": "Not set — drag to answer",
+      "confidence_endpoint_labels_exact": [
+        "Not at all (0)",
+        "Certain (100)"
+      ],
+      "stake_initial_reference": 1000,
+      "min_stake": 250,
+      "max_stake": 2500,
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "1.25",
+        "partial_tolerance": "2.2",
+        "bullseye_payout_at_reference_stake": 2500,
+        "partial_payout_at_reference_stake": 1750,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±1.25",
+        "partial_display_exact": "within ±2.2",
+        "promotional_badge_exact": "Earn up to 1.5x",
+        "miss_display_exact": "0 • stake lost",
+        "band_interpretation_status": "Numeric widths preserved exactly. Absolute-error and inclusive-endpoint classification are existing project conventions, not newly verified interface mechanics."
+      },
+      "bonus": null,
+      "notes": [],
+      "source": {
+        "document": "data/round_06/official-intake-reference.json",
+        "section": "Q08",
+        "source_page": "https://jpmorgan.amplifyme.com/",
+        "screenshot": "data/round_06/evidence/20261109/Q08.png",
+        "original_filename": "Screenshot 2026-11-09 at 03.30.29.png",
+        "screenshot_sha256": "63c572e2254deb37694dd5f20ef5d934b52a8ad8f8c6372683830f09acc042c2",
+        "captured_at": null,
+        "capture_filename_wall_clock": "2026-11-09T03:30:29",
+        "status": "Transcribed from participant-supplied screenshot; not independently verified against the publisher or live site."
+      },
+      "research_inputs_needed": [
+        "Historical classic ten-person dinner totals and component quantities/prices, not expanded-menu totals.",
+        "Pre-release turkey, food and retail-price evidence matched to survey timing.",
+        "Exact November 18 classic-menu headline result for settlement."
+      ],
+      "analysis_path": "questions/q08_thanksgiving_dinner_cost/analysis.md"
+    },
+    {
+      "question_id": "Q09",
+      "title": "UNFCCC NDC submitting Parties",
+      "title_provenance": "Analytical label; verbatim official question retained below.",
+      "wording": "Under the Paris Agreement, every country is asked to submit a national climate plan, known as a Nationally Determined Contribution (NDC), to the UN. COP31 runs in Antalya, Türkiye, until Friday, November 20. How many countries will submit a new or updated NDC to the UN’s NDC Registry between 00:00 CET on Thursday, November 12 and 12:00 CET on Friday, November 20?",
+      "analysis_category": "UNFCCC NDC submitting Parties",
+      "analysis_category_provenance": "Intake organizational label, not an official competition category.",
+      "unit": "parties",
+      "forecast_decimal_places": 0,
+      "input_exact": "Enter your prediction as a whole number, e.g., 9",
+      "resolution": {
+        "authority": "UNFCCC NDC Registry; AmplifyME snapshot",
+        "definition": "Resolves on the number of Parties with an NDC on the UNFCCC NDC Registry showing a submission date between November 12 and November 20, 2026, as recorded by the AmplifyME team at 12:00 CET on November 20. Each Party counts once, however many documents or language versions it submits; the European Union counts as one Party.",
+        "scheduled_at": "2026-11-20T12:00:00+01:00",
+        "scheduled_date": "2026-11-20",
+        "first_publication_only": null,
+        "time_kind": "registry_snapshot",
+        "timestamp_basis": "Date/time transcribed from question, Background or How this resolves; numeric offset is a timezone conversion. Null means no exact time shown.",
+        "source_url_in_ui": null,
+        "source_link_status": "Authority named in screenshot; no authoritative data-source URL shown.",
+        "correction_rule_exact": null,
+        "window_start": "2026-11-12T00:00:00+01:00",
+        "window_end": "2026-11-20T12:00:00+01:00",
+        "window_timezone": "CET",
+        "counting_rule": "Unique Parties, not documents or language versions; EU counts as one Party.",
+        "later_registry_changes_rule": null
+      },
+      "background_exact": [
+        "NDCs set out each country’s targets for cutting greenhouse gas emissions; countries are expected to update them every five years.",
+        "The UN Framework Convention on Climate Change (UNFCCC) publishes every submitted NDC, with its submission date, on its public NDC Registry.",
+        "Countries often time new or updated plans to coincide with the annual climate summit.",
+        "No consensus forecast is published for this figure."
+      ],
+      "consensus_forecast_published": false,
+      "confidence_prompt_exact": "How confident are you that your forecast lands within ±4?",
+      "confidence_event": "Within partial tolerance, including the nested bullseye event; endpoint inclusivity not explicitly defined in the screenshot.",
+      "confidence_required": true,
+      "confidence_range": [
+        0,
+        100
+      ],
+      "confidence_initial_status_exact": "Not set — drag to answer",
+      "confidence_endpoint_labels_exact": [
+        "Not at all (0)",
+        "Certain (100)"
+      ],
+      "stake_initial_reference": 1000,
+      "min_stake": 250,
+      "max_stake": 2500,
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "1.2",
+        "partial_tolerance": "4",
+        "bullseye_payout_at_reference_stake": 3000,
+        "partial_payout_at_reference_stake": 2000,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±1.2",
+        "partial_display_exact": "within ±4",
+        "promotional_badge_exact": "Earn up to 2x",
+        "miss_display_exact": "0 • stake lost",
+        "band_interpretation_status": "Numeric widths preserved exactly. Absolute-error and inclusive-endpoint classification are existing project conventions, not newly verified interface mechanics."
+      },
+      "bonus": null,
+      "notes": [
+        "The question says countries, but the detailed resolution counts Parties and explicitly includes the EU as one.",
+        "The exact treatment of a timestamp equal to a window endpoint is not separately stated. Preserve the exact question and snapshot wording."
+      ],
+      "source": {
+        "document": "data/round_06/official-intake-reference.json",
+        "section": "Q09",
+        "source_page": "https://jpmorgan.amplifyme.com/",
+        "screenshot": "data/round_06/evidence/20261109/Q09.png",
+        "original_filename": "Screenshot 2026-11-09 at 03.30.36.png",
+        "screenshot_sha256": "586c00caa416714a407a82f0ddfff900d6bcb1cc0f720116e167d00ab1ab94a2",
+        "captured_at": null,
+        "capture_filename_wall_clock": "2026-11-09T03:30:36",
+        "status": "Transcribed from participant-supplied screenshot; not independently verified against the publisher or live site."
+      },
+      "research_inputs_needed": [
+        "Registry baseline before the window, submission dates, Party identifiers and existing update status.",
+        "Country/EU announcements and COP31 submission intentions, kept distinct from actual registry entries.",
+        "Deduplicate Parties across documents/languages; EU counts once; capture registry at the stated cutoff."
+      ],
+      "analysis_path": "questions/q09_un_climate_plan_submissions/analysis.md"
+    },
+    {
+      "question_id": "Q10",
+      "title": "US exchange IPOs priced in the window",
+      "title_provenance": "Analytical label; verbatim official question retained below.",
+      "wording": "Initial public offerings are a measure of how much appetite investors have for risk: companies list when they think buyers will pay a good price. How many companies will price an IPO on a US exchange between Thursday, November 12 and Friday, November 20, according to Renaissance Capital?",
+      "analysis_category": "US exchange IPOs priced in the window",
+      "analysis_category_provenance": "Intake organizational label, not an official competition category.",
+      "unit": "companies",
+      "forecast_decimal_places": 0,
+      "input_exact": "Enter your prediction as a whole number, e.g., 8",
+      "resolution": {
+        "authority": "Renaissance Capital US IPO calendar; AmplifyME snapshot",
+        "definition": "Resolves on the number of IPOs listed as priced between November 12 and November 20, 2026 on Renaissance Capital’s US IPO calendar, as recorded by the AmplifyME team at 18:00 ET on November 20.",
+        "scheduled_at": "2026-11-20T18:00:00-05:00",
+        "scheduled_date": "2026-11-20",
+        "first_publication_only": null,
+        "time_kind": "calendar_snapshot",
+        "timestamp_basis": "Date/time transcribed from question, Background or How this resolves; numeric offset is a timezone conversion. Null means no exact time shown.",
+        "source_url_in_ui": null,
+        "source_link_status": "Authority named in screenshot; no authoritative data-source URL shown.",
+        "correction_rule_exact": null,
+        "pricing_date_start": "2026-11-12",
+        "pricing_date_end": "2026-11-20",
+        "snapshot_at": "2026-11-20T18:00:00-05:00",
+        "excluded": [
+          "SPACs / blank-cheque companies",
+          "Funds",
+          "Very small deals under Renaissance Capital methodology"
+        ],
+        "very_small_deal_cutoff": null,
+        "trading_days_stated": 7
+      },
+      "background_exact": [
+        "An IPO “prices” when the company and its banks set the share price for the offering, usually the evening before trading begins.",
+        "Renaissance Capital, an IPO research firm, publishes a free calendar of priced IPOs on US exchanges.",
+        "Its count excludes blank-cheque companies (SPACs), funds and very small deals.",
+        "The window covers seven trading days."
+      ],
+      "consensus_forecast_published": null,
+      "confidence_prompt_exact": "How confident are you that your forecast lands within ±3?",
+      "confidence_event": "Within partial tolerance, including the nested bullseye event; endpoint inclusivity not explicitly defined in the screenshot.",
+      "confidence_required": true,
+      "confidence_range": [
+        0,
+        100
+      ],
+      "confidence_initial_status_exact": "Not set — drag to answer",
+      "confidence_endpoint_labels_exact": [
+        "Not at all (0)",
+        "Certain (100)"
+      ],
+      "stake_initial_reference": 1000,
+      "min_stake": 250,
+      "max_stake": 2500,
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "1.7",
+        "partial_tolerance": "3",
+        "bullseye_payout_at_reference_stake": 2500,
+        "partial_payout_at_reference_stake": 1750,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±1.7",
+        "partial_display_exact": "within ±3",
+        "promotional_badge_exact": "Earn up to 1.5x",
+        "miss_display_exact": "0 • stake lost",
+        "band_interpretation_status": "Numeric widths preserved exactly. Absolute-error and inclusive-endpoint classification are existing project conventions, not newly verified interface mechanics."
+      },
+      "bonus": null,
+      "notes": [
+        "Count priced IPOs, not scheduled IPOs, first trading days or all new listings.",
+        "No consensus-availability statement appears in this screenshot; stored as unknown."
+      ],
+      "source": {
+        "document": "data/round_06/official-intake-reference.json",
+        "section": "Q10",
+        "source_page": "https://jpmorgan.amplifyme.com/",
+        "screenshot": "data/round_06/evidence/20261109/Q10.png",
+        "original_filename": "Screenshot 2026-11-09 at 03.30.42.png",
+        "screenshot_sha256": "95fd9e336f967c4d1bc640f317f236f001e7482246ecd3b80065ed02cff3d110",
+        "captured_at": null,
+        "capture_filename_wall_clock": "2026-11-09T03:30:42",
+        "status": "Transcribed from participant-supplied screenshot; not independently verified against the publisher or live site."
+      },
+      "research_inputs_needed": [
+        "Renaissance Capital eligible IPO pipeline and scheduled pricing dates for November 12–20.",
+        "Filings, deal launches, priced notices, postponements and withdrawn deals; distinguish pricing date from first trading date.",
+        "Apply Renaissance exclusions; do not invent a numeric threshold for very small deals."
+      ],
+      "analysis_path": "questions/q10_us_ipo_pricings/analysis.md"
+    }
+  ]
+}

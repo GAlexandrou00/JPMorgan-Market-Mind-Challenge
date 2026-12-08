@@ -1,0 +1,1142 @@
+[
+  {
+    "round": 1,
+    "question_id": "Q01",
+    "entry_status": "entered",
+    "forecast": "3.6",
+    "confidence": 70,
+    "stake_coins": 2500,
+    "actual": "3.7",
+    "event": "bullseye",
+    "displayed_net_coins": 3750,
+    "total_return_coins": 6250,
+    "site_accuracy_percent": 83,
+    "source_refs": [
+      {
+        "source": "main_results",
+        "page": 2
+      },
+      {
+        "source": "supplemental_results",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "round": 1,
+    "question_id": "Q02",
+    "entry_status": "entered",
+    "forecast": "0.1",
+    "confidence": 55,
+    "stake_coins": 500,
+    "actual": ".1",
+    "event": "bullseye",
+    "displayed_net_coins": 750,
+    "total_return_coins": 1250,
+    "site_accuracy_percent": 100,
+    "source_refs": [
+      {
+        "source": "main_results",
+        "page": 3
+      },
+      {
+        "source": "supplemental_results",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "round": 1,
+    "question_id": "Q03",
+    "entry_status": "entered",
+    "forecast": "12.5",
+    "confidence": 40,
+    "stake_coins": 250,
+    "actual": "15.3",
+    "event": "partial_only",
+    "displayed_net_coins": 250,
+    "total_return_coins": 500,
+    "site_accuracy_percent": 69,
+    "source_refs": [
+      {
+        "source": "main_results",
+        "page": 4
+      },
+      {
+        "source": "supplemental_results",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "round": 1,
+    "question_id": "Q04",
+    "entry_status": "entered",
+    "forecast": "31",
+    "confidence": 55,
+    "stake_coins": 1000,
+    "actual": "33",
+    "event": "partial_only",
+    "displayed_net_coins": 1000,
+    "total_return_coins": 2000,
+    "site_accuracy_percent": 67,
+    "source_refs": [
+      {
+        "source": "main_results",
+        "page": 5
+      },
+      {
+        "source": "supplemental_results",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "round": 1,
+    "question_id": "Q05",
+    "entry_status": "entered",
+    "forecast": "2.04",
+    "confidence": 25,
+    "stake_coins": 250,
+    "actual": "4.96",
+    "event": "miss",
+    "displayed_net_coins": -250,
+    "total_return_coins": 0,
+    "site_accuracy_percent": 0,
+    "source_refs": [
+      {
+        "source": "main_results",
+        "page": 6
+      },
+      {
+        "source": "supplemental_results",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "round": 1,
+    "question_id": "Q06",
+    "entry_status": "entered",
+    "forecast": "15.82",
+    "confidence": 40,
+    "stake_coins": 250,
+    "actual": "16.01",
+    "event": "bullseye",
+    "displayed_net_coins": 375,
+    "total_return_coins": 625,
+    "site_accuracy_percent": 98,
+    "source_refs": [
+      {
+        "source": "main_results",
+        "page": 7
+      },
+      {
+        "source": "supplemental_results",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "round": 1,
+    "question_id": "Q07",
+    "entry_status": "entered",
+    "forecast": "85472",
+    "confidence": 55,
+    "stake_coins": 1750,
+    "actual": "68520",
+    "event": "miss",
+    "displayed_net_coins": -1750,
+    "total_return_coins": 0,
+    "site_accuracy_percent": 43,
+    "source_refs": [
+      {
+        "source": "main_results",
+        "page": 8
+      },
+      {
+        "source": "supplemental_results",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "round": 1,
+    "question_id": "Q08",
+    "entry_status": "entered",
+    "forecast": "44.6",
+    "confidence": 40,
+    "stake_coins": 2250,
+    "actual": "56.6",
+    "event": "miss",
+    "displayed_net_coins": -2250,
+    "total_return_coins": 0,
+    "site_accuracy_percent": 33,
+    "source_refs": [
+      {
+        "source": "main_results",
+        "page": 9
+      },
+      {
+        "source": "supplemental_results",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "round": 1,
+    "question_id": "Q09",
+    "entry_status": "entered",
+    "forecast": "186",
+    "confidence": 30,
+    "stake_coins": 1000,
+    "actual": "139",
+    "event": "miss",
+    "displayed_net_coins": -1000,
+    "total_return_coins": 0,
+    "site_accuracy_percent": 0,
+    "source_refs": [
+      {
+        "source": "main_results",
+        "page": 10
+      },
+      {
+        "source": "supplemental_results",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "round": 1,
+    "question_id": "Q10",
+    "entry_status": "entered",
+    "forecast": "66",
+    "confidence": 50,
+    "stake_coins": 250,
+    "actual": "77",
+    "event": "miss",
+    "displayed_net_coins": -250,
+    "total_return_coins": 0,
+    "site_accuracy_percent": 44,
+    "source_refs": [
+      {
+        "source": "main_results",
+        "page": 11
+      },
+      {
+        "source": "supplemental_results",
+        "page": 10
+      }
+    ]
+  },
+  {
+    "round": 2,
+    "question_id": "Q01",
+    "entry_status": "entered",
+    "forecast": "4.9",
+    "confidence": 69,
+    "stake_coins": 2500,
+    "actual": "4.7",
+    "event": "partial_only",
+    "displayed_net_coins": 1875,
+    "total_return_coins": 4375,
+    "site_accuracy_percent": 67,
+    "source_refs": [
+      {
+        "source": "main_results",
+        "page": 13
+      },
+      {
+        "source": "supplemental_results",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "round": 2,
+    "question_id": "Q02",
+    "entry_status": "entered",
+    "forecast": "4.4",
+    "confidence": 42,
+    "stake_coins": 750,
+    "actual": "4.5",
+    "event": "bullseye",
+    "displayed_net_coins": 1125,
+    "total_return_coins": 1875,
+    "site_accuracy_percent": 83,
+    "source_refs": [
+      {
+        "source": "main_results",
+        "page": 14
+      },
+      {
+        "source": "supplemental_results",
+        "page": 12
+      }
+    ]
+  },
+  {
+    "round": 2,
+    "question_id": "Q03",
+    "entry_status": "entered",
+    "forecast": "17",
+    "confidence": 10,
+    "stake_coins": 250,
+    "actual": "15",
+    "event": "partial_only",
+    "displayed_net_coins": 313,
+    "total_return_coins": 563,
+    "site_accuracy_percent": 87,
+    "source_refs": [
+      {
+        "source": "main_results",
+        "page": 15
+      },
+      {
+        "source": "supplemental_results",
+        "page": 13
+      }
+    ]
+  },
+  {
+    "round": 2,
+    "question_id": "Q04",
+    "entry_status": "entered",
+    "forecast": "6",
+    "confidence": 26,
+    "stake_coins": 1750,
+    "actual": "7",
+    "event": "bullseye",
+    "displayed_net_coins": 3500,
+    "total_return_coins": 5250,
+    "site_accuracy_percent": 93,
+    "source_refs": [
+      {
+        "source": "main_results",
+        "page": 16
+      },
+      {
+        "source": "supplemental_results",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "round": 2,
+    "question_id": "Q05",
+    "entry_status": "entered",
+    "forecast": "947",
+    "confidence": 60,
+    "stake_coins": 1250,
+    "actual": "945",
+    "event": "bullseye",
+    "displayed_net_coins": 1875,
+    "total_return_coins": 3125,
+    "site_accuracy_percent": 99,
+    "source_refs": [
+      {
+        "source": "main_results",
+        "page": 17
+      },
+      {
+        "source": "supplemental_results",
+        "page": 15
+      }
+    ]
+  },
+  {
+    "round": 2,
+    "question_id": "Q06",
+    "entry_status": "entered",
+    "forecast": "7",
+    "confidence": 12,
+    "stake_coins": 750,
+    "actual": "6",
+    "event": "partial_only",
+    "displayed_net_coins": 938,
+    "total_return_coins": 1688,
+    "site_accuracy_percent": 89,
+    "source_refs": [
+      {
+        "source": "main_results",
+        "page": 18
+      },
+      {
+        "source": "supplemental_results",
+        "page": 16
+      }
+    ]
+  },
+  {
+    "round": 2,
+    "question_id": "Q07",
+    "entry_status": "entered",
+    "forecast": "125.10",
+    "confidence": 34,
+    "stake_coins": 1750,
+    "actual": "128.24",
+    "event": "miss",
+    "displayed_net_coins": -1750,
+    "total_return_coins": 0,
+    "site_accuracy_percent": 58,
+    "source_refs": [
+      {
+        "source": "main_results",
+        "page": 19
+      },
+      {
+        "source": "supplemental_results",
+        "page": 17
+      }
+    ]
+  },
+  {
+    "round": 2,
+    "question_id": "Q08",
+    "entry_status": "entered",
+    "forecast": "145",
+    "confidence": 24,
+    "stake_coins": 500,
+    "actual": "113",
+    "event": "partial_only",
+    "displayed_net_coins": 500,
+    "total_return_coins": 1000,
+    "site_accuracy_percent": 89,
+    "source_refs": [
+      {
+        "source": "main_results",
+        "page": 20
+      },
+      {
+        "source": "supplemental_results",
+        "page": 18
+      }
+    ]
+  },
+  {
+    "round": 2,
+    "question_id": "Q09",
+    "entry_status": "entered",
+    "forecast": "-0.25",
+    "confidence": 20,
+    "stake_coins": 250,
+    "actual": ".72",
+    "event": "miss",
+    "displayed_net_coins": -250,
+    "total_return_coins": 0,
+    "site_accuracy_percent": 28,
+    "source_refs": [
+      {
+        "source": "main_results",
+        "page": 21
+      },
+      {
+        "source": "supplemental_results",
+        "page": 19
+      }
+    ]
+  },
+  {
+    "round": 2,
+    "question_id": "Q10",
+    "entry_status": "entered",
+    "forecast": "163",
+    "confidence": 32,
+    "stake_coins": 250,
+    "actual": "166",
+    "event": "bullseye",
+    "displayed_net_coins": 375,
+    "total_return_coins": 625,
+    "site_accuracy_percent": 93,
+    "source_refs": [
+      {
+        "source": "main_results",
+        "page": 22
+      },
+      {
+        "source": "supplemental_results",
+        "page": 20
+      }
+    ]
+  },
+  {
+    "round": 3,
+    "question_id": "Q01",
+    "entry_status": "entered",
+    "forecast": "0.1",
+    "confidence": 64,
+    "stake_coins": 2500,
+    "actual": "1.8",
+    "event": "miss",
+    "displayed_net_coins": -2500,
+    "total_return_coins": 0,
+    "site_accuracy_percent": 62,
+    "source_refs": [
+      {
+        "source": "main_results",
+        "page": 24
+      },
+      {
+        "source": "supplemental_results",
+        "page": 21
+      }
+    ]
+  },
+  {
+    "round": 3,
+    "question_id": "Q02",
+    "entry_status": "entered",
+    "forecast": "1.0",
+    "confidence": 51,
+    "stake_coins": 250,
+    "actual": "1.3",
+    "event": "miss",
+    "displayed_net_coins": -250,
+    "total_return_coins": 0,
+    "site_accuracy_percent": 50,
+    "source_refs": [
+      {
+        "source": "main_results",
+        "page": 26
+      },
+      {
+        "source": "supplemental_results",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "round": 3,
+    "question_id": "Q03",
+    "entry_status": "entered",
+    "forecast": "1.23",
+    "confidence": 52,
+    "stake_coins": 250,
+    "actual": "1.82",
+    "event": "miss",
+    "displayed_net_coins": -250,
+    "total_return_coins": 0,
+    "site_accuracy_percent": 51,
+    "source_refs": [
+      {
+        "source": "main_results",
+        "page": 27
+      },
+      {
+        "source": "supplemental_results",
+        "page": 23
+      }
+    ]
+  },
+  {
+    "round": 3,
+    "question_id": "Q04",
+    "entry_status": "entered",
+    "forecast": "2.2",
+    "confidence": 49,
+    "stake_coins": 250,
+    "actual": "4",
+    "event": "miss",
+    "displayed_net_coins": -250,
+    "total_return_coins": 0,
+    "site_accuracy_percent": 0,
+    "source_refs": [
+      {
+        "source": "main_results",
+        "page": 28
+      },
+      {
+        "source": "supplemental_results",
+        "page": 24
+      }
+    ]
+  },
+  {
+    "round": 3,
+    "question_id": "Q05",
+    "entry_status": "entered",
+    "forecast": "-30",
+    "confidence": 40,
+    "stake_coins": 250,
+    "actual": "84",
+    "event": "miss",
+    "displayed_net_coins": -250,
+    "total_return_coins": 0,
+    "site_accuracy_percent": 0,
+    "source_refs": [
+      {
+        "source": "main_results",
+        "page": 29
+      },
+      {
+        "source": "supplemental_results",
+        "page": 25
+      }
+    ]
+  },
+  {
+    "round": 3,
+    "question_id": "Q06",
+    "entry_status": "entered",
+    "forecast": "4.0",
+    "confidence": 73,
+    "stake_coins": 1000,
+    "actual": "3.8",
+    "event": "bullseye",
+    "displayed_net_coins": 2000,
+    "total_return_coins": 3000,
+    "site_accuracy_percent": 90,
+    "source_refs": [
+      {
+        "source": "main_results",
+        "page": 30
+      },
+      {
+        "source": "supplemental_results",
+        "page": 26
+      }
+    ]
+  },
+  {
+    "round": 3,
+    "question_id": "Q07",
+    "entry_status": "entered",
+    "forecast": "27.7",
+    "confidence": 80,
+    "stake_coins": 2500,
+    "actual": "27",
+    "event": "bullseye",
+    "displayed_net_coins": 3750,
+    "total_return_coins": 6250,
+    "site_accuracy_percent": 84,
+    "source_refs": [
+      {
+        "source": "main_results",
+        "page": 31
+      },
+      {
+        "source": "supplemental_results",
+        "page": 27
+      }
+    ]
+  },
+  {
+    "round": 3,
+    "question_id": "Q08",
+    "entry_status": "entered",
+    "forecast": "345.3",
+    "confidence": 83,
+    "stake_coins": 250,
+    "actual": "377.4",
+    "event": "miss",
+    "displayed_net_coins": -250,
+    "total_return_coins": 0,
+    "site_accuracy_percent": 29,
+    "source_refs": [
+      {
+        "source": "main_results",
+        "page": 32
+      },
+      {
+        "source": "supplemental_results",
+        "page": 28
+      }
+    ]
+  },
+  {
+    "round": 3,
+    "question_id": "Q09",
+    "entry_status": "entered",
+    "forecast": "2.5",
+    "confidence": 88,
+    "stake_coins": 2500,
+    "actual": "2.6",
+    "event": "partial_only",
+    "displayed_net_coins": 1875,
+    "total_return_coins": 4375,
+    "site_accuracy_percent": 78,
+    "source_refs": [
+      {
+        "source": "main_results",
+        "page": 33
+      },
+      {
+        "source": "supplemental_results",
+        "page": 29
+      }
+    ]
+  },
+  {
+    "round": 3,
+    "question_id": "Q10",
+    "entry_status": "entered",
+    "forecast": "92",
+    "confidence": 87,
+    "stake_coins": 250,
+    "actual": "73",
+    "event": "miss",
+    "displayed_net_coins": -250,
+    "total_return_coins": 0,
+    "site_accuracy_percent": 58,
+    "source_refs": [
+      {
+        "source": "main_results",
+        "page": 34
+      },
+      {
+        "source": "supplemental_results",
+        "page": 30
+      }
+    ]
+  },
+  {
+    "round": 4,
+    "question_id": "Q01",
+    "entry_status": "entered",
+    "forecast": "6.5",
+    "confidence": 79,
+    "stake_coins": 2500,
+    "actual": "6.7",
+    "event": "partial_only",
+    "displayed_net_coins": 1875,
+    "total_return_coins": 4375,
+    "site_accuracy_percent": 67,
+    "source_refs": [
+      {
+        "source": "main_results",
+        "page": 36
+      },
+      {
+        "source": "supplemental_results",
+        "page": 31
+      }
+    ]
+  },
+  {
+    "round": 4,
+    "question_id": "Q02",
+    "entry_status": "skipped",
+    "stake_coins": 0,
+    "source_refs": []
+  },
+  {
+    "round": 4,
+    "question_id": "Q03",
+    "entry_status": "skipped",
+    "stake_coins": 0,
+    "source_refs": []
+  },
+  {
+    "round": 4,
+    "question_id": "Q04",
+    "entry_status": "entered",
+    "forecast": "1040.65",
+    "confidence": 63,
+    "stake_coins": 1250,
+    "actual": "1041.37",
+    "event": "bullseye",
+    "displayed_net_coins": 1875,
+    "total_return_coins": 3125,
+    "site_accuracy_percent": 98,
+    "source_refs": [
+      {
+        "source": "main_results",
+        "page": 37
+      },
+      {
+        "source": "supplemental_results",
+        "page": 32
+      }
+    ]
+  },
+  {
+    "round": 4,
+    "question_id": "Q05",
+    "entry_status": "entered",
+    "forecast": "9",
+    "confidence": 70,
+    "stake_coins": 2500,
+    "actual": "6",
+    "event": "miss",
+    "displayed_net_coins": -2500,
+    "total_return_coins": 0,
+    "site_accuracy_percent": 0,
+    "source_refs": [
+      {
+        "source": "main_results",
+        "page": 38
+      },
+      {
+        "source": "supplemental_results",
+        "page": 33
+      }
+    ]
+  },
+  {
+    "round": 4,
+    "question_id": "Q06",
+    "entry_status": "skipped",
+    "stake_coins": 0,
+    "source_refs": []
+  },
+  {
+    "round": 4,
+    "question_id": "Q07",
+    "entry_status": "entered",
+    "forecast": "0.3",
+    "confidence": 61,
+    "stake_coins": 1330,
+    "actual": ".4",
+    "event": "partial_only",
+    "displayed_net_coins": 1330,
+    "total_return_coins": 2660,
+    "site_accuracy_percent": 78,
+    "source_refs": [
+      {
+        "source": "main_results",
+        "page": 39
+      },
+      {
+        "source": "supplemental_results",
+        "page": 34
+      }
+    ]
+  },
+  {
+    "round": 4,
+    "question_id": "Q08",
+    "entry_status": "skipped",
+    "stake_coins": 0,
+    "source_refs": []
+  },
+  {
+    "round": 4,
+    "question_id": "Q09",
+    "entry_status": "entered",
+    "forecast": "2.48",
+    "confidence": 69,
+    "stake_coins": 2420,
+    "actual": "2.46",
+    "event": "bullseye",
+    "displayed_net_coins": 4840,
+    "total_return_coins": 7260,
+    "site_accuracy_percent": 94,
+    "source_refs": [
+      {
+        "source": "main_results",
+        "page": 40
+      },
+      {
+        "source": "supplemental_results",
+        "page": 35
+      }
+    ]
+  },
+  {
+    "round": 4,
+    "question_id": "Q10",
+    "entry_status": "skipped",
+    "stake_coins": 0,
+    "source_refs": []
+  },
+  {
+    "round": 5,
+    "question_id": "Q01",
+    "entry_status": "skipped",
+    "stake_coins": 0,
+    "source_refs": []
+  },
+  {
+    "round": 5,
+    "question_id": "Q02",
+    "entry_status": "entered",
+    "forecast": "3.62",
+    "confidence": 62,
+    "stake_coins": 2230,
+    "actual": "3.75",
+    "event": "miss",
+    "displayed_net_coins": -2230,
+    "total_return_coins": 0,
+    "site_accuracy_percent": 57,
+    "source_refs": [
+      {
+        "source": "main_results",
+        "page": 42
+      },
+      {
+        "source": "supplemental_results",
+        "page": 36
+      }
+    ]
+  },
+  {
+    "round": 5,
+    "question_id": "Q03",
+    "entry_status": "entered",
+    "forecast": "0.60",
+    "confidence": 56,
+    "stake_coins": 475,
+    "actual": ".56",
+    "event": "bullseye",
+    "displayed_net_coins": 713,
+    "total_return_coins": 1188,
+    "site_accuracy_percent": 81,
+    "source_refs": [
+      {
+        "source": "main_results",
+        "page": 43
+      },
+      {
+        "source": "supplemental_results",
+        "page": 37
+      }
+    ]
+  },
+  {
+    "round": 5,
+    "question_id": "Q04",
+    "entry_status": "skipped",
+    "stake_coins": 0,
+    "source_refs": []
+  },
+  {
+    "round": 5,
+    "question_id": "Q05",
+    "entry_status": "entered",
+    "forecast": "48",
+    "confidence": 84,
+    "stake_coins": 2500,
+    "actual": "49",
+    "event": "bullseye",
+    "displayed_net_coins": 5000,
+    "total_return_coins": 7500,
+    "site_accuracy_percent": 94,
+    "source_refs": [
+      {
+        "source": "main_results",
+        "page": 44
+      },
+      {
+        "source": "supplemental_results",
+        "page": 38
+      }
+    ]
+  },
+  {
+    "round": 5,
+    "question_id": "Q06",
+    "entry_status": "skipped",
+    "stake_coins": 0,
+    "source_refs": []
+  },
+  {
+    "round": 5,
+    "question_id": "Q07",
+    "entry_status": "skipped",
+    "stake_coins": 0,
+    "source_refs": []
+  },
+  {
+    "round": 5,
+    "question_id": "Q08",
+    "entry_status": "entered",
+    "forecast": "21.8",
+    "confidence": 63,
+    "stake_coins": 2295,
+    "actual": "11.9",
+    "event": "partial_only",
+    "displayed_net_coins": 2295,
+    "total_return_coins": 4590,
+    "site_accuracy_percent": 82,
+    "source_refs": [
+      {
+        "source": "main_results",
+        "page": 45
+      },
+      {
+        "source": "supplemental_results",
+        "page": 39
+      }
+    ]
+  },
+  {
+    "round": 5,
+    "question_id": "Q09",
+    "entry_status": "skipped",
+    "stake_coins": 0,
+    "source_refs": []
+  },
+  {
+    "round": 5,
+    "question_id": "Q10",
+    "entry_status": "entered",
+    "forecast": "2.9",
+    "confidence": 99,
+    "stake_coins": 2500,
+    "actual": "2.6",
+    "event": "partial_only",
+    "displayed_net_coins": 1875,
+    "total_return_coins": 4375,
+    "site_accuracy_percent": 80,
+    "source_refs": [
+      {
+        "source": "main_results",
+        "page": 46
+      },
+      {
+        "source": "supplemental_results",
+        "page": 40
+      }
+    ]
+  },
+  {
+    "round": 6,
+    "question_id": "Q01",
+    "entry_status": "entered",
+    "forecast": "5.95",
+    "confidence": 74,
+    "stake_coins": 700,
+    "actual": "6.09",
+    "event": "bullseye",
+    "displayed_net_coins": 1050,
+    "total_return_coins": 1750,
+    "site_accuracy_percent": 81,
+    "source_refs": [
+      {
+        "source": "main_results",
+        "page": 48
+      },
+      {
+        "source": "supplemental_results",
+        "page": 41
+      }
+    ]
+  },
+  {
+    "round": 6,
+    "question_id": "Q02",
+    "entry_status": "skipped",
+    "stake_coins": 0,
+    "source_refs": []
+  },
+  {
+    "round": 6,
+    "question_id": "Q03",
+    "entry_status": "entered",
+    "forecast": "15.1",
+    "confidence": 74,
+    "stake_coins": 2100,
+    "actual": "14.4",
+    "event": "partial_only",
+    "displayed_net_coins": 2625,
+    "total_return_coins": 4725,
+    "site_accuracy_percent": 92,
+    "source_refs": [
+      {
+        "source": "main_results",
+        "page": 49
+      },
+      {
+        "source": "supplemental_results",
+        "page": 42
+      }
+    ]
+  },
+  {
+    "round": 6,
+    "question_id": "Q04",
+    "entry_status": "skipped",
+    "stake_coins": 0,
+    "source_refs": []
+  },
+  {
+    "round": 6,
+    "question_id": "Q05",
+    "entry_status": "skipped",
+    "stake_coins": 0,
+    "source_refs": []
+  },
+  {
+    "round": 6,
+    "question_id": "Q06",
+    "entry_status": "entered",
+    "forecast": "339",
+    "confidence": 75,
+    "stake_coins": 2200,
+    "actual": "380",
+    "event": "partial_only",
+    "displayed_net_coins": 2200,
+    "total_return_coins": 4400,
+    "site_accuracy_percent": 77,
+    "source_refs": [
+      {
+        "source": "main_results",
+        "page": 50
+      },
+      {
+        "source": "supplemental_results",
+        "page": 43
+      }
+    ]
+  },
+  {
+    "round": 6,
+    "question_id": "Q07",
+    "entry_status": "skipped",
+    "stake_coins": 0,
+    "source_refs": []
+  },
+  {
+    "round": 6,
+    "question_id": "Q08",
+    "entry_status": "skipped",
+    "stake_coins": 0,
+    "source_refs": []
+  },
+  {
+    "round": 6,
+    "question_id": "Q09",
+    "entry_status": "entered",
+    "forecast": "4",
+    "confidence": 83,
+    "stake_coins": 2500,
+    "actual": "3",
+    "event": "bullseye",
+    "displayed_net_coins": 5000,
+    "total_return_coins": 7500,
+    "site_accuracy_percent": 92,
+    "source_refs": [
+      {
+        "source": "main_results",
+        "page": 51
+      },
+      {
+        "source": "supplemental_results",
+        "page": 44
+      }
+    ]
+  },
+  {
+    "round": 6,
+    "question_id": "Q10",
+    "entry_status": "entered",
+    "forecast": "3",
+    "confidence": 95,
+    "stake_coins": 2500,
+    "actual": "3",
+    "event": "bullseye",
+    "displayed_net_coins": 3750,
+    "total_return_coins": 6250,
+    "site_accuracy_percent": 100,
+    "source_refs": [
+      {
+        "source": "main_results",
+        "page": 52
+      },
+      {
+        "source": "supplemental_results",
+        "page": 45
+      }
+    ]
+  }
+]

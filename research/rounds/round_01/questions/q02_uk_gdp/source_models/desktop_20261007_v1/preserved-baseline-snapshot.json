@@ -1,0 +1,596 @@
+{
+  "created_at": "2026-10-07T12:29:41.172416+00:00",
+  "folds": [
+    {
+      "actual": "0",
+      "actual_minus_prediction": {
+        "expanding_first_release_mean": "-11/60",
+        "last_first_release": "0",
+        "recent_three_first_release_mean": "-2/15",
+        "zero": "0"
+      },
+      "cutoff_proxy": "2024-09-04",
+      "latest_training_period": "2024-06",
+      "predictions": {
+        "expanding_first_release_mean": "11/60",
+        "last_first_release": "0",
+        "recent_three_first_release_mean": "2/15",
+        "zero": "0"
+      },
+      "target_period": "2024-07",
+      "target_release": "2024-09-11",
+      "train_count": 6
+    },
+    {
+      "actual": "1/5",
+      "actual_minus_prediction": {
+        "expanding_first_release_mean": "3/70",
+        "last_first_release": "1/5",
+        "recent_three_first_release_mean": "1/15",
+        "zero": "1/5"
+      },
+      "cutoff_proxy": "2024-10-04",
+      "latest_training_period": "2024-07",
+      "predictions": {
+        "expanding_first_release_mean": "11/70",
+        "last_first_release": "0",
+        "recent_three_first_release_mean": "2/15",
+        "zero": "0"
+      },
+      "target_period": "2024-08",
+      "target_release": "2024-10-11",
+      "train_count": 7
+    },
+    {
+      "actual": "-1/10",
+      "actual_minus_prediction": {
+        "expanding_first_release_mean": "-21/80",
+        "last_first_release": "-3/10",
+        "recent_three_first_release_mean": "-1/6",
+        "zero": "-1/10"
+      },
+      "cutoff_proxy": "2024-11-08",
+      "latest_training_period": "2024-08",
+      "predictions": {
+        "expanding_first_release_mean": "13/80",
+        "last_first_release": "1/5",
+        "recent_three_first_release_mean": "1/15",
+        "zero": "0"
+      },
+      "target_period": "2024-09",
+      "target_release": "2024-11-15",
+      "train_count": 8
+    },
+    {
+      "actual": "-1/10",
+      "actual_minus_prediction": {
+        "expanding_first_release_mean": "-7/30",
+        "last_first_release": "0",
+        "recent_three_first_release_mean": "-2/15",
+        "zero": "-1/10"
+      },
+      "cutoff_proxy": "2024-12-06",
+      "latest_training_period": "2024-09",
+      "predictions": {
+        "expanding_first_release_mean": "2/15",
+        "last_first_release": "-1/10",
+        "recent_three_first_release_mean": "1/30",
+        "zero": "0"
+      },
+      "target_period": "2024-10",
+      "target_release": "2024-12-13",
+      "train_count": 9
+    },
+    {
+      "actual": "1/10",
+      "actual_minus_prediction": {
+        "expanding_first_release_mean": "-1/100",
+        "last_first_release": "1/5",
+        "recent_three_first_release_mean": "1/10",
+        "zero": "1/10"
+      },
+      "cutoff_proxy": "2025-01-09",
+      "latest_training_period": "2024-10",
+      "predictions": {
+        "expanding_first_release_mean": "11/100",
+        "last_first_release": "-1/10",
+        "recent_three_first_release_mean": "0",
+        "zero": "0"
+      },
+      "target_period": "2024-11",
+      "target_release": "2025-01-16",
+      "train_count": 10
+    },
+    {
+      "actual": "2/5",
+      "actual_minus_prediction": {
+        "expanding_first_release_mean": "16/55",
+        "last_first_release": "3/10",
+        "recent_three_first_release_mean": "13/30",
+        "zero": "2/5"
+      },
+      "cutoff_proxy": "2025-02-06",
+      "latest_training_period": "2024-11",
+      "predictions": {
+        "expanding_first_release_mean": "6/55",
+        "last_first_release": "1/10",
+        "recent_three_first_release_mean": "-1/30",
+        "zero": "0"
+      },
+      "target_period": "2024-12",
+      "target_release": "2025-02-13",
+      "train_count": 11
+    },
+    {
+      "actual": "-1/10",
+      "actual_minus_prediction": {
+        "expanding_first_release_mean": "-7/30",
+        "last_first_release": "-1/2",
+        "recent_three_first_release_mean": "-7/30",
+        "zero": "-1/10"
+      },
+      "cutoff_proxy": "2025-03-07",
+      "latest_training_period": "2024-12",
+      "predictions": {
+        "expanding_first_release_mean": "2/15",
+        "last_first_release": "2/5",
+        "recent_three_first_release_mean": "2/15",
+        "zero": "0"
+      },
+      "target_period": "2025-01",
+      "target_release": "2025-03-14",
+      "train_count": 12
+    },
+    {
+      "actual": "1/2",
+      "actual_minus_prediction": {
+        "expanding_first_release_mean": "5/13",
+        "last_first_release": "3/5",
+        "recent_three_first_release_mean": "11/30",
+        "zero": "1/2"
+      },
+      "cutoff_proxy": "2025-04-04",
+      "latest_training_period": "2025-01",
+      "predictions": {
+        "expanding_first_release_mean": "3/26",
+        "last_first_release": "-1/10",
+        "recent_three_first_release_mean": "2/15",
+        "zero": "0"
+      },
+      "target_period": "2025-02",
+      "target_release": "2025-04-11",
+      "train_count": 13
+    },
+    {
+      "actual": "1/5",
+      "actual_minus_prediction": {
+        "expanding_first_release_mean": "2/35",
+        "last_first_release": "-3/10",
+        "recent_three_first_release_mean": "-1/15",
+        "zero": "1/5"
+      },
+      "cutoff_proxy": "2025-05-08",
+      "latest_training_period": "2025-02",
+      "predictions": {
+        "expanding_first_release_mean": "1/7",
+        "last_first_release": "1/2",
+        "recent_three_first_release_mean": "4/15",
+        "zero": "0"
+      },
+      "target_period": "2025-03",
+      "target_release": "2025-05-15",
+      "train_count": 14
+    },
+    {
+      "actual": "-3/10",
+      "actual_minus_prediction": {
+        "expanding_first_release_mean": "-67/150",
+        "last_first_release": "-1/2",
+        "recent_three_first_release_mean": "-1/2",
+        "zero": "-3/10"
+      },
+      "cutoff_proxy": "2025-06-05",
+      "latest_training_period": "2025-03",
+      "predictions": {
+        "expanding_first_release_mean": "11/75",
+        "last_first_release": "1/5",
+        "recent_three_first_release_mean": "1/5",
+        "zero": "0"
+      },
+      "target_period": "2025-04",
+      "target_release": "2025-06-12",
+      "train_count": 15
+    },
+    {
+      "actual": "-1/10",
+      "actual_minus_prediction": {
+        "expanding_first_release_mean": "-7/32",
+        "last_first_release": "1/5",
+        "recent_three_first_release_mean": "-7/30",
+        "zero": "-1/10"
+      },
+      "cutoff_proxy": "2025-07-04",
+      "latest_training_period": "2025-04",
+      "predictions": {
+        "expanding_first_release_mean": "19/160",
+        "last_first_release": "-3/10",
+        "recent_three_first_release_mean": "2/15",
+        "zero": "0"
+      },
+      "target_period": "2025-05",
+      "target_release": "2025-07-11",
+      "train_count": 16
+    },
+    {
+      "actual": "2/5",
+      "actual_minus_prediction": {
+        "expanding_first_release_mean": "5/17",
+        "last_first_release": "1/2",
+        "recent_three_first_release_mean": "7/15",
+        "zero": "2/5"
+      },
+      "cutoff_proxy": "2025-08-07",
+      "latest_training_period": "2025-05",
+      "predictions": {
+        "expanding_first_release_mean": "9/85",
+        "last_first_release": "-1/10",
+        "recent_three_first_release_mean": "-1/15",
+        "zero": "0"
+      },
+      "target_period": "2025-06",
+      "target_release": "2025-08-14",
+      "train_count": 17
+    }
+  ],
+  "kind": "real_archived_first_release_baseline_run",
+  "limitations": [
+    "Archive headline extraction, not a downloaded real-time database; historical corrections not independently checked.",
+    "2024 onward modest sample; no pandemic or full business-cycle validation.",
+    "Seven-days-before-release is a research cutoff proxy, not verified competition lock.",
+    "Historical prior first-release estimates used as baseline inputs, not latest revised-vintage indices.",
+    "Point-prediction errors and historical band counts are not calibrated current predictive probabilities."
+  ],
+  "metrics": {
+    "expanding_first_release_mean": {
+      "actual_minus_prediction_bias": -0.04318954534028063,
+      "bullseye_count": 3,
+      "mae": 0.22146323243749713,
+      "miss_count": 8,
+      "n": 12,
+      "partial_only_count": 1,
+      "rmse": 0.25544621873551165
+    },
+    "last_first_release": {
+      "actual_minus_prediction_bias": 0.03333333333333333,
+      "bullseye_count": 2,
+      "mae": 0.3,
+      "miss_count": 7,
+      "n": 12,
+      "partial_only_count": 3,
+      "rmse": 0.3535533905932738
+    },
+    "recent_three_first_release_mean": {
+      "actual_minus_prediction_bias": -0.002777777777777778,
+      "bullseye_count": 3,
+      "mae": 0.24166666666666667,
+      "miss_count": 6,
+      "n": 12,
+      "partial_only_count": 3,
+      "rmse": 0.2859357607212838
+    },
+    "zero": {
+      "actual_minus_prediction_bias": 0.09166666666666666,
+      "bullseye_count": 6,
+      "mae": 0.20833333333333334,
+      "miss_count": 4,
+      "n": 12,
+      "partial_only_count": 2,
+      "rmse": 0.25658007197234417
+    }
+  },
+  "records": [
+    {
+      "accessed_at": "2026-10-07T12:29:36.795458+00:00",
+      "first_release_growth": "1/5",
+      "headline_text": "Monthly real gross domestic product (GDP) is estimated to have grown by 0.2% in January 2024, following a fall of 0.1% in December 2023.",
+      "period": "2024-01",
+      "raw_artifact": "local-source",
+      "released_on": "2024-03-13",
+      "source_sha256": "5493f57b2696b43f862d68b2005fd440b2928b051da59101b85f624233f8b12a",
+      "status": "EXTRACTED",
+      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/january2024"
+    },
+    {
+      "accessed_at": "2026-10-07T12:29:36.797846+00:00",
+      "first_release_growth": "1/10",
+      "headline_text": "Monthly real gross domestic product (GDP) is estimated to have grown by 0.1% in February 2024, following growth of 0.3% in January 2024 (revised up from 0.2% growth in our previous publication).",
+      "period": "2024-02",
+      "raw_artifact": "local-source",
+      "released_on": "2024-04-12",
+      "source_sha256": "bdb3b43dcb5125d5b0b7bc9784e56182319459e5c1e947a876f25c785dbfbbe1",
+      "status": "EXTRACTED",
+      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/february2024"
+    },
+    {
+      "accessed_at": "2026-10-07T12:29:36.799194+00:00",
+      "first_release_growth": "2/5",
+      "headline_text": "Monthly real gross domestic product (GDP) is estimated to have grown by 0.4% in March 2024, following growth of 0.2% in February 2024 (revised up from 0.1% growth in our previous publication) and an unrevised growth of 0.3% in January 2024.",
+      "period": "2024-03",
+      "raw_artifact": "local-source",
+      "released_on": "2024-05-10",
+      "source_sha256": "6e16cf6e37b9c7a67714048735cf105d4a20c83d12783b4c88e719ce362a2e36",
+      "status": "EXTRACTED",
+      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/march2024"
+    },
+    {
+      "accessed_at": "2026-10-07T12:29:36.800459+00:00",
+      "first_release_growth": "0",
+      "headline_text": "Monthly real gross domestic product (GDP) is estimated to have shown no growth in April 2024, following growth of 0.4% in March 2024.",
+      "period": "2024-04",
+      "raw_artifact": "local-source",
+      "released_on": "2024-06-12",
+      "source_sha256": "401afc0f38e6c3ab50e325e6b7deeca2f53e7bba57b5905e9340e447ff75bf10",
+      "status": "EXTRACTED",
+      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/april2024"
+    },
+    {
+      "accessed_at": "2026-10-07T12:29:36.801788+00:00",
+      "first_release_growth": "2/5",
+      "headline_text": "Monthly real gross domestic product (GDP) is estimated to have grown by 0.4% in May 2024 after showing no growth in April 2024 (unrevised from our last publication).",
+      "period": "2024-05",
+      "raw_artifact": "local-source",
+      "released_on": "2024-07-11",
+      "source_sha256": "cc20b2dbef40fb9a987387c54b0105b25e5daeb9fd6c34305198063483c74451",
+      "status": "EXTRACTED",
+      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/may2024"
+    },
+    {
+      "accessed_at": "2026-10-07T12:29:36.803188+00:00",
+      "first_release_growth": "0",
+      "headline_text": "Monthly real gross domestic product (GDP) is estimated to have shown no growth in June 2024, following unrevised growth of 0.4% in May 2024.",
+      "period": "2024-06",
+      "raw_artifact": "local-source",
+      "released_on": "2024-08-15",
+      "source_sha256": "9a7940f2671043cc173c357b123f3e235f0fdf60f5b6394def386743e190a0f1",
+      "status": "EXTRACTED",
+      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/june2024"
+    },
+    {
+      "accessed_at": "2026-10-07T12:29:36.804639+00:00",
+      "first_release_growth": "0",
+      "headline_text": "Monthly real gross domestic product (GDP) is estimated to have shown no growth in July 2024, after also showing no growth in June 2024.",
+      "period": "2024-07",
+      "raw_artifact": "local-source",
+      "released_on": "2024-09-11",
+      "source_sha256": "0675ee6d20bf53635b5c7a46f1960a3022f5f26906f91e35bb72a43da32412b1",
+      "status": "EXTRACTED",
+      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/july2024"
+    },
+    {
+      "accessed_at": "2026-10-07T12:29:36.806165+00:00",
+      "first_release_growth": "1/5",
+      "headline_text": "Monthly real gross domestic product (GDP) is estimated to have grown by 0.2% in August 2024, after showing no growth in July 2024 (unrevised from last publication).",
+      "period": "2024-08",
+      "raw_artifact": "local-source",
+      "released_on": "2024-10-11",
+      "source_sha256": "9562b54a151d68a7768e93f9fa222ae2343718434a46e09f51d497f7655529dd",
+      "status": "EXTRACTED",
+      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/august2024"
+    },
+    {
+      "accessed_at": "2026-10-07T12:29:36.807535+00:00",
+      "first_release_growth": "-1/10",
+      "headline_text": "Monthly real GDP is estimated to have fallen by 0.1% in September 2024, largely because of declines in manufacturing output and information and communication services, after unrevised growth of 0.2% in August 2024.",
+      "period": "2024-09",
+      "raw_artifact": "local-source",
+      "released_on": "2024-11-15",
+      "source_sha256": "ec71b7ff4b102a8013e213fd99b5360a7ced35bfcc1212049134c471601ee443",
+      "status": "EXTRACTED",
+      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/september2024"
+    },
+    {
+      "accessed_at": "2026-10-07T12:29:36.808854+00:00",
+      "first_release_growth": "-1/10",
+      "headline_text": "Monthly real gross domestic product (GDP) is estimated to have fallen by 0.1% in October 2024, largely because of a decline in production output; this follows a fall of 0.1% in September 2024.",
+      "period": "2024-10",
+      "raw_artifact": "local-source",
+      "released_on": "2024-12-13",
+      "source_sha256": "104dfa4f69efd5a6c8fe78c70a0d19aac88b36469b546ea9004c2a0c1a0ec8bb",
+      "status": "EXTRACTED",
+      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2024"
+    },
+    {
+      "accessed_at": "2026-10-07T12:29:36.810101+00:00",
+      "first_release_growth": "1/10",
+      "headline_text": "Monthly real gross domestic product (GDP) is estimated to have grown by 0.1% in November 2024 largely because of a growth in services, following an unrevised fall of 0.1% in October 2024.",
+      "period": "2024-11",
+      "raw_artifact": "local-source",
+      "released_on": "2025-01-16",
+      "source_sha256": "ed6b5fe75b25f54dbe85772e02c46246a4e5411eb41e19dfb1ff99ae1fe08a22",
+      "status": "EXTRACTED",
+      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/november2024"
+    },
+    {
+      "accessed_at": "2026-10-07T12:29:36.811467+00:00",
+      "first_release_growth": "2/5",
+      "headline_text": "Monthly real gross domestic product (GDP) is estimated to have grown by 0.4% in December 2024, largely because of growth in the service sector, following an unrevised growth of 0.1% in November 2024.",
+      "period": "2024-12",
+      "raw_artifact": "local-source",
+      "released_on": "2025-02-13",
+      "source_sha256": "a248f5c2f45f281ccf146c633bd1aec7ae80fdf16e64d81fbce289228ba0f4b3",
+      "status": "EXTRACTED",
+      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/december2024"
+    },
+    {
+      "accessed_at": "2026-10-07T12:29:36.813021+00:00",
+      "first_release_growth": "-1/10",
+      "headline_text": "Monthly real gross domestic product (GDP) is estimated to have fallen by 0.1% in January 2025, mainly caused by a fall in the production sector, after growth of 0.4% in December 2024.",
+      "period": "2025-01",
+      "raw_artifact": "local-source",
+      "released_on": "2025-03-14",
+      "source_sha256": "f510ea37a7c97314aa43601a459247702e76d31d795d3e462ab506adeec8d20e",
+      "status": "EXTRACTED",
+      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/january2025"
+    },
+    {
+      "accessed_at": "2026-10-07T12:29:36.814413+00:00",
+      "first_release_growth": "1/2",
+      "headline_text": "Monthly real gross domestic product (GDP) is estimated to have grown by 0.5% in February 2025, with growths in all main sectors, following January 2025 which showed no growth (revised up from a fall of 0.1% in our previous publication).",
+      "period": "2025-02",
+      "raw_artifact": "local-source",
+      "released_on": "2025-04-11",
+      "source_sha256": "28437d13417e124eead58037d1a99e912dd9872e6662110af13e9e79b13b58d2",
+      "status": "EXTRACTED",
+      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/february2025"
+    },
+    {
+      "accessed_at": "2026-10-07T12:29:37.640250+00:00",
+      "first_release_growth": "1/5",
+      "headline_text": "Monthly real gross domestic product (GDP) is estimated to have grown by 0.2% in March 2025, following unrevised growth of 0.5% in February 2025.",
+      "period": "2025-03",
+      "raw_artifact": "local-source",
+      "released_on": "2025-05-15",
+      "source_sha256": "ec1454a4b1a18f52f98a2c86efc98b2ed71c6feb2522c231752c4aa448c14615",
+      "status": "EXTRACTED",
+      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/march2025"
+    },
+    {
+      "accessed_at": "2026-10-07T12:29:38.318047+00:00",
+      "first_release_growth": "-3/10",
+      "headline_text": "Monthly real gross domestic product (GDP) is estimated to have fallen by 0.3% in April 2025, following growth of 0.2% in March 2025.",
+      "period": "2025-04",
+      "raw_artifact": "local-source",
+      "released_on": "2025-06-12",
+      "source_sha256": "b6db8556aa85655f393825070010a32a8b5ee48f869dfc6f4e0fc6dbbb86c783",
+      "status": "EXTRACTED",
+      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/april2025"
+    },
+    {
+      "accessed_at": "2026-10-07T12:29:38.429785+00:00",
+      "first_release_growth": "-1/10",
+      "headline_text": "Monthly real gross domestic product (GDP) is estimated to have fallen by 0.1% in May 2025, following an unrevised fall of 0.3% in April 2025 and growth of 0.4% in March 2025 (revised up from 0.2% in our previous publication).",
+      "period": "2025-05",
+      "raw_artifact": "local-source",
+      "released_on": "2025-07-11",
+      "source_sha256": "fa00fc2a9e836dd649190baa5f00f194fda1a524f492bb79e5a16e28ef79d861",
+      "status": "EXTRACTED",
+      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/may2025"
+    },
+    {
+      "accessed_at": "2026-10-07T12:29:38.496722+00:00",
+      "first_release_growth": "2/5",
+      "headline_text": "Monthly real gross domestic product (GDP) is estimated to have grown by 0.4% in June 2025, following an unrevised fall of 0.1% in May 2025 and a fall of 0.1% in April 2025 (revised up from a 0.3% fall in our previous publication).",
+      "period": "2025-06",
+      "raw_artifact": "local-source",
+      "released_on": "2025-08-14",
+      "source_sha256": "5634101d74a0c8b057db2dd208753b70606e8d588a1889ce3a30f2087071ef8a",
+      "status": "EXTRACTED",
+      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/june2025"
+    },
+    {
+      "accessed_at": "2026-10-07T12:29:38.572909+00:00",
+      "failure_reason": "Client error '429 Too Many Requests' for url 'https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthl",
+      "failure_type": "HTTPStatusError",
+      "period": "2025-07",
+      "status": "UNAVAILABLE",
+      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/july2025"
+    },
+    {
+      "accessed_at": "2026-10-07T12:29:38.732993+00:00",
+      "failure_reason": "Client error '429 Too Many Requests' for url 'https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthl",
+      "failure_type": "HTTPStatusError",
+      "period": "2025-08",
+      "status": "UNAVAILABLE",
+      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/august2025"
+    },
+    {
+      "accessed_at": "2026-10-07T12:29:38.908992+00:00",
+      "failure_reason": "Client error '429 Too Many Requests' for url 'https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthl",
+      "failure_type": "HTTPStatusError",
+      "period": "2025-09",
+      "status": "UNAVAILABLE",
+      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/september2025"
+    },
+    {
+      "accessed_at": "2026-10-07T12:29:39.141433+00:00",
+      "failure_reason": "Client error '429 Too Many Requests' for url 'https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthl",
+      "failure_type": "HTTPStatusError",
+      "period": "2025-10",
+      "status": "UNAVAILABLE",
+      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2025"
+    },
+    {
+      "accessed_at": "2026-10-07T12:29:39.339389+00:00",
+      "failure_reason": "Client error '429 Too Many Requests' for url 'https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthl",
+      "failure_type": "HTTPStatusError",
+      "period": "2025-11",
+      "status": "UNAVAILABLE",
+      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/november2025"
+    },
+    {
+      "accessed_at": "2026-10-07T12:29:39.676546+00:00",
+      "failure_reason": "Client error '429 Too Many Requests' for url 'https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthl",
+      "failure_type": "HTTPStatusError",
+      "period": "2025-12",
+      "status": "UNAVAILABLE",
+      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/december2025"
+    },
+    {
+      "accessed_at": "2026-10-07T12:29:39.829957+00:00",
+      "failure_reason": "Client error '429 Too Many Requests' for url 'https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthl",
+      "failure_type": "HTTPStatusError",
+      "period": "2026-01",
+      "status": "UNAVAILABLE",
+      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/january2026"
+    },
+    {
+      "accessed_at": "2026-10-07T12:29:40.020799+00:00",
+      "failure_reason": "Client error '429 Too Many Requests' for url 'https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthl",
+      "failure_type": "HTTPStatusError",
+      "period": "2026-02",
+      "status": "UNAVAILABLE",
+      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/february2026"
+    },
+    {
+      "accessed_at": "2026-10-07T12:29:40.178183+00:00",
+      "failure_reason": "Client error '429 Too Many Requests' for url 'https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthl",
+      "failure_type": "HTTPStatusError",
+      "period": "2026-03",
+      "status": "UNAVAILABLE",
+      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/march2026"
+    },
+    {
+      "accessed_at": "2026-10-07T12:29:40.371533+00:00",
+      "failure_reason": "Client error '429 Too Many Requests' for url 'https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthl",
+      "failure_type": "HTTPStatusError",
+      "period": "2026-04",
+      "status": "UNAVAILABLE",
+      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/april2026"
+    },
+    {
+      "accessed_at": "2026-10-07T12:29:40.530456+00:00",
+      "failure_reason": "Client error '429 Too Many Requests' for url 'https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthl",
+      "failure_type": "HTTPStatusError",
+      "period": "2026-05",
+      "status": "UNAVAILABLE",
+      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/may2026"
+    },
+    {
+      "accessed_at": "2026-10-07T12:29:40.768622+00:00",
+      "failure_reason": "Client error '429 Too Many Requests' for url 'https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthl",
+      "failure_type": "HTTPStatusError",
+      "period": "2026-06",
+      "status": "UNAVAILABLE",
+      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/june2026"
+    },
+    {
+      "accessed_at": "2026-10-07T12:29:40.934058+00:00",
+      "failure_reason": "Client error '429 Too Many Requests' for url 'https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthl",
+      "failure_type": "HTTPStatusError",
+      "period": "2026-07",
+      "status": "UNAVAILABLE",
+      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/july2026"
+    }
+  ],
+  "script": "import re,html,json,hashlib,calendar,concurrent.futures,math\nfrom datetime import datetime,timedelta,timezone\nfrom fractions import Fraction as F\nfrom pathlib import Path\nimport httpx2\nroot=Path('local-source"
+}

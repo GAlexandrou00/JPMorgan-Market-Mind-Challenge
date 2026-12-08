@@ -1,0 +1,577 @@
+{
+  "round": 1,
+  "question_id": "Q07",
+  "method": "I used the frozen copper positioning history to model the contract count. The package retains the raw annual data archives and the source reproduction, with source-availability bounds kept separate from exact publication times.",
+  "versions": {
+    "desktop_20261007_v1": {
+      "format": "frozen_law",
+      "input": {
+        "schema_version": 1,
+        "question_id": "Q07",
+        "answer": "85411",
+        "unit": "contracts",
+        "forecast_decimal_places": 0,
+        "data_cutoff": "2026-10-07T18:42:58.168528+00:00",
+        "data_cutoff_basis": "Publication receipt upper bound; exact source-specific timestamps remain in original research",
+        "source_cutoff_metadata": "2026-10-07 18:11–18:13 UTC",
+        "method": "Deterministic frozen research probability-law scoring; no refit, live data update or calibration claim",
+        "source_proposal_sha256": "1465ef164e492eb91814100287e4b2033554de78327e71af72a8457f8912e4ef",
+        "law": {
+          "type": "discrete",
+          "nodes": [
+            {
+              "value": "95377",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "77741",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "74770",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "73628",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "76626",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "82517",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "77183",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "74491",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "80435",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "86445",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "80885",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "76256",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "80230",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "87877",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "96490",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "97804",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "86618",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "84169",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "93262",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "92053",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "83537",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "76360",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "84987",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "97591",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "100917",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "90244",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "75548",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "74863",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "85935",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "85303",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "82349",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "87564",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "84746",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "86470",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "88467",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "89181",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "85117",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "88493",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "95301",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "95582",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "92445",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "85629",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "82034",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "66275",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "76275",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "90757",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "83430",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "85037",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "86422",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "90101",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "88400",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "87629",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "94250",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "95472",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "87553",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "91878",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "100575",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "91843",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "80995",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "73522",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "86865",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "104253",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "96824",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "90020",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "80424",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "76181",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "79013",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "80128",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "80360",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "80650",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "82894",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "96928",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "97978",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "83761",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "78637",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "75774",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "71282",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "77471",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "88101",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "100416",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "104388",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "93583",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "89056",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "98439",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "98448",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "82142",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "88358",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "86821",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "81928",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "82581",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "74849",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "78063",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "85008",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "95116",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "88307",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "88557",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "98518",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "88036",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "90289",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "86532",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "92621",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "79676",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "83457",
+              "weight": "0.009615384615384615384615384615"
+            },
+            {
+              "value": "95688",
+              "weight": "0.0096153846153846153846153860"
+            }
+          ]
+        },
+        "expected_probabilities": {
+          "bullseye": "0.3365384615384615384615384612",
+          "partial_only": "0.4230769230769230769230769226",
+          "miss": "0.2403846153846153846153846166"
+        },
+        "stress_cases": [
+          {
+            "name": "base",
+            "scored_answer": "85411",
+            "method": "IMPORTED_SAVED_RESEARCH_SENSITIVITY_AT_FIXED_ANSWER",
+            "probabilities": {
+              "bullseye": "0.33653846153846156",
+              "partial_only": "0.4230769230769231",
+              "miss": "0.2403846153846154"
+            }
+          },
+          {
+            "name": "52",
+            "scored_answer": "85411",
+            "method": "IMPORTED_SAVED_RESEARCH_SENSITIVITY_AT_FIXED_ANSWER",
+            "probabilities": {
+              "bullseye": "0.25",
+              "partial_only": "0.46153846153846156",
+              "miss": "0.28846153846153844"
+            }
+          },
+          {
+            "name": "104",
+            "scored_answer": "85411",
+            "method": "IMPORTED_SAVED_RESEARCH_SENSITIVITY_AT_FIXED_ANSWER",
+            "probabilities": {
+              "bullseye": "0.33653846153846156",
+              "partial_only": "0.4230769230769231",
+              "miss": "0.2403846153846154"
+            }
+          },
+          {
+            "name": "208",
+            "scored_answer": "85411",
+            "method": "IMPORTED_SAVED_RESEARCH_SENSITIVITY_AT_FIXED_ANSWER",
+            "probabilities": {
+              "bullseye": "0.25961538461538464",
+              "partial_only": "0.3798076923076923",
+              "miss": "0.3605769230769231"
+            }
+          },
+          {
+            "name": "350",
+            "scored_answer": "85411",
+            "method": "IMPORTED_SAVED_RESEARCH_SENSITIVITY_AT_FIXED_ANSWER",
+            "probabilities": {
+              "bullseye": "0.2342857142857143",
+              "partial_only": "0.4228571428571429",
+              "miss": "0.34285714285714286"
+            }
+          },
+          {
+            "name": "104_even",
+            "scored_answer": "85411",
+            "method": "IMPORTED_SAVED_RESEARCH_SENSITIVITY_AT_FIXED_ANSWER",
+            "probabilities": {
+              "bullseye": "0.36538461538461536",
+              "partial_only": "0.4230769230769231",
+              "miss": "0.21153846153846154"
+            }
+          },
+          {
+            "name": "104_odd",
+            "scored_answer": "85411",
+            "method": "IMPORTED_SAVED_RESEARCH_SENSITIVITY_AT_FIXED_ANSWER",
+            "probabilities": {
+              "bullseye": "0.3076923076923077",
+              "partial_only": "0.4230769230769231",
+              "miss": "0.2692307692307692"
+            }
+          },
+          {
+            "name": "high_regime",
+            "scored_answer": "85411",
+            "method": "IMPORTED_SAVED_RESEARCH_SENSITIVITY_AT_FIXED_ANSWER",
+            "probabilities": {
+              "bullseye": "0.27450980392156865",
+              "partial_only": "0.5098039215686274",
+              "miss": "0.21568627450980393"
+            }
+          },
+          {
+            "name": "judgment_tail_0.05",
+            "scored_answer": "85411",
+            "method": "IMPORTED_SAVED_RESEARCH_SENSITIVITY_AT_FIXED_ANSWER",
+            "probabilities": {
+              "bullseye": "0.31971153846153844",
+              "partial_only": "0.40192307692307694",
+              "miss": "0.2783653846153846"
+            }
+          },
+          {
+            "name": "judgment_tail_0.10",
+            "scored_answer": "85411",
+            "method": "IMPORTED_SAVED_RESEARCH_SENSITIVITY_AT_FIXED_ANSWER",
+            "probabilities": {
+              "bullseye": "0.30288461538461536",
+              "partial_only": "0.38076923076923075",
+              "miss": "0.31634615384615383"
+            }
+          }
+        ],
+        "risk_warnings": [
+          "Medium: Exact target history exists; window selection and finite empirical tails matter.",
+          "Sensitivity ranges are not confidence intervals",
+          "Confidence slider is not an event probability",
+          "Payout accounting remains unconfirmed; observed scaling evidence is separate"
+        ],
+        "limitations": [
+          "104 overlapping retrospective errors; not independent",
+          "current-vintage historical archive; corrections not reconstructed",
+          "finite empirical support understates unseen tail risk",
+          "window and regime sensitivity; no calibrated guarantee"
+        ]
+      },
+      "original_input_sha256": "97287d6ac6187035c86ffc101412fa4b1e43a2a409110eab888535759e1a187e"
+    }
+  },
+  "source_calculations": {
+    "desktop_20261007_v1": {
+      "script": "source_models/desktop_20261007_v1/calculate.py",
+      "inputs": [
+        "deacot2020.zip",
+        "deacot2021.zip",
+        "deacot2022.zip",
+        "deacot2023.zip",
+        "deacot2024.zip",
+        "deacot2025.zip",
+        "deacot2026.zip"
+      ]
+    }
+  }
+}

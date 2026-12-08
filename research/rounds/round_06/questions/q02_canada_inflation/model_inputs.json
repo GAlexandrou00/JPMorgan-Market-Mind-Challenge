@@ -1,0 +1,520 @@
+{
+  "round": 6,
+  "question_id": "Q02",
+  "method": "I weighted the exact-month preview more heavily than a lower-quality calendar estimate. The scales and 75/25 weights are judgmental. An older forecast for a different month was excluded.",
+  "versions": {
+    "nov11_2026_afternoon": {
+      "format": "registered_law",
+      "law": {
+        "kind": "reported_v1",
+        "latent": {
+          "kind": "student_mixture_v1",
+          "locations": [
+            3.27,
+            3.1
+          ],
+          "scales": [
+            0.2,
+            0.25
+          ],
+          "dfs": [
+            5.0,
+            5.0
+          ],
+          "weights": [
+            0.75,
+            0.25
+          ],
+          "support": [
+            -100.0,
+            null
+          ],
+          "support_mode": "CONDITION",
+          "transform": "IDENTITY",
+          "recipe": {}
+        },
+        "quantum": "0.1",
+        "reporting_kind": "ROUND",
+        "tie_rule": "HALF_UP",
+        "negative_value_rule": "SYMMETRIC"
+      },
+      "payoff": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "0.11",
+        "partial_tolerance": "0.2",
+        "bullseye_payout_at_reference_stake": 2500,
+        "partial_payout_at_reference_stake": 1750,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": true,
+        "scaling_rule": "proportional",
+        "scaling_confirmation_source": "CONDITIONAL hypothetical planning copy; Round6 rule unverified",
+        "payout_semantics": "gross",
+        "semantics_confirmation_source": "CONDITIONAL gross planning; historical observed-case evidence only"
+      },
+      "answers": [
+        "1.0",
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4",
+        "1.5",
+        "1.6",
+        "1.7",
+        "1.8",
+        "1.9",
+        "2.0",
+        "2.1",
+        "2.2",
+        "2.3",
+        "2.4",
+        "2.5",
+        "2.6",
+        "2.7",
+        "2.8",
+        "2.9",
+        "3.0",
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "3.5",
+        "3.6",
+        "3.7",
+        "3.8",
+        "3.9",
+        "4.0",
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4",
+        "4.5",
+        "4.6",
+        "4.7",
+        "4.8",
+        "4.9",
+        "5.0",
+        "5.1",
+        "5.2",
+        "5.3",
+        "5.4",
+        "5.5",
+        "5.6",
+        "5.7",
+        "5.8",
+        "5.9",
+        "6.0"
+      ],
+      "answer_domain": {
+        "minimum": "1",
+        "maximum": "6",
+        "quantum": "0.1"
+      },
+      "decimal_places": 1,
+      "dataset": {
+        "rows": []
+      },
+      "model_spec": {},
+      "parameter_basis": [
+        {
+          "parameter_id": "complete_predictive_parameters",
+          "scope_model_hash": "ae473c18bb23074a40e2758ea4185f4db8db522aaee3bdb50538ad404c336f1a",
+          "value_or_distribution_ref": {
+            "kind": "reported_v1",
+            "latent": {
+              "kind": "student_mixture_v1",
+              "locations": [
+                3.27,
+                3.1
+              ],
+              "scales": [
+                0.2,
+                0.25
+              ],
+              "dfs": [
+                5.0,
+                5.0
+              ],
+              "weights": [
+                0.75,
+                0.25
+              ],
+              "support": [
+                -100.0,
+                null
+              ],
+              "support_mode": "CONDITION",
+              "transform": "IDENTITY",
+              "recipe": {}
+            },
+            "quantum": "0.1",
+            "reporting_kind": "ROUND",
+            "tie_rule": "HALF_UP",
+            "negative_value_rule": "SYMMETRIC"
+          },
+          "units": "percentage_points",
+          "role": "predictive_prior",
+          "basis": "JUDGMENT",
+          "rationale": "Continuum Nov3 exact October preview3.27 unrounded/3.3 rounded is the primary anchor. A lower-quality calendar snapshot has3.1 for Oct, retained at judgment25% weight; 75% on primary preview. Scale0.20/0.25pp is judgment with sparse mismatched calendar residuals. The old3.2 September forecast is excluded.",
+          "uncertainty_method_or_absence": "COMPLETE_HEAVY_TAIL_LAW_AND_UNWEIGHTED_STRUCTURAL_SENSITIVITIES"
+        }
+      ],
+      "limitations": [
+        "Native independent scientific reviewer tool isolation unavailable; source research and deterministic recipes continue.",
+        "Gross/proportional payout, cash forfeiture and inclusive absolute bands require explicit conditional planning.",
+        "Continuum Nov3 exact October preview3.27 unrounded/3.3 rounded is the primary anchor. A lower-quality calendar snapshot has3.1 for Oct, retained at judgment25% weight; 75% on primary preview. Scale0.20/0.25pp is judgment with sparse mismatched calendar residuals. The old3.2 September forecast is excluded.",
+        "Reporting precision TRANSCRIBED from screenshot. HALF_UP/tie rule remains a conditional computational convention; no official rule verification claimed.",
+        "Independent fresh payout-blind review unavailable. Probabilities are conditional model outputs, not guaranteed accuracy."
+      ],
+      "answer": "3.2",
+      "data_cutoff": "2026-11-11T12:34:10.411103+00:00",
+      "source_urls": [
+        "https://continuumeconomics.com/article-list/data-previews",
+        "https://www150.statcan.gc.ca/n1/daily-quotidien/261019/dq261019a-eng.htm?indgeo=0&indid=3665-2",
+        "https://finscans.com/asset/cad"
+      ],
+      "fit": {
+        "law": {
+          "kind": "reported_v1",
+          "latent": {
+            "kind": "student_mixture_v1",
+            "locations": [
+              3.27,
+              3.1
+            ],
+            "scales": [
+              0.2,
+              0.25
+            ],
+            "dfs": [
+              5.0,
+              5.0
+            ],
+            "weights": [
+              0.75,
+              0.25
+            ],
+            "support": [
+              -100.0,
+              null
+            ],
+            "support_mode": "CONDITION",
+            "transform": "IDENTITY",
+            "recipe": {}
+          },
+          "quantum": "0.1",
+          "reporting_kind": "ROUND",
+          "tie_rule": "HALF_UP",
+          "negative_value_rule": "SYMMETRIC"
+        },
+        "recipe": {
+          "kind": "reported_v1",
+          "latent": {
+            "kind": "student_mixture_v1",
+            "locations": [
+              3.27,
+              3.1
+            ],
+            "scales": [
+              0.2,
+              0.25
+            ],
+            "dfs": [
+              5.0,
+              5.0
+            ],
+            "weights": [
+              0.75,
+              0.25
+            ],
+            "support": [
+              -100.0,
+              null
+            ],
+            "support_mode": "CONDITION",
+            "transform": "IDENTITY",
+            "recipe": {}
+          },
+          "quantum": "0.1",
+          "reporting_kind": "ROUND",
+          "tie_rule": "HALF_UP",
+          "negative_value_rule": "SYMMETRIC"
+        },
+        "parameters": {
+          "complete_predictive_parameters": {
+            "kind": "reported_v1",
+            "latent": {
+              "kind": "student_mixture_v1",
+              "locations": [
+                3.27,
+                3.1
+              ],
+              "scales": [
+                0.2,
+                0.25
+              ],
+              "dfs": [
+                5.0,
+                5.0
+              ],
+              "weights": [
+                0.75,
+                0.25
+              ],
+              "support": [
+                -100.0,
+                null
+              ],
+              "support_mode": "CONDITION",
+              "transform": "IDENTITY",
+              "recipe": {}
+            },
+            "quantum": "0.1",
+            "reporting_kind": "ROUND",
+            "tie_rule": "HALF_UP",
+            "negative_value_rule": "SYMMETRIC"
+          }
+        },
+        "parameter_basis": [
+          {
+            "parameter_id": "complete_predictive_parameters",
+            "scope_model_hash": "ae473c18bb23074a40e2758ea4185f4db8db522aaee3bdb50538ad404c336f1a",
+            "value_or_distribution_ref": {
+              "kind": "reported_v1",
+              "latent": {
+                "kind": "student_mixture_v1",
+                "locations": [
+                  3.27,
+                  3.1
+                ],
+                "scales": [
+                  0.2,
+                  0.25
+                ],
+                "dfs": [
+                  5.0,
+                  5.0
+                ],
+                "weights": [
+                  0.75,
+                  0.25
+                ],
+                "support": [
+                  -100.0,
+                  null
+                ],
+                "support_mode": "CONDITION",
+                "transform": "IDENTITY",
+                "recipe": {}
+              },
+              "quantum": "0.1",
+              "reporting_kind": "ROUND",
+              "tie_rule": "HALF_UP",
+              "negative_value_rule": "SYMMETRIC"
+            },
+            "units": "percentage_points",
+            "role": "predictive_prior",
+            "basis": "JUDGMENT",
+            "rationale": "Continuum Nov3 exact October preview3.27 unrounded/3.3 rounded is the primary anchor. A lower-quality calendar snapshot has3.1 for Oct, retained at judgment25% weight; 75% on primary preview. Scale0.20/0.25pp is judgment with sparse mismatched calendar residuals. The old3.2 September forecast is excluded.",
+            "uncertainty_method_or_absence": "COMPLETE_HEAVY_TAIL_LAW_AND_UNWEIGHTED_STRUCTURAL_SENSITIVITIES"
+          }
+        ],
+        "diagnostics": {
+          "judgmental": true
+        },
+        "evidence_class": "JUDGMENTAL",
+        "fit_hash": "ae473c18bb23074a40e2758ea4185f4db8db522aaee3bdb50538ad404c336f1a"
+      },
+      "publication": {
+        "void_probability": null,
+        "valid_resolution_probability": null,
+        "conditional_case": "GIVEN_VALID_RESOLUTION"
+      },
+      "sensitivity_cases": {
+        "stresses/Q02_higher_wider": {
+          "law": {
+            "kind": "reported_v1",
+            "latent": {
+              "kind": "student_mixture_v1",
+              "locations": [
+                3.4
+              ],
+              "scales": [
+                0.3
+              ],
+              "dfs": [
+                5.0
+              ],
+              "weights": [
+                1.0
+              ],
+              "support": [
+                -100.0,
+                null
+              ],
+              "support_mode": "CONDITION",
+              "transform": "IDENTITY",
+              "recipe": {}
+            },
+            "quantum": "0.1",
+            "reporting_kind": "ROUND",
+            "tie_rule": "HALF_UP",
+            "negative_value_rule": "SYMMETRIC"
+          },
+          "payoff": {
+            "reference_stake": 1000,
+            "bullseye_tolerance": "0.11",
+            "partial_tolerance": "0.2",
+            "bullseye_payout_at_reference_stake": 2500,
+            "partial_payout_at_reference_stake": 1750,
+            "miss_payout_at_reference_stake": 0,
+            "scaling_confirmed": true,
+            "scaling_rule": "proportional",
+            "scaling_confirmation_source": "CONDITIONAL hypothetical planning copy; Round6 rule unverified",
+            "payout_semantics": "gross",
+            "semantics_confirmation_source": "CONDITIONAL gross planning; historical observed-case evidence only"
+          },
+          "answer": "3.2",
+          "probabilities": {
+            "bullseye": "0.2891027531345067",
+            "partial_only": "0.1768640285597784",
+            "miss": "0.5340332183057149",
+            "void": "0"
+          },
+          "model_spec": {},
+          "parameter_basis": [
+            {
+              "parameter_id": "complete_predictive_parameters",
+              "scope_model_hash": "1147a871a87eab8d08cf9657be9ad4da1aa01be01ad2253252a82945b3e56f63",
+              "value_or_distribution_ref": {
+                "kind": "reported_v1",
+                "latent": {
+                  "kind": "student_mixture_v1",
+                  "locations": [
+                    3.4
+                  ],
+                  "scales": [
+                    0.3
+                  ],
+                  "dfs": [
+                    5.0
+                  ],
+                  "weights": [
+                    1.0
+                  ],
+                  "support": [
+                    -100.0,
+                    null
+                  ],
+                  "support_mode": "CONDITION",
+                  "transform": "IDENTITY",
+                  "recipe": {}
+                },
+                "quantum": "0.1",
+                "reporting_kind": "ROUND",
+                "tie_rule": "HALF_UP",
+                "negative_value_rule": "SYMMETRIC"
+              },
+              "units": "percentage_points",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "Unweighted structural stress: higher_wider. Continuum Nov3 exact October preview3.27 unrounded/3.3 rounded is the primary anchor. A lower-quality calendar snapshot has3.1 for Oct, retained at judgment25% weight; 75% on primary preview. Scale0.20/0.25pp is judgment with sparse mismatched calendar residuals. The old3.2 September forecast is excluded.",
+              "uncertainty_method_or_absence": "COMPLETE_HEAVY_TAIL_LAW_AND_UNWEIGHTED_STRUCTURAL_SENSITIVITIES"
+            }
+          ]
+        },
+        "stresses/Q02_lower_anchor": {
+          "law": {
+            "kind": "reported_v1",
+            "latent": {
+              "kind": "student_mixture_v1",
+              "locations": [
+                3.1
+              ],
+              "scales": [
+                0.25
+              ],
+              "dfs": [
+                5.0
+              ],
+              "weights": [
+                1.0
+              ],
+              "support": [
+                -100.0,
+                null
+              ],
+              "support_mode": "CONDITION",
+              "transform": "IDENTITY",
+              "recipe": {}
+            },
+            "quantum": "0.1",
+            "reporting_kind": "ROUND",
+            "tie_rule": "HALF_UP",
+            "negative_value_rule": "SYMMETRIC"
+          },
+          "payoff": {
+            "reference_stake": 1000,
+            "bullseye_tolerance": "0.11",
+            "partial_tolerance": "0.2",
+            "bullseye_payout_at_reference_stake": 2500,
+            "partial_payout_at_reference_stake": 1750,
+            "miss_payout_at_reference_stake": 0,
+            "scaling_confirmed": true,
+            "scaling_rule": "proportional",
+            "scaling_confirmation_source": "CONDITIONAL hypothetical planning copy; Round6 rule unverified",
+            "payout_semantics": "gross",
+            "semantics_confirmation_source": "CONDITIONAL gross planning; historical observed-case evidence only"
+          },
+          "answer": "3.2",
+          "probabilities": {
+            "bullseye": "0.3937110091778378",
+            "partial_only": "0.2087569071675661",
+            "miss": "0.3975320836545961",
+            "void": "0"
+          },
+          "model_spec": {},
+          "parameter_basis": [
+            {
+              "parameter_id": "complete_predictive_parameters",
+              "scope_model_hash": "c16e3419052481c87897137880a38df34b1c67af21e0dcb8d0da3096ebae9fc1",
+              "value_or_distribution_ref": {
+                "kind": "reported_v1",
+                "latent": {
+                  "kind": "student_mixture_v1",
+                  "locations": [
+                    3.1
+                  ],
+                  "scales": [
+                    0.25
+                  ],
+                  "dfs": [
+                    5.0
+                  ],
+                  "weights": [
+                    1.0
+                  ],
+                  "support": [
+                    -100.0,
+                    null
+                  ],
+                  "support_mode": "CONDITION",
+                  "transform": "IDENTITY",
+                  "recipe": {}
+                },
+                "quantum": "0.1",
+                "reporting_kind": "ROUND",
+                "tie_rule": "HALF_UP",
+                "negative_value_rule": "SYMMETRIC"
+              },
+              "units": "percentage_points",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "Unweighted structural stress: lower_anchor. Continuum Nov3 exact October preview3.27 unrounded/3.3 rounded is the primary anchor. A lower-quality calendar snapshot has3.1 for Oct, retained at judgment25% weight; 75% on primary preview. Scale0.20/0.25pp is judgment with sparse mismatched calendar residuals. The old3.2 September forecast is excluded.",
+              "uncertainty_method_or_absence": "COMPLETE_HEAVY_TAIL_LAW_AND_UNWEIGHTED_STRUCTURAL_SENSITIVITIES"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

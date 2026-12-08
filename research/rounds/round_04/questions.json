@@ -1,0 +1,792 @@
+{
+  "round": {
+    "number": 4,
+    "complete": true,
+    "started_at": "2026-10-23T15:50:15.630464+00:00",
+    "started_at_kind": "Local intake record creation, not official competition start",
+    "timezone": "Europe/London",
+    "expected_lock_at": "2026-10-28T23:59:00+00:00",
+    "lock_time_confirmed": true,
+    "confirmed_lock_at": "2026-10-28T23:59:00+00:00",
+    "lock_confirmation_source": "data/round_04/evidence/20261028/emails.json",
+    "lock_confirmation_wording": "Submissions close at Wed, 28 Oct 2026, 23:59 GMT",
+    "lock_confirmation_emails": [
+      "1a162a144228a7b3",
+      "1a17fceec03808ae"
+    ],
+    "definition_updated_at": "2026-10-28T16:46:45.131881+00:00",
+    "lock_confirmation_precision": "Official email specifies date, hour and minute; :00 seconds is the local timestamp serialization convention, not independently stated second-level precision."
+  },
+  "dashboard_observation": {
+    "questions": 10,
+    "starting_coins": 10000,
+    "available_observed": 10000,
+    "already_staked_observed": 0,
+    "answered_observed": 0,
+    "min_stake": 250,
+    "max_stake": 2500,
+    "points_per_answer": 2,
+    "points_cap": 40,
+    "bonuses_available": 4,
+    "bonuses_earned_observed": 0,
+    "next_bonus": {
+      "question_id": "Q03",
+      "displayed_points": 5,
+      "condition": "UNKNOWN"
+    },
+    "deadline_display_exact": "Time Left: 0 Days 7 Hours 19 Minutes",
+    "deadline_timestamp_note": "Organizer opening and final-day emails explicitly confirm Wednesday October28,2026 at23:59GMT (UTC+00:00; Europe/London). Home countdown is supporting display only.",
+    "confidence_required": true,
+    "confidence_range": [
+      0,
+      100
+    ],
+    "confidence_event": "Within the question-specific partial band",
+    "confidence_scoring_role": "UNKNOWN",
+    "unallocated_coins_lost": true,
+    "minimum_answers_for_next_balance": 1,
+    "forecasts_editable_pre_lock": "Introduction says update your forecasts as new information comes in; precise edit cutoff not exposed.",
+    "stakes_editable_pre_lock": "UNKNOWN from this read-only capture",
+    "trade_removal_rule_exact": "Trades cannot be fully removed once placed. Minimum stake per trade is 250 coins.",
+    "overview_page": "https://jpmorgan.amplifyme.com/",
+    "source_page": "https://jpmorgan.amplifyme.com/",
+    "observed_at": "2026-10-28T16:43:42.267Z",
+    "source_capture": "data/round_04/evidence/20261028/overview-after.json",
+    "deadline_countdown_capture": "data/round_04/evidence/20261028/home.json"
+  },
+  "questions": [
+    {
+      "question_id": "Q01",
+      "title": "Canadian October unemployment",
+      "title_provenance": "Analytical title; official wording below",
+      "wording": "On Friday, November 6, Statistics Canada will publish its Labour Force Survey for October. What will be the official Canadian unemployment rate reported for October?",
+      "analysis_category": "Canadian October unemployment",
+      "unit": "percentage_points",
+      "forecast_decimal_places": 1,
+      "resolution": {
+        "authority": "Statistics Canada",
+        "definition": "Resolves on the headline seasonally adjusted unemployment rate for October 2026 as first published in Statistics Canada’s Labour Force Survey release on November 6. Later revisions do not change the result.",
+        "scheduled_at": "2026-11-06T08:30:00-05:00",
+        "scheduled_date": "2026-11-06",
+        "first_publication_only": true,
+        "source_url_in_ui": null,
+        "source_link_status": "Authority/domain described in visible text; no clickable source link exposed in question DOM"
+      },
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "0.11",
+        "partial_tolerance": "0.2",
+        "bullseye_payout_at_reference_stake": 2500,
+        "partial_payout_at_reference_stake": 1750,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±0.11%",
+        "partial_display_exact": "within ±0.2%",
+        "promotional_badge_exact": "Earn up to 1.5x",
+        "planning_evidence": "docs/round4_intake_20261023/payout-audit.json; observed prior cases support gross proportional return, not a verified universal future rule"
+      },
+      "input_exact": "Enter your prediction to one decimal place, e.g., 6.8%",
+      "background_exact": [
+        "The unemployment rate is the share of the labour force aged 15 and over who are without work and actively looking for it.",
+        "It comes from the Labour Force Survey, published by Statistics Canada at 08:30 Eastern time on the first Friday after the reference month, the same morning as the US jobs report.",
+        "The headline rate is seasonally adjusted and reported to one decimal place.",
+        "A published survey median exists for this figure."
+      ],
+      "confidence_prompt_exact": "How confident are you that your forecast lands within ±0.2%?",
+      "confidence_range": [
+        0,
+        100
+      ],
+      "confidence_required": true,
+      "confidence_initial_status_exact": "Not set — drag to answer",
+      "stake_initial_reference": 1000,
+      "min_stake": 250,
+      "max_stake": 2500,
+      "bonus": "Question-specific bonus UNKNOWN",
+      "notes": [
+        "October survey median and forecast distribution",
+        "Matched-vintage historical sampling/forecast errors"
+      ],
+      "source": {
+        "document": "data/round_04/official-intake-reference.json",
+        "section": "Q01",
+        "source_page": "https://jpmorgan.amplifyme.com/",
+        "accessed_at": "2026-10-28T16:43:18.301Z",
+        "snapshot": "data/round_04/evidence/20261028/Q01.txt",
+        "screenshot": "data/round_04/evidence/20261028/Q01.png",
+        "method": "Visible UI/DOM and browser screenshot; read-only question navigation. No forecast/stake/confidence/trade or Start Round interaction.",
+        "previous_intake": "data/round_04/evidence/20261023/official-intake-reference.json",
+        "last_verified_at": "2026-10-28T16:43:18.301Z"
+      },
+      "analysis_path": "questions/q01_canada_unemployment/analysis.md"
+    },
+    {
+      "question_id": "Q02",
+      "title": "Australian September goods trade balance",
+      "title_provenance": "Analytical title; official wording below",
+      "wording": "On Thursday, November 5, the Australian Bureau of Statistics will publish international trade figures for September. What will be the official goods trade balance reported for September, in Australian dollars?",
+      "analysis_category": "Australian September goods trade balance",
+      "unit": "aud_billions",
+      "forecast_decimal_places": 1,
+      "resolution": {
+        "authority": "Australian Bureau of Statistics",
+        "definition": "Resolves on the seasonally adjusted balance on goods for September 2026 as first published in the ABS International Trade in Goods release on November 5, in A$ billions to one decimal. Later revisions do not change the result.",
+        "scheduled_at": "2026-11-05T11:30:00+11:00",
+        "scheduled_date": "2026-11-05",
+        "first_publication_only": true,
+        "source_url_in_ui": null,
+        "source_link_status": "Authority/domain described in visible text; no clickable source link exposed in question DOM"
+      },
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "0.9",
+        "partial_tolerance": "1.5",
+        "bullseye_payout_at_reference_stake": 2500,
+        "partial_payout_at_reference_stake": 1750,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±0.9",
+        "partial_display_exact": "within ±1.5",
+        "promotional_badge_exact": "Earn up to 1.5x",
+        "planning_evidence": "docs/round4_intake_20261023/payout-audit.json; observed prior cases support gross proportional return, not a verified universal future rule"
+      },
+      "input_exact": "Enter your prediction in A$ billions to one decimal place; a surplus is positive, e.g., 5.8",
+      "background_exact": [
+        "The trade balance is the value of goods Australia exports minus the value it imports in the month; Australia usually runs a surplus thanks to iron ore, coal and gas.",
+        "Published by the Australian Bureau of Statistics at 11:30 Sydney time, seasonally adjusted.",
+        "The figure moves with commodity prices and shipment timing, so it can swing by several billion dollars from month to month.",
+        "A published survey median exists for this figure."
+      ],
+      "confidence_prompt_exact": "How confident are you that your forecast lands within ±1.5?",
+      "confidence_range": [
+        0,
+        100
+      ],
+      "confidence_required": true,
+      "confidence_initial_status_exact": "Not set — drag to answer",
+      "stake_initial_reference": 1000,
+      "min_stake": 250,
+      "max_stake": 2500,
+      "bonus": "Question-specific bonus UNKNOWN",
+      "notes": [
+        "September survey median/range",
+        "September export and import leading indicators"
+      ],
+      "source": {
+        "document": "data/round_04/official-intake-reference.json",
+        "section": "Q02",
+        "source_page": "https://jpmorgan.amplifyme.com/",
+        "accessed_at": "2026-10-28T16:43:20.134Z",
+        "snapshot": "data/round_04/evidence/20261028/Q02.txt",
+        "screenshot": "data/round_04/evidence/20261028/Q02.png",
+        "method": "Visible UI/DOM and browser screenshot; read-only question navigation. No forecast/stake/confidence/trade or Start Round interaction.",
+        "previous_intake": "data/round_04/evidence/20261023/official-intake-reference.json",
+        "last_verified_at": "2026-10-28T16:43:20.134Z"
+      },
+      "analysis_path": "questions/q02_australia_trade_balance/analysis.md"
+    },
+    {
+      "question_id": "Q03",
+      "title": "Bitcoin seven-day high-low range divided by Monday open",
+      "title_provenance": "Analytical title; official wording below",
+      "wording": "Bitcoin trades around the clock, weekends included, and its swings are measured in percentages rather than dollars. What will be Bitcoin’s trading range for the seven days from Monday, November 2 to Sunday, November 8, expressed as the highest price minus the lowest price as a percentage of the price at the start of the week?",
+      "analysis_category": "Bitcoin seven-day high-low range divided by Monday open",
+      "unit": "percentage_points",
+      "forecast_decimal_places": 1,
+      "resolution": {
+        "authority": "Coinbase BTC-USD daily data",
+        "definition": "Resolves on Coinbase BTC-USD daily data for November 2 to 8 (UTC days). The result is the highest of the seven daily highs minus the lowest of the seven daily lows, divided by the Monday 00:00 UTC open, as a percentage to one decimal.",
+        "scheduled_at": null,
+        "scheduled_date": "2026-11-08",
+        "first_publication_only": null,
+        "source_url_in_ui": null,
+        "source_link_status": "Authority/domain described in visible text; no clickable source link exposed in question DOM",
+        "observation_window": {
+          "start_inclusive": "2026-11-02T00:00:00Z",
+          "end_exclusive": "2026-11-09T00:00:00Z",
+          "interpretation": "Seven complete UTC daily candles; UI also states Sunday 23:59 UTC. Exact publication time unknown."
+        }
+      },
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "1.1",
+        "partial_tolerance": "2",
+        "bullseye_payout_at_reference_stake": 2500,
+        "partial_payout_at_reference_stake": 1750,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±1.1%",
+        "partial_display_exact": "within ±2%",
+        "promotional_badge_exact": "Earn up to 1.5x",
+        "planning_evidence": "docs/round4_intake_20261023/payout-audit.json; observed prior cases support gross proportional return, not a verified universal future rule"
+      },
+      "input_exact": "Enter your prediction as a percentage to one decimal place, e.g., 9.5",
+      "background_exact": [
+        "Bitcoin is the largest cryptocurrency; its price is quoted in US dollars against the exchange where it trades.",
+        "Unlike stocks, it trades 24 hours a day, seven days a week, so a “week” runs from 00:00 UTC Monday to 23:59 UTC Sunday.",
+        "Coinbase, the largest US exchange, publishes daily high, low, open and close prices for BTC-USD.",
+        "The range is the week’s highest price minus the week’s lowest, divided by the price at 00:00 UTC on Monday, November 2."
+      ],
+      "confidence_prompt_exact": "How confident are you that your forecast lands within ±2%?",
+      "confidence_range": [
+        0,
+        100
+      ],
+      "confidence_required": true,
+      "confidence_initial_status_exact": "Not set — drag to answer",
+      "stake_initial_reference": 1000,
+      "min_stake": 250,
+      "max_stake": 2500,
+      "bonus": "Overview next bonus Q3 +5 pts; earning condition UNKNOWN",
+      "notes": [
+        "Current option-implied volatility and skew",
+        "Longer matched-regime history and jump stress",
+        "UTC boundary and outlier trade validation"
+      ],
+      "source": {
+        "document": "data/round_04/official-intake-reference.json",
+        "section": "Q03",
+        "source_page": "https://jpmorgan.amplifyme.com/",
+        "accessed_at": "2026-10-28T16:43:22.152Z",
+        "snapshot": "data/round_04/evidence/20261028/Q03.txt",
+        "screenshot": "data/round_04/evidence/20261028/Q03.png",
+        "method": "Visible UI/DOM and browser screenshot; read-only question navigation. No forecast/stake/confidence/trade or Start Round interaction.",
+        "previous_intake": "data/round_04/evidence/20261023/official-intake-reference.json",
+        "last_verified_at": "2026-10-28T16:43:22.152Z"
+      },
+      "analysis_path": "questions/q03_bitcoin_weekly_range/analysis.md"
+    },
+    {
+      "question_id": "Q04",
+      "title": "GLD gold holdings November 6 close",
+      "title_provenance": "Analytical title; official wording below",
+      "wording": "SPDR Gold Shares (GLD) is the world’s largest gold fund, and every ounce it holds sits as bars in a London vault. The fund publishes its holdings daily, so it is one of the cleanest measures of whether investors are buying or selling physical gold. What will GLD report as its total gold holdings at the close on Friday, November 6, in tonnes?",
+      "analysis_category": "GLD gold holdings November 6 close",
+      "unit": "tonnes",
+      "forecast_decimal_places": 2,
+      "resolution": {
+        "authority": "SPDR Gold Shares",
+        "definition": "Resolves on the “Total Net Asset Value Tonnes in the Trust” figure published by SPDR Gold Shares for the close of Friday, November 6, to two decimal places.",
+        "scheduled_at": null,
+        "scheduled_date": "2026-11-06",
+        "first_publication_only": null,
+        "source_url_in_ui": null,
+        "source_link_status": "Authority/domain described in visible text; no clickable source link exposed in question DOM"
+      },
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "5.7",
+        "partial_tolerance": "10",
+        "bullseye_payout_at_reference_stake": 2500,
+        "partial_payout_at_reference_stake": 1750,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±5.7",
+        "partial_display_exact": "within ±10",
+        "promotional_badge_exact": "Earn up to 1.5x",
+        "planning_evidence": "docs/round4_intake_20261023/payout-audit.json; observed prior cases support gross proportional return, not a verified universal future rule"
+      },
+      "input_exact": "Enter your prediction in tonnes to two decimal places, e.g., 985.40",
+      "background_exact": [
+        "An exchange-traded fund backed by gold must buy bars when investors put money in and sell bars when they take it out, so its holdings track investor demand directly.",
+        "GLD’s sponsor publishes the fund’s total gold holdings in tonnes on spdrgoldshares.com at the end of each US trading day.",
+        "Holdings change in steps as the fund creates or redeems shares; a busy week can move them by ten tonnes or more.",
+        "No consensus forecast is published for ETF holdings."
+      ],
+      "confidence_prompt_exact": "How confident are you that your forecast lands within ±10?",
+      "confidence_range": [
+        0,
+        100
+      ],
+      "confidence_required": true,
+      "confidence_initial_status_exact": "Not set — drag to answer",
+      "stake_initial_reference": 1000,
+      "min_stake": 250,
+      "max_stake": 2500,
+      "bonus": "Question-specific bonus UNKNOWN",
+      "notes": [
+        "Verified primary current tonnes and dated history",
+        "Exact publication/update timestamp for the November 6 holding",
+        "No public holdings consensus identified"
+      ],
+      "source": {
+        "document": "data/round_04/official-intake-reference.json",
+        "section": "Q04",
+        "source_page": "https://jpmorgan.amplifyme.com/",
+        "accessed_at": "2026-10-28T16:43:23.966Z",
+        "snapshot": "data/round_04/evidence/20261028/Q04.txt",
+        "screenshot": "data/round_04/evidence/20261028/Q04.png",
+        "method": "Visible UI/DOM and browser screenshot; read-only question navigation. No forecast/stake/confidence/trade or Start Round interaction.",
+        "previous_intake": "data/round_04/evidence/20261023/official-intake-reference.json",
+        "last_verified_at": "2026-10-28T16:43:23.966Z"
+      },
+      "analysis_path": "questions/q04_gld_gold_holdings/analysis.md"
+    },
+    {
+      "question_id": "Q05",
+      "title": "RBA votes in favour of the exact November decision",
+      "title_provenance": "Analytical title; official wording below",
+      "wording": "The Reserve Bank of Australia’s Monetary Policy Board has nine members, and since 2025 the Bank has published how many voted for and against each decision, without naming them. How many of the nine members will be recorded as voting for the decision announced on Tuesday, November 3, exactly as it was made? A member who preferred a different outcome, whether a bigger or smaller move or no change at all, counts as voting against.",
+      "analysis_category": "RBA votes in favour of the exact November decision",
+      "unit": "members",
+      "forecast_decimal_places": 0,
+      "resolution": {
+        "authority": "Reserve Bank of Australia decision statement",
+        "definition": "Resolves on the number of members recorded as voting in favour of the decision in the RBA’s monetary policy decision statement of November 3. “In favour” means the decision exactly as announced; members recorded as against are not counted, whatever alternative they preferred. If the statement does not record a vote, the question is void.",
+        "scheduled_at": null,
+        "scheduled_date": "2026-11-03",
+        "first_publication_only": null,
+        "source_url_in_ui": null,
+        "source_link_status": "Authority/domain described in visible text; no clickable source link exposed in question DOM",
+        "void_if": "Decision statement does not record a vote",
+        "void_accounting": "UNKNOWN"
+      },
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "0",
+        "partial_tolerance": "1",
+        "bullseye_payout_at_reference_stake": 3500,
+        "partial_payout_at_reference_stake": 2250,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±0",
+        "partial_display_exact": "within ±1",
+        "promotional_badge_exact": "Earn up to 2.5x",
+        "planning_evidence": "docs/round4_intake_20261023/payout-audit.json; observed prior cases support gross proportional return, not a verified universal future rule"
+      },
+      "input_exact": "Enter your prediction as a whole number from 5 to 9, e.g., 7",
+      "background_exact": [
+        "The Monetary Policy Board sets Australia’s cash rate target and meets eight times a year; the November meeting also comes with a Statement on Monetary Policy.",
+        "Decisions are by majority vote; the Bank’s post-meeting statement records the vote as, for example, “7 in favour, 2 against”.",
+        "Decisions are by majority vote and the statement records the split as, for example, “7 in favour, 2 against”. Members are counted as in favour only if they voted for the decision actually taken; preferring a larger or smaller move, or the opposite direction, is a vote against.",
+        "No consensus forecast is published for the vote split."
+      ],
+      "confidence_prompt_exact": "How confident are you that your forecast lands within ±1?",
+      "confidence_range": [
+        0,
+        100
+      ],
+      "confidence_required": true,
+      "confidence_initial_status_exact": "Not set — drag to answer",
+      "stake_initial_reference": 1000,
+      "min_stake": 250,
+      "max_stake": 2500,
+      "bonus": "Question-specific bonus UNKNOWN",
+      "notes": [
+        "Complete vote-history base rate",
+        "Policy pricing and evidence of dissent",
+        "Void accounting and missing-member treatment"
+      ],
+      "source": {
+        "document": "data/round_04/official-intake-reference.json",
+        "section": "Q05",
+        "source_page": "https://jpmorgan.amplifyme.com/",
+        "accessed_at": "2026-10-28T16:43:25.767Z",
+        "snapshot": "data/round_04/evidence/20261028/Q05.txt",
+        "screenshot": "data/round_04/evidence/20261028/Q05.png",
+        "method": "Visible UI/DOM and browser screenshot; read-only question navigation. No forecast/stake/confidence/trade or Start Round interaction.",
+        "previous_intake": "data/round_04/evidence/20261023/official-intake-reference.json",
+        "last_verified_at": "2026-10-28T16:43:25.767Z"
+      },
+      "input_domain": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "analysis_path": "questions/q05_rba_decision_votes/analysis.md"
+    },
+    {
+      "question_id": "Q06",
+      "title": "FactSet Q3 positive EPS surprise percentage November 6",
+      "title_provenance": "Analytical title; official wording below",
+      "wording": "Each Friday during results season, FactSet publishes how many S&P 500 companies have reported and what share of them beat analysts’ earnings estimates. What percentage of S&P 500 companies that have reported third-quarter results will have beaten the consensus earnings-per-share estimate, according to FactSet’s Earnings Insight published on Friday, November 6?",
+      "analysis_category": "FactSet Q3 positive EPS surprise percentage November 6",
+      "unit": "percentage_points",
+      "forecast_decimal_places": 1,
+      "resolution": {
+        "authority": "FactSet Earnings Insight dated November 6",
+        "definition": "Resolves on the percentage of S&P 500 companies reporting a positive EPS surprise for Q3 2026 as stated in FactSet’s Earnings Insight dated November 6, to one decimal place.",
+        "scheduled_at": null,
+        "scheduled_date": "2026-11-06",
+        "first_publication_only": null,
+        "source_url_in_ui": null,
+        "source_link_status": "Authority/domain described in visible text; no clickable source link exposed in question DOM"
+      },
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "1.1",
+        "partial_tolerance": "2",
+        "bullseye_payout_at_reference_stake": 2500,
+        "partial_payout_at_reference_stake": 1750,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±1.1%",
+        "partial_display_exact": "within ±2%",
+        "promotional_badge_exact": "Earn up to 1.5x",
+        "planning_evidence": "docs/round4_intake_20261023/payout-audit.json; observed prior cases support gross proportional return, not a verified universal future rule"
+      },
+      "input_exact": "Enter your prediction as a percentage to one decimal place, e.g., 78.4",
+      "background_exact": [
+        "Analysts publish earnings forecasts for every S&P 500 company; a “beat” is a reported earnings-per-share figure above the consensus at the time of the report.",
+        "FactSet’s Earnings Insight is a free weekly report that tallies beats, misses and the size of surprises as the season progresses.",
+        "By November 6, roughly three-quarters of the index will have reported, including most of the technology giants.",
+        "The share beating estimates is stated on the first page of the report."
+      ],
+      "confidence_prompt_exact": "How confident are you that your forecast lands within ±2%?",
+      "confidence_range": [
+        0,
+        100
+      ],
+      "confidence_required": true,
+      "confidence_initial_status_exact": "Not set — drag to answer",
+      "stake_initial_reference": 1000,
+      "min_stake": 250,
+      "max_stake": 2500,
+      "bonus": "Question-specific bonus UNKNOWN",
+      "notes": [
+        "October 23 report not accessible at capture",
+        "Historical same-week beat-rate changes",
+        "November 6 reporter count and rounding convention"
+      ],
+      "source": {
+        "document": "data/round_04/official-intake-reference.json",
+        "section": "Q06",
+        "source_page": "https://jpmorgan.amplifyme.com/",
+        "accessed_at": "2026-10-28T16:43:35.436Z",
+        "snapshot": "data/round_04/evidence/20261028/Q06.txt",
+        "screenshot": "data/round_04/evidence/20261028/Q06.png",
+        "method": "Visible UI/DOM and browser screenshot; read-only question navigation. No forecast/stake/confidence/trade or Start Round interaction.",
+        "previous_intake": "data/round_04/evidence/20261023/official-intake-reference.json",
+        "last_verified_at": "2026-10-28T16:43:35.436Z"
+      },
+      "analysis_path": "questions/q06_sp500_earnings_surprises/analysis.md"
+    },
+    {
+      "question_id": "Q07",
+      "title": "US October headline CPI month-on-month, first publication",
+      "title_provenance": "Analytical title; official wording below",
+      "wording": "On Tuesday, November 10, the US Bureau of Labor Statistics will publish the Consumer Price Index for October. What will be the official seasonally adjusted month-on-month percentage change in headline US CPI reported for October?",
+      "analysis_category": "US October headline CPI month-on-month, first publication",
+      "unit": "percentage_points",
+      "forecast_decimal_places": 1,
+      "resolution": {
+        "authority": "US Bureau of Labor Statistics",
+        "definition": "Resolves on the seasonally adjusted one-month percentage change in the all-items CPI-U for October 2026, as stated in the summary and Table A of the BLS CPI news release published on November 10. First publication counts; later revisions do not change the result.",
+        "scheduled_at": "2026-11-10T08:30:00-05:00",
+        "scheduled_date": "2026-11-10",
+        "first_publication_only": true,
+        "source_url_in_ui": null,
+        "source_link_status": "Authority/domain described in visible text; no clickable source link exposed in question DOM"
+      },
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "0.05",
+        "partial_tolerance": "0.15",
+        "bullseye_payout_at_reference_stake": 3000,
+        "partial_payout_at_reference_stake": 2000,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±0.05%",
+        "partial_display_exact": "within ±0.15%",
+        "promotional_badge_exact": "Earn up to 2x",
+        "planning_evidence": "docs/round4_intake_20261023/payout-audit.json; observed prior cases support gross proportional return, not a verified universal future rule"
+      },
+      "input_exact": "Enter your prediction to one decimal place; the figure may be negative, e.g., 0.3% or -0.1%",
+      "background_exact": [
+        "The Consumer Price Index (CPI-U) measures the average change in prices paid by US households for a fixed basket of goods and services.",
+        "The month-on-month change compares October’s index with September’s, seasonally adjusted, and is published to one decimal place.",
+        "This is the headline (all-items) figure, not “core” CPI, which excludes food and energy, and not the year-on-year rate.",
+        "The October report is due from the Bureau of Labor Statistics at 08:30 ET on Tuesday, November 10; no consensus forecast is expected to be published for it."
+      ],
+      "confidence_prompt_exact": "How confident are you that your forecast lands within ±0.15%?",
+      "confidence_range": [
+        0,
+        100
+      ],
+      "confidence_required": true,
+      "confidence_initial_status_exact": "Not set — drag to answer",
+      "stake_initial_reference": 1000,
+      "min_stake": 250,
+      "max_stake": 2500,
+      "bonus": "Question-specific bonus UNKNOWN",
+      "notes": [
+        "Replacement announced by the organizer on October27,2026 at14:20:55GMT; exact updated definition verified on the live site October28. Previous consensus-snapshot research is superseded.",
+        "Official background says no consensus forecast is expected for this release; this organizer statement has not been independently verified in this intake-only update.",
+        "Forecast and published result use one decimal place; negative monthly changes are explicitly permitted. Bands are absolute percentage-point differences.",
+        "Confidence asks for partial-or-better probability, P(bullseye)+P(partial_only), under a proposed probability interpretation; its scoring/payout role remains UNKNOWN.",
+        "First-publication monthly CPI history, component nowcast inputs and model uncertainty still require research. No new probability law, forecast, stake or confidence value has been created."
+      ],
+      "source": {
+        "document": "data/round_04/official-intake-reference.json",
+        "section": "Q07",
+        "source_page": "https://jpmorgan.amplifyme.com/",
+        "accessed_at": "2026-10-28T16:42:57.973Z",
+        "snapshot": "data/round_04/evidence/20261028/Q07.txt",
+        "screenshot": "data/round_04/evidence/20261028/Q07.png",
+        "method": "Visible UI/DOM and browser screenshot; read-only question navigation. No forecast/stake/confidence/trade or Start Round interaction.",
+        "previous_intake": "data/round_04/evidence/20261023/official-intake-reference.json",
+        "last_verified_at": "2026-10-28T16:42:57.973Z"
+      },
+      "definition_history": [
+        {
+          "status": "SUPERSEDED_BY_ORGANIZER",
+          "announcement_email": "data/round_04/evidence/20261028/emails.json#1a17dbc674116841",
+          "previous_definition": "data/round_04/evidence/20261023/official-intake-reference.json#Q07",
+          "previous_question_title": "Investing.com October headline CPI YoY consensus snapshot",
+          "changed_fields": [
+            "wording",
+            "analysis_category",
+            "resolution authority/definition/date",
+            "input example/negative-value wording",
+            "bullseye/partial tolerance",
+            "background",
+            "confidence prompt"
+          ]
+        }
+      ],
+      "analysis_path": "questions/q07_us_monthly_cpi/analysis.md"
+    },
+    {
+      "question_id": "Q08",
+      "title": "US corn yield November-minus-October WASDE revision",
+      "title_provenance": "Analytical title; official wording below",
+      "wording": "Each month the US Department of Agriculture updates its estimate of the US corn harvest in the WASDE report, and the yield figure can move grain markets sharply. By how much will the USDA change its estimate of the 2026 US corn yield in the November 10 WASDE compared with the October report, in bushels per acre?",
+      "analysis_category": "US corn yield November-minus-October WASDE revision",
+      "unit": "bushels_per_acre",
+      "forecast_decimal_places": 1,
+      "resolution": {
+        "authority": "USDA WASDE",
+        "definition": "Resolves on the US corn yield for the 2026/27 marketing year in the November 10 WASDE minus the figure in the October WASDE, in bushels per acre to one decimal.",
+        "scheduled_at": "2026-11-10T12:00:00-05:00",
+        "scheduled_date": "2026-11-10",
+        "first_publication_only": null,
+        "source_url_in_ui": null,
+        "source_link_status": "Authority/domain described in visible text; no clickable source link exposed in question DOM"
+      },
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "0.1",
+        "partial_tolerance": "0.8",
+        "bullseye_payout_at_reference_stake": 3500,
+        "partial_payout_at_reference_stake": 2250,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±0.1",
+        "partial_display_exact": "within ±0.8",
+        "promotional_badge_exact": "Earn up to 2.5x",
+        "planning_evidence": "docs/round4_intake_20261023/payout-audit.json; observed prior cases support gross proportional return, not a verified universal future rule"
+      },
+      "input_exact": "Enter your prediction to one decimal place; negative if revised down, e.g., -1.5 or 0.8",
+      "background_exact": [
+        "The World Agricultural Supply and Demand Estimates (WASDE) report is published monthly by the USDA at 12:00 ET; the November edition incorporates harvest results as combines move through the Midwest.",
+        "Yield is the average harvest per acre, in bushels; the US national figure is stated to one decimal place.",
+        "Changes between monthly reports are usually a fraction of a bushel but can exceed two bushels in unusual years.",
+        "Analyst surveys exist for the yield level, not for the size of the revision."
+      ],
+      "confidence_prompt_exact": "How confident are you that your forecast lands within ±0.8?",
+      "confidence_range": [
+        0,
+        100
+      ],
+      "confidence_required": true,
+      "confidence_initial_status_exact": "Not set — drag to answer",
+      "stake_initial_reference": 1000,
+      "min_stake": 250,
+      "max_stake": 2500,
+      "bonus": "Question-specific bonus UNKNOWN",
+      "notes": [
+        "Matched first-vintage historical revisions",
+        "Harvest/state evidence and any pre-lock survey",
+        "October/November correction handling not explicitly stated"
+      ],
+      "source": {
+        "document": "data/round_04/official-intake-reference.json",
+        "section": "Q08",
+        "source_page": "https://jpmorgan.amplifyme.com/",
+        "accessed_at": "2026-10-28T16:43:37.371Z",
+        "snapshot": "data/round_04/evidence/20261028/Q08.txt",
+        "screenshot": "data/round_04/evidence/20261028/Q08.png",
+        "method": "Visible UI/DOM and browser screenshot; read-only question navigation. No forecast/stake/confidence/trade or Start Round interaction.",
+        "previous_intake": "data/round_04/evidence/20261023/official-intake-reference.json",
+        "last_verified_at": "2026-10-28T16:43:37.371Z"
+      },
+      "analysis_path": "questions/q08_us_corn_yield_revision/analysis.md"
+    },
+    {
+      "question_id": "Q09",
+      "title": "US 10-year note auction bid-to-cover ratio",
+      "title_provenance": "Analytical title; official wording below",
+      "wording": "The US Treasury borrows by auction, and the ratio of bids received to bonds on offer, the “bid-to-cover”, is the market’s quick read on appetite for US debt. What will be the bid-to-cover ratio at the Treasury’s 10-year note auction on Tuesday, November 10?",
+      "analysis_category": "US 10-year note auction bid-to-cover ratio",
+      "unit": "ratio",
+      "forecast_decimal_places": 2,
+      "resolution": {
+        "authority": "US Treasury official auction results",
+        "definition": "Resolves on the bid-to-cover ratio in the Treasury’s official auction results for the 10-year note auctioned on November 10, to two decimal places. If the auction date moves within the week, the rescheduled auction resolves the question.",
+        "scheduled_at": null,
+        "scheduled_date": "2026-11-10",
+        "first_publication_only": null,
+        "source_url_in_ui": null,
+        "source_link_status": "Authority/domain described in visible text; no clickable source link exposed in question DOM",
+        "rescheduling_rule": "If auction date moves within the week, the rescheduled auction resolves the question.",
+        "timestamp_note": "Auction closes 13:00 Eastern; results within minutes, no exact publication minute shown."
+      },
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "0.04",
+        "partial_tolerance": "0.12",
+        "bullseye_payout_at_reference_stake": 3000,
+        "partial_payout_at_reference_stake": 2000,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±0.04",
+        "partial_display_exact": "within ±0.12",
+        "promotional_badge_exact": "Earn up to 2x",
+        "planning_evidence": "docs/round4_intake_20261023/payout-audit.json; observed prior cases support gross proportional return, not a verified universal future rule"
+      },
+      "input_exact": "Enter your prediction to two decimal places, e.g., 2.55",
+      "background_exact": [
+        "The Treasury sells 10-year notes monthly; the November sale is part of the quarterly refunding announced on November 4.",
+        "Bid-to-cover is total bids divided by the amount sold; 2.50 means investors bid for two and a half times the notes available.",
+        "Results, including the ratio, are published on treasurydirect.gov within minutes of the 13:00 ET close.",
+        "No consensus forecast is published for auction results."
+      ],
+      "confidence_prompt_exact": "How confident are you that your forecast lands within ±0.12?",
+      "confidence_range": [
+        0,
+        100
+      ],
+      "confidence_required": true,
+      "confidence_initial_status_exact": "Not set — drag to answer",
+      "stake_initial_reference": 1000,
+      "min_stake": 250,
+      "max_stake": 2500,
+      "bonus": "Question-specific bonus UNKNOWN",
+      "notes": [
+        "Primary historical new-issue result archive",
+        "November issue size unavailable until later announcement",
+        "Out-of-week rescheduling rule"
+      ],
+      "source": {
+        "document": "data/round_04/official-intake-reference.json",
+        "section": "Q09",
+        "source_page": "https://jpmorgan.amplifyme.com/",
+        "accessed_at": "2026-10-28T16:43:39.370Z",
+        "snapshot": "data/round_04/evidence/20261028/Q09.txt",
+        "screenshot": "data/round_04/evidence/20261028/Q09.png",
+        "method": "Visible UI/DOM and browser screenshot; read-only question navigation. No forecast/stake/confidence/trade or Start Round interaction.",
+        "previous_intake": "data/round_04/evidence/20261023/official-intake-reference.json",
+        "last_verified_at": "2026-10-28T16:43:39.370Z"
+      },
+      "analysis_path": "questions/q09_treasury_auction_bid_to_cover/analysis.md"
+    },
+    {
+      "question_id": "Q10",
+      "title": "ECB introductory statement inflation word count",
+      "title_provenance": "Analytical title; official wording below",
+      "wording": "The European Central Bank announces its policy decision on Thursday, October 29, and President Christine Lagarde reads an introductory statement before taking questions. How many times will the word “inflation” appear in the introductory statement, as published on the ECB’s website?",
+      "analysis_category": "ECB introductory statement inflation word count",
+      "unit": "occurrences",
+      "forecast_decimal_places": 0,
+      "resolution": {
+        "authority": "ECB published monetary policy introductory statement",
+        "definition": "Resolves on the number of occurrences of the word “inflation” in the ECB’s published monetary policy statement (introductory statement) for the October 29 press conference. Occurrences inside longer phrases count; “inflationary” does not.",
+        "scheduled_at": "2026-10-29T14:45:00+01:00",
+        "scheduled_date": "2026-10-29",
+        "first_publication_only": null,
+        "source_url_in_ui": null,
+        "source_link_status": "Authority/domain described in visible text; no clickable source link exposed in question DOM"
+      },
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "0.9",
+        "partial_tolerance": "3",
+        "bullseye_payout_at_reference_stake": 3000,
+        "partial_payout_at_reference_stake": 2000,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±0.9",
+        "partial_display_exact": "within ±3",
+        "promotional_badge_exact": "Earn up to 2x",
+        "planning_evidence": "docs/round4_intake_20261023/payout-audit.json; observed prior cases support gross proportional return, not a verified universal future rule"
+      },
+      "input_exact": "Enter your prediction as a whole number, e.g., 18",
+      "background_exact": [
+        "The ECB Governing Council sets interest rates for the 21 euro-area countries and meets every six weeks; the October meeting concludes on Thursday, October 29.",
+        "The President’s introductory statement is published in full on ecb.europa.eu at 14:45 CET, as the press conference begins.",
+        "Only the written introductory statement counts, not the question-and-answer session.",
+        "The Federal Reserve Chair’s equivalent statement was the subject of a round 2 question, so the two can be compared."
+      ],
+      "confidence_prompt_exact": "How confident are you that your forecast lands within ±3?",
+      "confidence_range": [
+        0,
+        100
+      ],
+      "confidence_required": true,
+      "confidence_initial_status_exact": "Not set — drag to answer",
+      "stake_initial_reference": 1000,
+      "min_stake": 250,
+      "max_stake": 2500,
+      "bonus": "Question-specific bonus UNKNOWN",
+      "notes": [
+        "Historical matched-statement counts",
+        "Heading/case and later correction conventions",
+        "No calibrated count law yet"
+      ],
+      "source": {
+        "document": "data/round_04/official-intake-reference.json",
+        "section": "Q10",
+        "source_page": "https://jpmorgan.amplifyme.com/",
+        "accessed_at": "2026-10-28T16:43:41.355Z",
+        "snapshot": "data/round_04/evidence/20261028/Q10.txt",
+        "screenshot": "data/round_04/evidence/20261028/Q10.png",
+        "method": "Visible UI/DOM and browser screenshot; read-only question navigation. No forecast/stake/confidence/trade or Start Round interaction.",
+        "previous_intake": "data/round_04/evidence/20261023/official-intake-reference.json",
+        "last_verified_at": "2026-10-28T16:43:41.355Z"
+      },
+      "analysis_path": "questions/q10_ecb_inflation_word_count/analysis.md"
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "round": 1,
+  "question_id": "Q02",
+  "method": "I compared reported monthly GDP outcomes using a discrete predictive law and alternative assumptions. The small first-release sample and judgmental mixture weights limit how precisely its probabilities can be interpreted.",
+  "versions": {
+    "desktop_20261007_v1": {
+      "format": "frozen_law",
+      "input": {
+        "schema_version": 1,
+        "question_id": "Q02",
+        "answer": "0.1",
+        "unit": "percentage_points",
+        "forecast_decimal_places": 1,
+        "data_cutoff": "2026-10-07T17:59:15.755927+00:00",
+        "data_cutoff_basis": "Original research cutoff",
+        "method": "Deterministic frozen research probability-law scoring; no refit, live data update or calibration claim",
+        "source_proposal_sha256": "a847fe0b42d94ecce24aa6bb0698dede824a2bba8b1d15f664d339c35bf66c3c",
+        "law": {
+          "type": "discrete",
+          "nodes": [
+            {
+              "value": "-1.1",
+              "weight": "0.003817748707555555555555555556"
+            },
+            {
+              "value": "-1",
+              "weight": "0.0009544371768888888888888888889"
+            },
+            {
+              "value": "-0.9",
+              "weight": "0.001193046471111111111111111111"
+            },
+            {
+              "value": "-0.8",
+              "weight": "0.001491308088888888888888888889"
+            },
+            {
+              "value": "-0.7",
+              "weight": "0.001864135111111111111111111111"
+            },
+            {
+              "value": "-0.6",
+              "weight": "0.002330168888888888888888888889"
+            },
+            {
+              "value": "-0.5",
+              "weight": "0.002912711111111111111111111111"
+            },
+            {
+              "value": "-0.4",
+              "weight": "0.01030755555555555555555555556"
+            },
+            {
+              "value": "-0.3",
+              "weight": "0.02455111111111111111111111111"
+            },
+            {
+              "value": "-0.2",
+              "weight": "0.03902222222222222222222222222"
+            },
+            {
+              "value": "-0.1",
+              "weight": "0.1071111111111111111111111111"
+            },
+            {
+              "value": "0",
+              "weight": "0.1688888888888888888888888889"
+            },
+            {
+              "value": "0.1",
+              "weight": "0.1961111111111111111111111110"
+            },
+            {
+              "value": "0.2",
+              "weight": "0.1722222222222222222222222222"
+            },
+            {
+              "value": "0.3",
+              "weight": "0.09877777777777777777777777778"
+            },
+            {
+              "value": "0.4",
+              "weight": "0.09235555555555555555555555556"
+            },
+            {
+              "value": "0.5",
+              "weight": "0.05121777777777777777777777778"
+            },
+            {
+              "value": "0.6",
+              "weight": "0.01030755555555555555555555556"
+            },
+            {
+              "value": "0.7",
+              "weight": "0.002912711111111111111111111111"
+            },
+            {
+              "value": "0.8",
+              "weight": "0.002330168888888888888888888889"
+            },
+            {
+              "value": "0.9",
+              "weight": "0.001864135111111111111111111111"
+            },
+            {
+              "value": "1",
+              "weight": "0.001491308088888888888888888889"
+            },
+            {
+              "value": "1.1",
+              "weight": "0.005965232355555555555555555556"
+            }
+          ]
+        },
+        "expected_probabilities": {
+          "bullseye": "0.5372222222222222222222222221",
+          "partial_only": "0.2058888888888888888888888889",
+          "miss": "0.2568888888888888888888888890"
+        },
+        "stress_cases": [
+          {
+            "name": "base",
+            "scored_answer": "0.1",
+            "method": "IMPORTED_SAVED_RESEARCH_SENSITIVITY_AT_FIXED_ANSWER",
+            "probabilities": {
+              "bullseye": "0.5372222222222223",
+              "partial_only": "0.2058888888888889",
+              "miss": "0.2568888888888889"
+            }
+          },
+          {
+            "name": "baseline_only",
+            "scored_answer": "0.1",
+            "method": "IMPORTED_SAVED_RESEARCH_SENSITIVITY_AT_FIXED_ANSWER",
+            "probabilities": {
+              "bullseye": "0.4222222222222222",
+              "partial_only": "0.24444444444444444",
+              "miss": "0.3333333333333333"
+            }
+          },
+          {
+            "name": "more_base_rate",
+            "scored_answer": "0.1",
+            "method": "IMPORTED_SAVED_RESEARCH_SENSITIVITY_AT_FIXED_ANSWER",
+            "probabilities": {
+              "bullseye": "0.45166666666666666",
+              "partial_only": "0.22477777777777777",
+              "miss": "0.32355555555555554"
+            }
+          },
+          {
+            "name": "more_current_signal",
+            "scored_answer": "0.1",
+            "method": "IMPORTED_SAVED_RESEARCH_SENSITIVITY_AT_FIXED_ANSWER",
+            "probabilities": {
+              "bullseye": "0.6227777777777778",
+              "partial_only": "0.187",
+              "miss": "0.1902222222222222"
+            }
+          },
+          {
+            "name": "double_tail_reserve",
+            "scored_answer": "0.1",
+            "method": "IMPORTED_SAVED_RESEARCH_SENSITIVITY_AT_FIXED_ANSWER",
+            "probabilities": {
+              "bullseye": "0.5238888888888888",
+              "partial_only": "0.19566666666666666",
+              "miss": "0.28044444444444444"
+            }
+          }
+        ],
+        "risk_warnings": [
+          "Medium-high: 18 first releases; incomplete sample and judgment mixture weights.",
+          "Sensitivity ranges are not confidence intervals",
+          "Confidence slider is not an event probability",
+          "Payout accounting remains unconfirmed; observed scaling evidence is separate"
+        ],
+        "limitations": [
+          "18 extracted months of 31 requested, Jan2024-Jun2025; missingness is HTTP availability not random sampling.",
+          "Unconditional first-release outcomes are a base rate, not vintage-survey errors.",
+          "Kernel and mixture weights are declared analytical judgments, not fitted or backtest-calibrated.",
+          "Geometric reserve explicitly judgmental; no claim of historical tail calibration.",
+          "Original 12-fold backtest uses seven-day proxy cutoff; no improvement claim for this new mixture."
+        ],
+        "tail_bucket_answer_domain": [
+          "-.2",
+          ".4"
+        ]
+      },
+      "original_input_sha256": "e5baf43498cb365db7bd1adb4d63b29a0dceafa83ecd9b0a49fb277102107a54"
+    }
+  },
+  "source_calculations": {
+    "desktop_20261007_v1": {
+      "script": "source_models/desktop_20261007_v1/calculate.py",
+      "inputs": [
+        "preserved-baseline-snapshot.json"
+      ]
+    }
+  }
+}

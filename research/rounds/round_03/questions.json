@@ -1,0 +1,518 @@
+{
+  "round": {
+    "number": 3,
+    "complete": true,
+    "started_at": "2026-10-21T18:32:47.727477+00:00",
+    "started_at_kind": "local intake recorded time, not official round start",
+    "timezone": "Europe/London",
+    "expected_lock_at": null,
+    "lock_time_confirmed": false,
+    "confirmed_lock_at": null
+  },
+  "dashboard_observation": {
+    "questions": 10,
+    "starting_coins": 10000,
+    "available_observed": 10000,
+    "already_staked_observed": 0,
+    "answered_observed": 0,
+    "min_stake": 250,
+    "max_stake": 2500,
+    "points_per_answer": 2,
+    "points_cap": 40,
+    "bonuses_available": 4,
+    "bonuses_earned_observed": 0,
+    "next_bonus": {
+      "question_id": "Q03",
+      "displayed_points": 5,
+      "condition": "UNKNOWN"
+    },
+    "deadline_display_exact": "Time Left: 0 Days 4 Hours 39 Minutes",
+    "deadline_timestamp_note": "Home countdown observed before detailed intake; exact official absolute lock timestamp not exposed.",
+    "confidence_required": true,
+    "confidence_range": [
+      0,
+      100
+    ],
+    "confidence_scoring_role": "UNKNOWN",
+    "confidence_event": "within question-specific partial band; wording captured per question",
+    "overview_page": "https://jpmorgan.amplifyme.com/",
+    "source_page": "https://jpmorgan.amplifyme.com/",
+    "trade_removal_rule_exact": "Trades cannot be fully removed once placed. Minimum stake per trade is 250 coins."
+  },
+  "questions": [
+    {
+      "question_id": "Q01",
+      "title": "US durable goods headline orders MoM",
+      "title_provenance": "Analytical title; official wording below",
+      "wording": "On Tuesday, October 27, the US Census Bureau will publish its advance report on durable goods orders for September. What will be the official month-on-month percentage change in new orders for manufactured durable goods?",
+      "analysis_category": "US durable goods headline orders MoM",
+      "unit": "percentage_points",
+      "forecast_decimal_places": 1,
+      "resolution": {
+        "authority": "US Census Bureau",
+        "definition": "Resolves on the headline month-on-month percentage change in new orders for manufactured durable goods as first published in the Census Bureau’s advance report on October 27. Later revisions do not change the result.",
+        "scheduled_at": "2026-10-27T08:30:00-04:00",
+        "scheduled_date": "2026-10-27",
+        "first_publication_only": true
+      },
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "0.9",
+        "partial_tolerance": "1.5",
+        "bullseye_payout_at_reference_stake": 2500,
+        "partial_payout_at_reference_stake": 1750,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±0.9%",
+        "partial_display_exact": "within ±1.5%"
+      },
+      "input_exact": "Enter your prediction to one decimal place; the figure may be positive or negative, e.g., 1.2% or -0.8%",
+      "confidence_prompt_exact": "How confident are you that your forecast lands within ±1.5%?",
+      "notes": [
+        "Headline seasonally adjusted; aircraft included. A published survey median exists.",
+        "First estimate at 08:30 ET."
+      ],
+      "bonus": "UNKNOWN",
+      "source": {
+        "document": "data/round_03/official-intake-reference.json",
+        "section": "Q01",
+        "source_page": "https://jpmorgan.amplifyme.com/",
+        "accessed_at": "2026-10-21T18:32:47.727477+00:00",
+        "access_time_note": "Recorded after collection; not a per-page timestamp",
+        "method": "Visible UI only; no forecast, slider, stake or trade edits"
+      },
+      "analysis_path": "questions/q01_us_durable_goods_orders/analysis.md"
+    },
+    {
+      "question_id": "Q02",
+      "title": "Euro area Q3 real GDP YoY",
+      "title_provenance": "Analytical title; official wording below",
+      "wording": "On Friday, October 30, Eurostat will publish its preliminary flash estimate of third-quarter GDP for the euro area. What will be the official year-on-year growth rate reported for Q3 2026?",
+      "analysis_category": "Euro area Q3 real GDP YoY",
+      "unit": "percentage_points",
+      "forecast_decimal_places": 1,
+      "resolution": {
+        "authority": "Eurostat",
+        "definition": "Resolves on the seasonally adjusted year-on-year GDP growth rate for the euro area as first published in Eurostat’s preliminary flash estimate on October 30. Later revisions do not change the result.",
+        "scheduled_at": "2026-10-30T11:00:00+01:00",
+        "scheduled_date": "2026-10-30",
+        "first_publication_only": true
+      },
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "0.11",
+        "partial_tolerance": "0.2",
+        "bullseye_payout_at_reference_stake": 2500,
+        "partial_payout_at_reference_stake": 1750,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±0.11%",
+        "partial_display_exact": "within ±0.2%"
+      },
+      "input_exact": "Enter your prediction to one decimal place, e.g., 1.3%",
+      "confidence_prompt_exact": "How confident are you that your forecast lands within ±0.2%?",
+      "notes": [
+        "Year-on-year Q3 2026 versus Q3 2025; inflation and seasonality adjusted.",
+        "UI describes euro area as 20 countries; current membership discrepancy is a research caveat, not a silently corrected official definition.",
+        "A published survey median exists."
+      ],
+      "bonus": "UNKNOWN",
+      "source": {
+        "document": "data/round_03/official-intake-reference.json",
+        "section": "Q02",
+        "source_page": "https://jpmorgan.amplifyme.com/",
+        "accessed_at": "2026-10-21T18:32:47.727477+00:00",
+        "access_time_note": "Recorded after collection; not a per-page timestamp",
+        "method": "Visible UI only; no forecast, slider, stake or trade edits"
+      },
+      "analysis_path": "questions/q02_euro_area_gdp/analysis.md"
+    },
+    {
+      "question_id": "Q03",
+      "title": "S&P 500 largest absolute daily return",
+      "title_provenance": "Analytical title; official wording below",
+      "wording": "The week of October 26 to 30 brings the Federal Reserve’s rate decision, results from Microsoft, Alphabet, Meta, Apple and Amazon, and the first estimate of US third-quarter GDP. What will be the largest single-day percentage move in the S&P 500, up or down, measured close to close, across the five sessions from Monday, October 26 to Friday, October 30?",
+      "analysis_category": "S&P 500 largest absolute daily return",
+      "unit": "percentage_points",
+      "forecast_decimal_places": 2,
+      "resolution": {
+        "authority": "S&P Dow Jones Indices",
+        "definition": "Resolves on the S&P 500’s official closing levels from Friday, October 23 to Friday, October 30. The result is the largest absolute close-to-close percentage change among the five daily moves, to two decimal places, known after the close on October 30.",
+        "scheduled_at": "2026-10-30T16:00:00-04:00",
+        "scheduled_date": "2026-10-30",
+        "first_publication_only": null
+      },
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "0.23",
+        "partial_tolerance": "0.4",
+        "bullseye_payout_at_reference_stake": 2500,
+        "partial_payout_at_reference_stake": 1750,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±0.23%",
+        "partial_display_exact": "within ±0.4%"
+      },
+      "input_exact": "Enter your prediction as a positive percentage to two decimal places, e.g., 1.35",
+      "confidence_prompt_exact": "How confident are you that your forecast lands within ±0.4%?",
+      "notes": [
+        "First daily return is Monday close against prior Friday close.",
+        "Direction ignored; five daily moves; official closes after 16:00 ET."
+      ],
+      "bonus": "Q3 +5 pts next bonus; earning condition UNKNOWN",
+      "source": {
+        "document": "data/round_03/official-intake-reference.json",
+        "section": "Q03",
+        "source_page": "https://jpmorgan.amplifyme.com/",
+        "accessed_at": "2026-10-21T18:32:47.727477+00:00",
+        "access_time_note": "Recorded after collection; not a per-page timestamp",
+        "method": "Visible UI only; no forecast, slider, stake or trade edits"
+      },
+      "analysis_path": "questions/q03_sp500_largest_daily_move/analysis.md"
+    },
+    {
+      "question_id": "Q04",
+      "title": "BoE modal CPI forecast 2027 Q4",
+      "title_provenance": "Analytical title; official wording below",
+      "wording": "On Thursday, November 5, the Bank of England announces its interest rate decision and publishes its Monetary Policy Report, which contains the Bank’s own forecasts. What will the Bank project for CPI inflation in the fourth quarter of 2027 in its central forecast?",
+      "analysis_category": "BoE modal CPI forecast 2027 Q4",
+      "unit": "percentage_points",
+      "forecast_decimal_places": 1,
+      "resolution": {
+        "authority": "Bank of England",
+        "definition": "Resolves on the modal projection for four-quarter CPI inflation in 2027 Q4, conditioned on market interest rate expectations, as stated in the forecast table of the Bank of England’s November 2026 Monetary Policy Report published November 5.",
+        "scheduled_at": "2026-11-05T12:00:00+00:00",
+        "scheduled_date": "2026-11-05",
+        "first_publication_only": null
+      },
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "0.06",
+        "partial_tolerance": "0.2",
+        "bullseye_payout_at_reference_stake": 3000,
+        "partial_payout_at_reference_stake": 2000,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±0.06%",
+        "partial_display_exact": "within ±0.2%"
+      },
+      "input_exact": "Enter your prediction to one decimal place, e.g., 2.1%",
+      "confidence_prompt_exact": "How confident are you that your forecast lands within ±0.2%?",
+      "notes": [
+        "Modal central forecast, not eventual realized inflation, mean forecast, or unconditional forecast.",
+        "Market-interest-rate conditioning; published at 12:00 UK."
+      ],
+      "bonus": "UNKNOWN",
+      "source": {
+        "document": "data/round_03/official-intake-reference.json",
+        "section": "Q04",
+        "source_page": "https://jpmorgan.amplifyme.com/",
+        "accessed_at": "2026-10-21T18:32:47.727477+00:00",
+        "access_time_note": "Recorded after collection; not a per-page timestamp",
+        "method": "Visible UI only; no forecast, slider, stake or trade edits"
+      },
+      "analysis_path": "questions/q04_boe_inflation_forecast/analysis.md"
+    },
+    {
+      "question_id": "Q05",
+      "title": "US payroll combined August September revision",
+      "title_provenance": "Analytical title; official wording below",
+      "wording": "Each US jobs report restates the two previous months as more data arrives. The report published on Friday, November 6 will revise the payroll gains previously reported for August and September. What will be the combined net revision to those two months, in thousands of jobs?",
+      "analysis_category": "US payroll combined August September revision",
+      "unit": "thousands_of_jobs",
+      "forecast_decimal_places": 0,
+      "resolution": {
+        "authority": "US Bureau of Labor Statistics",
+        "definition": "Resolves on the net two-month revision to nonfarm payrolls (August and September combined) as stated in the BLS Employment Situation release of November 6, in thousands.",
+        "scheduled_at": "2026-11-06T08:30:00-05:00",
+        "scheduled_date": "2026-11-06",
+        "first_publication_only": null
+      },
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "11",
+        "partial_tolerance": "35",
+        "bullseye_payout_at_reference_stake": 3000,
+        "partial_payout_at_reference_stake": 2000,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±11",
+        "partial_display_exact": "within ±35"
+      },
+      "input_exact": "Enter your prediction as a whole number of thousands; negative if revised down, e.g., -45 or 30",
+      "confidence_prompt_exact": "How confident are you that your forecast lands within ±35?",
+      "notes": [
+        "August change plus September change, each relative to figure published the previous month.",
+        "No published consensus for revisions."
+      ],
+      "bonus": "UNKNOWN",
+      "source": {
+        "document": "data/round_03/official-intake-reference.json",
+        "section": "Q05",
+        "source_page": "https://jpmorgan.amplifyme.com/",
+        "accessed_at": "2026-10-21T18:32:47.727477+00:00",
+        "access_time_note": "Recorded after collection; not a per-page timestamp",
+        "method": "Visible UI only; no forecast, slider, stake or trade edits"
+      },
+      "analysis_path": "questions/q05_us_payroll_revisions/analysis.md"
+    },
+    {
+      "question_id": "Q06",
+      "title": "Euro area national flash inflation range",
+      "title_provenance": "Analytical title; official wording below",
+      "wording": "On Friday, October 30, Eurostat publishes October’s flash inflation estimate for the euro area and for each of its 20 member countries. What will be the gap between the highest and the lowest national annual inflation rate in that release, in percentage points?",
+      "analysis_category": "Euro area national flash inflation range",
+      "unit": "percentage_points",
+      "forecast_decimal_places": 1,
+      "resolution": {
+        "authority": "Eurostat",
+        "definition": "Resolves on the country table in Eurostat’s euro-area flash inflation estimate for October, published October 30. The result is the highest annual HICP rate among the 20 euro-area members minus the lowest, in percentage points to one decimal.",
+        "scheduled_at": "2026-10-30T11:00:00+01:00",
+        "scheduled_date": "2026-10-30",
+        "first_publication_only": null
+      },
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "0.2",
+        "partial_tolerance": "0.7",
+        "bullseye_payout_at_reference_stake": 3000,
+        "partial_payout_at_reference_stake": 2000,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±0.2%",
+        "partial_display_exact": "within ±0.7%"
+      },
+      "input_exact": "Enter your prediction to one decimal place, e.g., 4.6",
+      "confidence_prompt_exact": "How confident are you that your forecast lands within ±0.7%?",
+      "notes": [
+        "National annual HICP rates; highest minus lowest, not euro-area weighted headline.",
+        "UI says 20 members; official 2026 membership and publication calendar need explicit source-mismatch sensitivity."
+      ],
+      "bonus": "UNKNOWN",
+      "source": {
+        "document": "data/round_03/official-intake-reference.json",
+        "section": "Q06",
+        "source_page": "https://jpmorgan.amplifyme.com/",
+        "accessed_at": "2026-10-21T18:32:47.727477+00:00",
+        "access_time_note": "Recorded after collection; not a per-page timestamp",
+        "method": "Visible UI only; no forecast, slider, stake or trade edits"
+      },
+      "analysis_path": "questions/q06_euro_area_inflation_range/analysis.md"
+    },
+    {
+      "question_id": "Q07",
+      "title": "Cushing crude inventories week ending October 23",
+      "title_provenance": "Analytical title; official wording below",
+      "wording": "Every Wednesday the US Energy Information Administration reports how much crude oil is in storage at Cushing, Oklahoma, the delivery point for the WTI futures contract. What will Cushing crude inventories be for the week ending October 23, as published on Wednesday, October 28, in millions of barrels?",
+      "analysis_category": "Cushing crude inventories week ending October 23",
+      "unit": "millions_of_barrels",
+      "forecast_decimal_places": 1,
+      "resolution": {
+        "authority": "US Energy Information Administration",
+        "definition": "Resolves on the Cushing, Oklahoma crude oil stocks figure (excluding the Strategic Petroleum Reserve) for the week ending October 23, as published in the EIA’s Weekly Petroleum Status Report on October 28, in millions of barrels to one decimal.",
+        "scheduled_at": "2026-10-28T10:30:00-04:00",
+        "scheduled_date": "2026-10-28",
+        "first_publication_only": null
+      },
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "0.9",
+        "partial_tolerance": "1.5",
+        "bullseye_payout_at_reference_stake": 2500,
+        "partial_payout_at_reference_stake": 1750,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±0.9",
+        "partial_display_exact": "within ±1.5"
+      },
+      "input_exact": "Enter your prediction in millions of barrels to one decimal place, e.g., 24.6",
+      "confidence_prompt_exact": "How confident are you that your forecast lands within ±1.5?",
+      "notes": [
+        "Weekly Petroleum Status Report, Wednesday 10:30 ET; stocks at previous Friday.",
+        "Analyst surveys cover national total, not specifically Cushing."
+      ],
+      "bonus": "UNKNOWN",
+      "source": {
+        "document": "data/round_03/official-intake-reference.json",
+        "section": "Q07",
+        "source_page": "https://jpmorgan.amplifyme.com/",
+        "accessed_at": "2026-10-21T18:32:47.727477+00:00",
+        "access_time_note": "Recorded after collection; not a per-page timestamp",
+        "method": "Visible UI only; no forecast, slider, stake or trade edits"
+      },
+      "analysis_path": "questions/q07_cushing_crude_inventories/analysis.md"
+    },
+    {
+      "question_id": "Q08",
+      "title": "Berkshire cash and Treasury bills all segments",
+      "title_provenance": "Analytical title; official wording below",
+      "wording": "Berkshire Hathaway, the conglomerate built by Warren Buffett, holds one of the largest cash reserves of any company in the world and reports it every quarter. What will Berkshire report as its total cash, cash equivalents and US Treasury bills at September 30, 2026, in $ billions, in its third-quarter report expected in the first week of November?",
+      "analysis_category": "Berkshire cash and Treasury bills all segments",
+      "unit": "usd_billions",
+      "forecast_decimal_places": 1,
+      "resolution": {
+        "authority": "Berkshire Hathaway consolidated quarterly balance sheet",
+        "definition": "Resolves on the sum of cash and cash equivalents and short-term investments in US Treasury bills across all segments, as shown on the consolidated balance sheet at September 30, 2026 in Berkshire Hathaway’s third-quarter report, when it is published.",
+        "scheduled_at": null,
+        "scheduled_date": null,
+        "first_publication_only": null
+      },
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "2",
+        "partial_tolerance": "15",
+        "bullseye_payout_at_reference_stake": 3500,
+        "partial_payout_at_reference_stake": 2250,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±2",
+        "partial_display_exact": "within ±15"
+      },
+      "input_exact": "Enter your prediction in $ billions to one decimal place, e.g., 352.4",
+      "confidence_prompt_exact": "How confident are you that your forecast lands within ±15?",
+      "notes": [
+        "All segments, including railroad/utilities cash; sum balance-sheet lines without double-counting Treasury bills already in cash equivalents.",
+        "UI expects Saturday October 31 or November 7; exact publication time unknown.",
+        "No published consensus for this total."
+      ],
+      "bonus": "UNKNOWN",
+      "source": {
+        "document": "data/round_03/official-intake-reference.json",
+        "section": "Q08",
+        "source_page": "https://jpmorgan.amplifyme.com/",
+        "accessed_at": "2026-10-21T18:32:47.727477+00:00",
+        "access_time_note": "Recorded after collection; not a per-page timestamp",
+        "method": "Visible UI only; no forecast, slider, stake or trade edits"
+      },
+      "analysis_path": "questions/q08_berkshire_cash_and_treasuries/analysis.md"
+    },
+    {
+      "question_id": "Q09",
+      "title": "BoJ median FY2027 core CPI forecast",
+      "title_provenance": "Analytical title; official wording below",
+      "wording": "On Friday, October 30, the Bank of Japan concludes its policy meeting and publishes its quarterly Outlook Report, which includes the policy board’s own inflation forecasts. What will the Bank publish as the median board forecast for core CPI (excluding fresh food) in fiscal year 2027?",
+      "analysis_category": "BoJ median FY2027 core CPI forecast",
+      "unit": "percentage_points",
+      "forecast_decimal_places": 1,
+      "resolution": {
+        "authority": "Bank of Japan",
+        "definition": "Resolves on the median of policy board members’ forecasts for the year-on-year change in CPI (all items less fresh food) for fiscal 2027, as stated in the forecast table of the Bank of Japan’s October 2026 Outlook for Economic Activity and Prices, published October 30.",
+        "scheduled_at": null,
+        "scheduled_date": "2026-10-30",
+        "first_publication_only": null
+      },
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "0.09",
+        "partial_tolerance": "0.15",
+        "bullseye_payout_at_reference_stake": 2500,
+        "partial_payout_at_reference_stake": 1750,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±0.09%",
+        "partial_display_exact": "within ±0.15%"
+      },
+      "input_exact": "Enter your prediction to one decimal place, e.g., 1.9%",
+      "confidence_prompt_exact": "How confident are you that your forecast lands within ±0.15%?",
+      "notes": [
+        "Nine policy-board members; median, not range midpoint.",
+        "FY2027 is April 2027 to March 2028. Excludes fresh food but includes energy.",
+        "Around midday Tokyo October 30; no exact minute observed."
+      ],
+      "bonus": "UNKNOWN",
+      "source": {
+        "document": "data/round_03/official-intake-reference.json",
+        "section": "Q09",
+        "source_page": "https://jpmorgan.amplifyme.com/",
+        "accessed_at": "2026-10-21T18:32:47.727477+00:00",
+        "access_time_note": "Recorded after collection; not a per-page timestamp",
+        "method": "Visible UI only; no forecast, slider, stake or trade edits"
+      },
+      "analysis_path": "questions/q09_boj_inflation_forecast/analysis.md"
+    },
+    {
+      "question_id": "Q10",
+      "title": "Alphabet whole-call standalone AI count",
+      "title_provenance": "Analytical title; official wording below",
+      "wording": "Alphabet, Google’s parent company, reports third-quarter results on Wednesday, October 28, followed by a conference call with analysts. How many times will “AI” appear in the official transcript of that call, including both prepared remarks and the question-and-answer session?",
+      "analysis_category": "Alphabet whole-call standalone AI count",
+      "unit": "occurrences",
+      "forecast_decimal_places": 0,
+      "resolution": {
+        "authority": "Alphabet official Q3 2026 earnings transcript",
+        "definition": "Resolves on the official earnings call transcript published by Alphabet for its Q3 2026 results call of October 28. The result is the number of occurrences of “AI” as a standalone term, case-insensitive, including within compound names and phrases, across the whole transcript.",
+        "scheduled_at": null,
+        "scheduled_date": null,
+        "first_publication_only": null
+      },
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "2",
+        "partial_tolerance": "15",
+        "bullseye_payout_at_reference_stake": 3500,
+        "partial_payout_at_reference_stake": 2250,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±2",
+        "partial_display_exact": "within ±15"
+      },
+      "input_exact": "Enter your prediction as a whole number, e.g., 85",
+      "confidence_prompt_exact": "How confident are you that your forecast lands within ±15?",
+      "notes": [
+        "Prepared remarks plus Q&A; standalone AI case-insensitive, including AI Overviews, generative AI and AI Mode.",
+        "Artificial intelligence spelled out, Gemini and other product names do not count.",
+        "Usually 16:30 ET call; official transcript within one or two days; exact publication time unknown."
+      ],
+      "bonus": "UNKNOWN",
+      "source": {
+        "document": "data/round_03/official-intake-reference.json",
+        "section": "Q10",
+        "source_page": "https://jpmorgan.amplifyme.com/",
+        "accessed_at": "2026-10-21T18:32:47.727477+00:00",
+        "access_time_note": "Recorded after collection; not a per-page timestamp",
+        "method": "Visible UI only; no forecast, slider, stake or trade edits"
+      },
+      "analysis_path": "questions/q10_alphabet_ai_word_count/analysis.md"
+    }
+  ]
+}

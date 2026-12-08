@@ -1,0 +1,790 @@
+{
+  "round": 6,
+  "question_id": "Q03",
+  "method": "I compared barrel-count and catalogue-value bridges for the auction, with a separate upside bidding scenario. The bridges share prior-year information, so their agreement is not independent confirmation. Buyers’ premium is excluded and the Presidents’ Barrel is included.",
+  "versions": {
+    "nov11_2026_afternoon": {
+      "format": "registered_law",
+      "law": {
+        "kind": "reported_v1",
+        "latent": {
+          "kind": "student_mixture_v1",
+          "locations": [
+            14.8,
+            18.0
+          ],
+          "scales": [
+            2.0,
+            3.0
+          ],
+          "dfs": [
+            5.0,
+            5.0
+          ],
+          "weights": [
+            0.8,
+            0.2
+          ],
+          "support": [
+            0.0,
+            null
+          ],
+          "support_mode": "CONDITION",
+          "transform": "IDENTITY",
+          "recipe": {}
+        },
+        "quantum": "0.1",
+        "reporting_kind": "ROUND",
+        "tie_rule": "HALF_UP",
+        "negative_value_rule": "SYMMETRIC"
+      },
+      "payoff": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "0.39",
+        "partial_tolerance": "3",
+        "bullseye_payout_at_reference_stake": 3500,
+        "partial_payout_at_reference_stake": 2250,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": true,
+        "scaling_rule": "proportional",
+        "scaling_confirmation_source": "CONDITIONAL hypothetical planning copy; Round6 rule unverified",
+        "payout_semantics": "gross",
+        "semantics_confirmation_source": "CONDITIONAL gross planning; historical observed-case evidence only"
+      },
+      "answers": [
+        "3.0",
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "3.5",
+        "3.6",
+        "3.7",
+        "3.8",
+        "3.9",
+        "4.0",
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4",
+        "4.5",
+        "4.6",
+        "4.7",
+        "4.8",
+        "4.9",
+        "5.0",
+        "5.1",
+        "5.2",
+        "5.3",
+        "5.4",
+        "5.5",
+        "5.6",
+        "5.7",
+        "5.8",
+        "5.9",
+        "6.0",
+        "6.1",
+        "6.2",
+        "6.3",
+        "6.4",
+        "6.5",
+        "6.6",
+        "6.7",
+        "6.8",
+        "6.9",
+        "7.0",
+        "7.1",
+        "7.2",
+        "7.3",
+        "7.4",
+        "7.5",
+        "7.6",
+        "7.7",
+        "7.8",
+        "7.9",
+        "8.0",
+        "8.1",
+        "8.2",
+        "8.3",
+        "8.4",
+        "8.5",
+        "8.6",
+        "8.7",
+        "8.8",
+        "8.9",
+        "9.0",
+        "9.1",
+        "9.2",
+        "9.3",
+        "9.4",
+        "9.5",
+        "9.6",
+        "9.7",
+        "9.8",
+        "9.9",
+        "10.0",
+        "10.1",
+        "10.2",
+        "10.3",
+        "10.4",
+        "10.5",
+        "10.6",
+        "10.7",
+        "10.8",
+        "10.9",
+        "11.0",
+        "11.1",
+        "11.2",
+        "11.3",
+        "11.4",
+        "11.5",
+        "11.6",
+        "11.7",
+        "11.8",
+        "11.9",
+        "12.0",
+        "12.1",
+        "12.2",
+        "12.3",
+        "12.4",
+        "12.5",
+        "12.6",
+        "12.7",
+        "12.8",
+        "12.9",
+        "13.0",
+        "13.1",
+        "13.2",
+        "13.3",
+        "13.4",
+        "13.5",
+        "13.6",
+        "13.7",
+        "13.8",
+        "13.9",
+        "14.0",
+        "14.1",
+        "14.2",
+        "14.3",
+        "14.4",
+        "14.5",
+        "14.6",
+        "14.7",
+        "14.8",
+        "14.9",
+        "15.0",
+        "15.1",
+        "15.2",
+        "15.3",
+        "15.4",
+        "15.5",
+        "15.6",
+        "15.7",
+        "15.8",
+        "15.9",
+        "16.0",
+        "16.1",
+        "16.2",
+        "16.3",
+        "16.4",
+        "16.5",
+        "16.6",
+        "16.7",
+        "16.8",
+        "16.9",
+        "17.0",
+        "17.1",
+        "17.2",
+        "17.3",
+        "17.4",
+        "17.5",
+        "17.6",
+        "17.7",
+        "17.8",
+        "17.9",
+        "18.0",
+        "18.1",
+        "18.2",
+        "18.3",
+        "18.4",
+        "18.5",
+        "18.6",
+        "18.7",
+        "18.8",
+        "18.9",
+        "19.0",
+        "19.1",
+        "19.2",
+        "19.3",
+        "19.4",
+        "19.5",
+        "19.6",
+        "19.7",
+        "19.8",
+        "19.9",
+        "20.0",
+        "20.1",
+        "20.2",
+        "20.3",
+        "20.4",
+        "20.5",
+        "20.6",
+        "20.7",
+        "20.8",
+        "20.9",
+        "21.0",
+        "21.1",
+        "21.2",
+        "21.3",
+        "21.4",
+        "21.5",
+        "21.6",
+        "21.7",
+        "21.8",
+        "21.9",
+        "22.0",
+        "22.1",
+        "22.2",
+        "22.3",
+        "22.4",
+        "22.5",
+        "22.6",
+        "22.7",
+        "22.8",
+        "22.9",
+        "23.0",
+        "23.1",
+        "23.2",
+        "23.3",
+        "23.4",
+        "23.5",
+        "23.6",
+        "23.7",
+        "23.8",
+        "23.9",
+        "24.0",
+        "24.1",
+        "24.2",
+        "24.3",
+        "24.4",
+        "24.5",
+        "24.6",
+        "24.7",
+        "24.8",
+        "24.9",
+        "25.0",
+        "25.1",
+        "25.2",
+        "25.3",
+        "25.4",
+        "25.5",
+        "25.6",
+        "25.7",
+        "25.8",
+        "25.9",
+        "26.0",
+        "26.1",
+        "26.2",
+        "26.3",
+        "26.4",
+        "26.5",
+        "26.6",
+        "26.7",
+        "26.8",
+        "26.9",
+        "27.0",
+        "27.1",
+        "27.2",
+        "27.3",
+        "27.4",
+        "27.5",
+        "27.6",
+        "27.7",
+        "27.8",
+        "27.9",
+        "28.0",
+        "28.1",
+        "28.2",
+        "28.3",
+        "28.4",
+        "28.5",
+        "28.6",
+        "28.7",
+        "28.8",
+        "28.9",
+        "29.0",
+        "29.1",
+        "29.2",
+        "29.3",
+        "29.4",
+        "29.5",
+        "29.6",
+        "29.7",
+        "29.8",
+        "29.9",
+        "30.0",
+        "30.1",
+        "30.2",
+        "30.3",
+        "30.4",
+        "30.5",
+        "30.6",
+        "30.7",
+        "30.8",
+        "30.9",
+        "31.0",
+        "31.1",
+        "31.2",
+        "31.3",
+        "31.4",
+        "31.5",
+        "31.6",
+        "31.7",
+        "31.8",
+        "31.9",
+        "32.0",
+        "32.1",
+        "32.2",
+        "32.3",
+        "32.4",
+        "32.5",
+        "32.6",
+        "32.7",
+        "32.8",
+        "32.9",
+        "33.0",
+        "33.1",
+        "33.2",
+        "33.3",
+        "33.4",
+        "33.5",
+        "33.6",
+        "33.7",
+        "33.8",
+        "33.9",
+        "34.0",
+        "34.1",
+        "34.2",
+        "34.3",
+        "34.4",
+        "34.5",
+        "34.6",
+        "34.7",
+        "34.8",
+        "34.9",
+        "35.0"
+      ],
+      "answer_domain": {
+        "minimum": "3",
+        "maximum": "35",
+        "quantum": "0.1"
+      },
+      "decimal_places": 1,
+      "dataset": {
+        "rows": []
+      },
+      "model_spec": {},
+      "parameter_basis": [
+        {
+          "parameter_id": "complete_predictive_parameters",
+          "scope_model_hash": "58637876c1cb8492133c333b1b56081b8e724a8b6f4bcdea8c42f54019cc0c7a",
+          "value_or_distribution_ref": {
+            "kind": "reported_v1",
+            "latent": {
+              "kind": "student_mixture_v1",
+              "locations": [
+                14.8,
+                18.0
+              ],
+              "scales": [
+                2.0,
+                3.0
+              ],
+              "dfs": [
+                5.0,
+                5.0
+              ],
+              "weights": [
+                0.8,
+                0.2
+              ],
+              "support": [
+                0.0,
+                null
+              ],
+              "support_mode": "CONDITION",
+              "transform": "IDENTITY",
+              "recipe": {}
+            },
+            "quantum": "0.1",
+            "reporting_kind": "ROUND",
+            "tie_rule": "HALF_UP",
+            "negative_value_rule": "SYMMETRIC"
+          },
+          "units": "eur_millions",
+          "role": "predictive_prior",
+          "basis": "JUDGMENT",
+          "rationale": "2026 catalogue433 wine barrel equivalents:348 red and85 white. Prior-year average hammer prices27480/58580 imply14.54234m wine, plus judgment0.56m president/spirits yields15.10m. Independently,2025 actual/ex-president divided by2025 catalogue midpoint=1.40217; applied to2026 catalogue plus0.5m president yields14.503m. Equal anchor average rounded14.80m. 20% upside branch18m allows scarcity/bidding strength. Scales2m/3m and weights are judgment, not estimated from one year. Catalogue low/high estimates are not probability bounds; separate low-estimate stress retained.",
+          "uncertainty_method_or_absence": "COMPLETE_HEAVY_TAIL_LAW_AND_UNWEIGHTED_STRUCTURAL_SENSITIVITIES"
+        }
+      ],
+      "limitations": [
+        "Native independent scientific reviewer tool isolation unavailable; source research and deterministic recipes continue.",
+        "Gross/proportional payout, cash forfeiture and inclusive absolute bands require explicit conditional planning.",
+        "2026 catalogue433 wine barrel equivalents:348 red and85 white. Prior-year average hammer prices27480/58580 imply14.54234m wine, plus judgment0.56m president/spirits yields15.10m. Independently,2025 actual/ex-president divided by2025 catalogue midpoint=1.40217; applied to2026 catalogue plus0.5m president yields14.503m. Equal anchor average rounded14.80m. 20% upside branch18m allows scarcity/bidding strength. Scales2m/3m and weights are judgment, not estimated from one year. Catalogue low/high estimates are not probability bounds; separate low-estimate stress retained.",
+        "Reporting precision TRANSCRIBED from screenshot. HALF_UP/tie rule remains a conditional computational convention; no official rule verification claimed.",
+        "Independent fresh payout-blind review unavailable. Probabilities are conditional model outputs, not guaranteed accuracy."
+      ],
+      "answer": "15.1",
+      "data_cutoff": "2026-11-11T12:34:10.411103+00:00",
+      "source_urls": [
+        "https://www.sothebys.com/en/docs/pdf/pf2612-catalogue-new.pdf",
+        "https://hospices-de-beaune.press/wp-content/uploads/2025/11/2025-11-16_RESULTS-Hospices-de-Beaune-2025-PR.pdf",
+        "https://hospices-beaune.com/en/hospices-2026-auction-433-barrels-for-sale-clos-de-vougeot-for-charity-barrel"
+      ],
+      "fit": {
+        "law": {
+          "kind": "reported_v1",
+          "latent": {
+            "kind": "student_mixture_v1",
+            "locations": [
+              14.8,
+              18.0
+            ],
+            "scales": [
+              2.0,
+              3.0
+            ],
+            "dfs": [
+              5.0,
+              5.0
+            ],
+            "weights": [
+              0.8,
+              0.2
+            ],
+            "support": [
+              0.0,
+              null
+            ],
+            "support_mode": "CONDITION",
+            "transform": "IDENTITY",
+            "recipe": {}
+          },
+          "quantum": "0.1",
+          "reporting_kind": "ROUND",
+          "tie_rule": "HALF_UP",
+          "negative_value_rule": "SYMMETRIC"
+        },
+        "recipe": {
+          "kind": "reported_v1",
+          "latent": {
+            "kind": "student_mixture_v1",
+            "locations": [
+              14.8,
+              18.0
+            ],
+            "scales": [
+              2.0,
+              3.0
+            ],
+            "dfs": [
+              5.0,
+              5.0
+            ],
+            "weights": [
+              0.8,
+              0.2
+            ],
+            "support": [
+              0.0,
+              null
+            ],
+            "support_mode": "CONDITION",
+            "transform": "IDENTITY",
+            "recipe": {}
+          },
+          "quantum": "0.1",
+          "reporting_kind": "ROUND",
+          "tie_rule": "HALF_UP",
+          "negative_value_rule": "SYMMETRIC"
+        },
+        "parameters": {
+          "complete_predictive_parameters": {
+            "kind": "reported_v1",
+            "latent": {
+              "kind": "student_mixture_v1",
+              "locations": [
+                14.8,
+                18.0
+              ],
+              "scales": [
+                2.0,
+                3.0
+              ],
+              "dfs": [
+                5.0,
+                5.0
+              ],
+              "weights": [
+                0.8,
+                0.2
+              ],
+              "support": [
+                0.0,
+                null
+              ],
+              "support_mode": "CONDITION",
+              "transform": "IDENTITY",
+              "recipe": {}
+            },
+            "quantum": "0.1",
+            "reporting_kind": "ROUND",
+            "tie_rule": "HALF_UP",
+            "negative_value_rule": "SYMMETRIC"
+          }
+        },
+        "parameter_basis": [
+          {
+            "parameter_id": "complete_predictive_parameters",
+            "scope_model_hash": "58637876c1cb8492133c333b1b56081b8e724a8b6f4bcdea8c42f54019cc0c7a",
+            "value_or_distribution_ref": {
+              "kind": "reported_v1",
+              "latent": {
+                "kind": "student_mixture_v1",
+                "locations": [
+                  14.8,
+                  18.0
+                ],
+                "scales": [
+                  2.0,
+                  3.0
+                ],
+                "dfs": [
+                  5.0,
+                  5.0
+                ],
+                "weights": [
+                  0.8,
+                  0.2
+                ],
+                "support": [
+                  0.0,
+                  null
+                ],
+                "support_mode": "CONDITION",
+                "transform": "IDENTITY",
+                "recipe": {}
+              },
+              "quantum": "0.1",
+              "reporting_kind": "ROUND",
+              "tie_rule": "HALF_UP",
+              "negative_value_rule": "SYMMETRIC"
+            },
+            "units": "eur_millions",
+            "role": "predictive_prior",
+            "basis": "JUDGMENT",
+            "rationale": "2026 catalogue433 wine barrel equivalents:348 red and85 white. Prior-year average hammer prices27480/58580 imply14.54234m wine, plus judgment0.56m president/spirits yields15.10m. Independently,2025 actual/ex-president divided by2025 catalogue midpoint=1.40217; applied to2026 catalogue plus0.5m president yields14.503m. Equal anchor average rounded14.80m. 20% upside branch18m allows scarcity/bidding strength. Scales2m/3m and weights are judgment, not estimated from one year. Catalogue low/high estimates are not probability bounds; separate low-estimate stress retained.",
+            "uncertainty_method_or_absence": "COMPLETE_HEAVY_TAIL_LAW_AND_UNWEIGHTED_STRUCTURAL_SENSITIVITIES"
+          }
+        ],
+        "diagnostics": {
+          "judgmental": true
+        },
+        "evidence_class": "JUDGMENTAL",
+        "fit_hash": "58637876c1cb8492133c333b1b56081b8e724a8b6f4bcdea8c42f54019cc0c7a"
+      },
+      "publication": {
+        "void_probability": null,
+        "valid_resolution_probability": null,
+        "conditional_case": "GIVEN_VALID_RESOLUTION"
+      },
+      "sensitivity_cases": {
+        "stresses/Q03_scarcity_upside": {
+          "law": {
+            "kind": "reported_v1",
+            "latent": {
+              "kind": "student_mixture_v1",
+              "locations": [
+                18.0
+              ],
+              "scales": [
+                3.0
+              ],
+              "dfs": [
+                5.0
+              ],
+              "weights": [
+                1.0
+              ],
+              "support": [
+                0.0,
+                null
+              ],
+              "support_mode": "CONDITION",
+              "transform": "IDENTITY",
+              "recipe": {}
+            },
+            "quantum": "0.1",
+            "reporting_kind": "ROUND",
+            "tie_rule": "HALF_UP",
+            "negative_value_rule": "SYMMETRIC"
+          },
+          "payoff": {
+            "reference_stake": 1000,
+            "bullseye_tolerance": "0.39",
+            "partial_tolerance": "3",
+            "bullseye_payout_at_reference_stake": 3500,
+            "partial_payout_at_reference_stake": 2250,
+            "miss_payout_at_reference_stake": 0,
+            "scaling_confirmed": true,
+            "scaling_rule": "proportional",
+            "scaling_confirmation_source": "CONDITIONAL hypothetical planning copy; Round6 rule unverified",
+            "payout_semantics": "gross",
+            "semantics_confirmation_source": "CONDITIONAL gross planning; historical observed-case evidence only"
+          },
+          "answer": "15.1",
+          "probabilities": {
+            "bullseye": "0.05305629913260573",
+            "partial_only": "0.41427921626990847",
+            "miss": "0.5326644845974858",
+            "void": "0"
+          },
+          "model_spec": {},
+          "parameter_basis": [
+            {
+              "parameter_id": "complete_predictive_parameters",
+              "scope_model_hash": "9d41af698813eea2cd26c358164607916a1228685f3c055c00a00583bba3325a",
+              "value_or_distribution_ref": {
+                "kind": "reported_v1",
+                "latent": {
+                  "kind": "student_mixture_v1",
+                  "locations": [
+                    18.0
+                  ],
+                  "scales": [
+                    3.0
+                  ],
+                  "dfs": [
+                    5.0
+                  ],
+                  "weights": [
+                    1.0
+                  ],
+                  "support": [
+                    0.0,
+                    null
+                  ],
+                  "support_mode": "CONDITION",
+                  "transform": "IDENTITY",
+                  "recipe": {}
+                },
+                "quantum": "0.1",
+                "reporting_kind": "ROUND",
+                "tie_rule": "HALF_UP",
+                "negative_value_rule": "SYMMETRIC"
+              },
+              "units": "eur_millions",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "Unweighted structural stress: scarcity_upside. 2026 catalogue433 wine barrel equivalents:348 red and85 white. Prior-year average hammer prices27480/58580 imply14.54234m wine, plus judgment0.56m president/spirits yields15.10m. Independently,2025 actual/ex-president divided by2025 catalogue midpoint=1.40217; applied to2026 catalogue plus0.5m president yields14.503m. Equal anchor average rounded14.80m. 20% upside branch18m allows scarcity/bidding strength. Scales2m/3m and weights are judgment, not estimated from one year. Catalogue low/high estimates are not probability bounds; separate low-estimate stress retained.",
+              "uncertainty_method_or_absence": "COMPLETE_HEAVY_TAIL_LAW_AND_UNWEIGHTED_STRUCTURAL_SENSITIVITIES"
+            }
+          ]
+        },
+        "stresses/Q03_weak_demand": {
+          "law": {
+            "kind": "reported_v1",
+            "latent": {
+              "kind": "student_mixture_v1",
+              "locations": [
+                12.5
+              ],
+              "scales": [
+                2.5
+              ],
+              "dfs": [
+                5.0
+              ],
+              "weights": [
+                1.0
+              ],
+              "support": [
+                0.0,
+                null
+              ],
+              "support_mode": "CONDITION",
+              "transform": "IDENTITY",
+              "recipe": {}
+            },
+            "quantum": "0.1",
+            "reporting_kind": "ROUND",
+            "tie_rule": "HALF_UP",
+            "negative_value_rule": "SYMMETRIC"
+          },
+          "payoff": {
+            "reference_stake": 1000,
+            "bullseye_tolerance": "0.39",
+            "partial_tolerance": "3",
+            "bullseye_payout_at_reference_stake": 3500,
+            "partial_payout_at_reference_stake": 2250,
+            "miss_payout_at_reference_stake": 0,
+            "scaling_confirmed": true,
+            "scaling_rule": "proportional",
+            "scaling_confirmation_source": "CONDITIONAL hypothetical planning copy; Round6 rule unverified",
+            "payout_semantics": "gross",
+            "semantics_confirmation_source": "CONDITIONAL gross planning; historical observed-case evidence only"
+          },
+          "answer": "15.1",
+          "probabilities": {
+            "bullseye": "0.059268642307455266",
+            "partial_only": "0.473037836784699534",
+            "miss": "0.4676935209078452",
+            "void": "0"
+          },
+          "model_spec": {},
+          "parameter_basis": [
+            {
+              "parameter_id": "complete_predictive_parameters",
+              "scope_model_hash": "e1faf64c5f6d2608e89a7341f5e3cbe53d774ab0be560c40345bd58f1335ff9b",
+              "value_or_distribution_ref": {
+                "kind": "reported_v1",
+                "latent": {
+                  "kind": "student_mixture_v1",
+                  "locations": [
+                    12.5
+                  ],
+                  "scales": [
+                    2.5
+                  ],
+                  "dfs": [
+                    5.0
+                  ],
+                  "weights": [
+                    1.0
+                  ],
+                  "support": [
+                    0.0,
+                    null
+                  ],
+                  "support_mode": "CONDITION",
+                  "transform": "IDENTITY",
+                  "recipe": {}
+                },
+                "quantum": "0.1",
+                "reporting_kind": "ROUND",
+                "tie_rule": "HALF_UP",
+                "negative_value_rule": "SYMMETRIC"
+              },
+              "units": "eur_millions",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "Unweighted structural stress: weak_demand. 2026 catalogue433 wine barrel equivalents:348 red and85 white. Prior-year average hammer prices27480/58580 imply14.54234m wine, plus judgment0.56m president/spirits yields15.10m. Independently,2025 actual/ex-president divided by2025 catalogue midpoint=1.40217; applied to2026 catalogue plus0.5m president yields14.503m. Equal anchor average rounded14.80m. 20% upside branch18m allows scarcity/bidding strength. Scales2m/3m and weights are judgment, not estimated from one year. Catalogue low/high estimates are not probability bounds; separate low-estimate stress retained.",
+              "uncertainty_method_or_absence": "COMPLETE_HEAVY_TAIL_LAW_AND_UNWEIGHTED_STRUCTURAL_SENSITIVITIES"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,2200 @@
+{
+  "round": 4,
+  "budget_coins": 10000,
+  "submitted_stakes": {
+    "Q01": 2500,
+    "Q04": 1250,
+    "Q05": 2500,
+    "Q07": 1330,
+    "Q09": 2420
+  },
+  "policy": "Saved scenarios retain their original model assumptions; submitted stakes record my final entries.",
+  "saved_scenarios": {
+    "round4_challenge_review_20261028/final-proposals.json": {
+      "allocation_input_sha256": "c958a42d737ccd31c22c31a9b19802a0c64b1631099b6c2de613078cbdafda76",
+      "coins_total": "10000",
+      "comonotonic_stress_metrics": {
+        "conditional_value_at_risk_loss": 10000.0,
+        "cvar_confidence": 0.95,
+        "expected_gross": 17695.267640722428,
+        "expected_net": 7695.267640722428,
+        "payout_standard_deviation": 11564.44256752504,
+        "probability_losing_half_bankroll": 0.3028035,
+        "probability_net_loss": 0.3028035,
+        "states": 21,
+        "value_at_risk_loss": 10000.0
+      },
+      "expected_portfolio_profit": "7695.26764072242493380456148936540",
+      "final_primary_source_check": "2026-10-28T21:41:40+00:00",
+      "frontier": [
+        {
+          "candidate": {
+            "active_questions": [
+              "Q01",
+              "Q05",
+              "Q07",
+              "Q09"
+            ],
+            "expected_net": "7772.95591584401778129191122300000",
+            "metrics": {
+              "conditional_value_at_risk_loss": 5514.246638403847,
+              "cvar_confidence": 0.95,
+              "expected_gross": 17772.955915844017,
+              "expected_net": 7772.955915844017,
+              "payout_standard_deviation": 6211.237203896732,
+              "probability_losing_half_bankroll": 0.0329628754420135,
+              "probability_net_loss": 0.10155034610006532,
+              "states": 81,
+              "value_at_risk_loss": 3750.0
+            },
+            "solver": {
+              "expected_profit_validation_tolerance_coins": "0.000001",
+              "mip_gap": 0.0,
+              "note": "Fixed inputs/configuration, complete deterministic enumeration, stable question order, no Monte Carlo. Alternative identical optima may differ across solver versions.",
+              "objective_cvar_loss_fraction": 0.5514246638403846,
+              "scipy_version": "1.18.1",
+              "solver": "SciPy HiGHS MILP",
+              "status": "OPTIMAL_WITH_NUMERICAL_TOLERANCES"
+            },
+            "stakes": {
+              "Q01": "2500",
+              "Q05": "2500",
+              "Q07": "2500",
+              "Q09": "2500"
+            }
+          },
+          "cvar_reduction": 0.0,
+          "eligible_supports": 1,
+          "epsilon": "0",
+          "expected_net_floor": "7772.955915844017781291911223",
+          "failures": [],
+          "relative_cvar_reduction": 0.0,
+          "supports_solved": 1
+        },
+        {
+          "candidate": {
+            "active_questions": [
+              "Q01",
+              "Q04",
+              "Q05",
+              "Q07",
+              "Q09"
+            ],
+            "expected_net": "7734.11131452636930864376275846000",
+            "metrics": {
+              "conditional_value_at_risk_loss": 4895.729792750156,
+              "cvar_confidence": 0.95,
+              "expected_gross": 17734.111314526373,
+              "expected_net": 7734.1113145263735,
+              "payout_standard_deviation": 5847.68656080772,
+              "probability_losing_half_bankroll": 0.01865299019567893,
+              "probability_net_loss": 0.1036303959828788,
+              "states": 243,
+              "value_at_risk_loss": 2500.0
+            },
+            "solver": {
+              "expected_profit_validation_tolerance_coins": "0.000001",
+              "mip_gap": 0.0,
+              "note": "Fixed inputs/configuration, complete deterministic enumeration, stable question order, no Monte Carlo. Alternative identical optima may differ across solver versions.",
+              "objective_cvar_loss_fraction": 0.4895729792750147,
+              "scipy_version": "1.18.1",
+              "solver": "SciPy HiGHS MILP",
+              "status": "OPTIMAL_WITH_NUMERICAL_TOLERANCES"
+            },
+            "stakes": {
+              "Q01": "2500",
+              "Q04": "823",
+              "Q05": "2500",
+              "Q07": "1677",
+              "Q09": "2500"
+            }
+          },
+          "cvar_reduction": 618.5168456536912,
+          "eligible_supports": 2,
+          "epsilon": "0.005",
+          "expected_net_floor": "7734.091136264797692385451667",
+          "failures": [],
+          "relative_cvar_reduction": 0.11216706219595703,
+          "supports_solved": 2
+        },
+        {
+          "candidate": {
+            "active_questions": [
+              "Q01",
+              "Q04",
+              "Q05",
+              "Q07",
+              "Q09"
+            ],
+            "expected_net": "7695.26764072242493380456148936540",
+            "metrics": {
+              "conditional_value_at_risk_loss": 4738.809913667381,
+              "cvar_confidence": 0.95,
+              "expected_gross": 17695.267640722424,
+              "expected_net": 7695.267640722424,
+              "payout_standard_deviation": 5757.929325049113,
+              "probability_losing_half_bankroll": 0.020418005819416746,
+              "probability_net_loss": 0.1036962386524561,
+              "states": 243,
+              "value_at_risk_loss": 2498.0
+            },
+            "solver": {
+              "expected_profit_validation_tolerance_coins": "0.000001",
+              "mip_gap": 0.0,
+              "note": "Fixed inputs/configuration, complete deterministic enumeration, stable question order, no Monte Carlo. Alternative identical optima may differ across solver versions.",
+              "objective_cvar_loss_fraction": 0.47388099136673817,
+              "scipy_version": "1.18.1",
+              "solver": "SciPy HiGHS MILP",
+              "status": "OPTIMAL_WITH_NUMERICAL_TOLERANCES"
+            },
+            "stakes": {
+              "Q01": "2500",
+              "Q04": "1249",
+              "Q05": "2500",
+              "Q07": "1334",
+              "Q09": "2417"
+            }
+          },
+          "cvar_reduction": 775.4367247364662,
+          "eligible_supports": 3,
+          "epsilon": "0.01",
+          "expected_net_floor": "7695.226356685577603478992111",
+          "failures": [],
+          "relative_cvar_reduction": 0.14062423674268656,
+          "supports_solved": 3
+        },
+        {
+          "candidate": {
+            "active_questions": [
+              "Q01",
+              "Q04",
+              "Q05",
+              "Q06",
+              "Q07",
+              "Q09"
+            ],
+            "expected_net": "7617.50619585937858769747443348240",
+            "metrics": {
+              "conditional_value_at_risk_loss": 4647.008167949594,
+              "cvar_confidence": 0.95,
+              "expected_gross": 17617.50619585938,
+              "expected_net": 7617.50619585938,
+              "payout_standard_deviation": 5675.267453159907,
+              "probability_losing_half_bankroll": 0.0179256414028976,
+              "probability_net_loss": 0.10657911873839514,
+              "states": 729,
+              "value_at_risk_loss": 2281.0
+            },
+            "solver": {
+              "expected_profit_validation_tolerance_coins": "0.000001",
+              "mip_gap": 4.684747975852647e-07,
+              "note": "Fixed inputs/configuration, complete deterministic enumeration, stable question order, no Monte Carlo. Alternative identical optima may differ across solver versions.",
+              "objective_cvar_loss_fraction": 0.4647008167949593,
+              "scipy_version": "1.18.1",
+              "solver": "SciPy HiGHS MILP",
+              "status": "OPTIMAL_WITH_NUMERICAL_TOLERANCES"
+            },
+            "stakes": {
+              "Q01": "2500",
+              "Q04": "1186",
+              "Q05": "2500",
+              "Q06": "250",
+              "Q07": "1187",
+              "Q09": "2377"
+            }
+          },
+          "cvar_reduction": 867.2384704542528,
+          "eligible_supports": 13,
+          "epsilon": "0.02",
+          "expected_net_floor": "7617.496797527137425666072998",
+          "failures": [],
+          "relative_cvar_reduction": 0.15727233969086366,
+          "supports_solved": 13
+        }
+      ],
+      "maximum_expected_profit": "7772.95591584401778129191122300000",
+      "maximum_expected_profit_metrics": {
+        "conditional_value_at_risk_loss": 5514.246638403847,
+        "cvar_confidence": 0.95,
+        "expected_gross": 17772.955915844017,
+        "expected_net": 7772.955915844017,
+        "payout_standard_deviation": 6211.237203896732,
+        "probability_losing_half_bankroll": 0.0329628754420135,
+        "probability_net_loss": 0.10155034610006532,
+        "states": 81,
+        "value_at_risk_loss": 3750.0
+      },
+      "maximum_expected_profit_stakes": {
+        "Q01": "2500",
+        "Q05": "2500",
+        "Q07": "2500",
+        "Q09": "2500"
+      },
+      "model_risk_independence_metrics": {
+        "conditional_value_at_risk_loss": 9901.784246977146,
+        "cvar_confidence": 0.95,
+        "expected_gross": 10975.228219467394,
+        "expected_net": 975.2282194673935,
+        "payout_standard_deviation": 5834.977311548047,
+        "probability_losing_half_bankroll": 0.17137509989656274,
+        "probability_net_loss": 0.4511029882972646,
+        "states": 59049,
+        "value_at_risk_loss": 7814.25
+      },
+      "official_records_changed": false,
+      "optional_participation": {
+        "coin_search": "Every feasible participation subset; exact linear upper bound prunes only supports unable to reach profit floor. One-coin CVaR MILP solved within each eligible support; no illegal positive subminimum stakes.",
+        "commitments": 0,
+        "legal_supports_enumerated": 848,
+        "limitations": "Optimality conditional on supplied laws, proportional gross assumption, provisional independence and solver numerical tolerances; failures retained. Exact slider/stake UIincrements not verified.",
+        "maximum_positive_stake": 2500,
+        "minimum_positive_stake": 250,
+        "unallocated_coins_lost": true
+      },
+      "previous_proposal": "docs/round4_implementation_20261028/final-proposals.json",
+      "q05_void_sensitivity": {
+        "central_payout": "zero gross conservative, unknown actual rule",
+        "central_probability": ".005",
+        "refund_expected_portfolio_profit": "7707.767640722424933804561489",
+        "refund_expected_profit_increment": "12.500",
+        "void_probability_2pct_zero_return_profit": "7613.542953222424933148311489"
+      },
+      "rows": [
+        {
+          "answer": "6.5",
+          "coins": "2500",
+          "confidence_proposal": 79,
+          "confidence_unrounded_percent": "78.92379150008188579660043292",
+          "expected_profit": "2021.688904001603807287527058",
+          "net_profit_per_1000": "808.6755616006415229150108230",
+          "package": "oct28_2026_v1",
+          "probabilities": {
+            "bullseye": "0.5700122804656113619660043292",
+            "miss": "0.2107620849991811420339956708",
+            "partial_only": "0.219225634535207496"
+          },
+          "question_id": "Q01",
+          "source_cutoff": "2026-10-28T17:08:00+00:00",
+          "stress_net_profit_per_1000": {
+            "broad_model_risk": "402.705551534514911445182137",
+            "central": "808.675561600641522915010823",
+            "participation_decline": "537.021751130535999411262589",
+            "weaker_jobs": "240.274557200596629863342012"
+          },
+          "unit": "percentage_points",
+          "void_probability": "0"
+        },
+        {
+          "answer": "2.3",
+          "coins": "0",
+          "confidence_proposal": 44,
+          "confidence_unrounded_percent": "44.09780450313054475203976510",
+          "expected_profit": "-0E-28",
+          "net_profit_per_1000": "-16.67129674613190744900587250",
+          "package": "oct28_2026_v2",
+          "probabilities": {
+            "bullseye": "0.282156165932111412520397651",
+            "miss": "0.559021954968694552479602349",
+            "partial_only": "0.158821879099194035"
+          },
+          "question_id": "Q02",
+          "source_cutoff": "2026-10-28T17:08:00+00:00",
+          "stress_net_profit_per_1000": {
+            "central": "-16.6712967461319074490058725",
+            "imports_persist": "-238.0024816189331422104774150",
+            "larger_surplus": "-275.6868423977575207000000000",
+            "wider_commodity_shipments": "-276.4562690258084668661719750"
+          },
+          "unit": "aud_billions",
+          "void_probability": "0"
+        },
+        {
+          "answer": "6.4",
+          "coins": "0",
+          "confidence_proposal": 51,
+          "confidence_unrounded_percent": "50.82191996433892077340076293",
+          "expected_profit": "0E-28",
+          "net_profit_per_1000": "117.6735068561526350850190732",
+          "package": "oct28_2026_v2",
+          "probabilities": {
+            "bullseye": "0.3043865433069620287340076293",
+            "miss": "0.4917808003566107922659923707",
+            "partial_only": "0.203832656336427179"
+          },
+          "question_id": "Q03",
+          "source_cutoff": "2026-10-28T20:53:00+00:00",
+          "stress_net_profit_per_1000": {
+            "central": "117.673506856152635085019073",
+            "event_volatility": "-353.2174695889673693973779849",
+            "quiet_volatility": "213.074937846197237508843492",
+            "wider_shape": "-130.0044132247322518567134780"
+          },
+          "unit": "percentage_points",
+          "void_probability": "0"
+        },
+        {
+          "answer": "1040.65",
+          "coins": "1249",
+          "confidence_proposal": 63,
+          "confidence_unrounded_percent": "62.73865556494562788000",
+          "expected_profit": "507.052770683929715114392500",
+          "net_profit_per_1000": "405.966990139255176232500000",
+          "package": "oct28_2026_v3",
+          "probabilities": {
+            "bullseye": "0.41072069033694225111",
+            "miss": "0.37261344435054372120000",
+            "partial_only": "0.21666586531251402769"
+          },
+          "question_id": "Q04",
+          "source_cutoff": "2026-10-28T21:26:58+00:00",
+          "stress_net_profit_per_1000": {
+            "central": "405.96699013925517623250000",
+            "half252_half1260_with_original_tail": "363.12974579591764107750000",
+            "inflow_rebound": "141.78744442813449840250000",
+            "outflow_persistence": "-29.99732866026050245500000",
+            "retain_original_eight_session_regime_scales": "390.30315506613764994250000",
+            "rolling252_with_original_tail": "341.77983757060975727250000",
+            "wide_model_risk": "-8.3298534564511111975000"
+          },
+          "unit": "tonnes",
+          "void_probability": "0"
+        },
+        {
+          "answer": "9",
+          "coins": "2500",
+          "confidence_proposal": 70,
+          "confidence_unrounded_percent": "69.719650000000000497500",
+          "expected_profit": "2921.0709375000000435312500",
+          "net_profit_per_1000": "1168.4283750000000174125000",
+          "package": "oct28_2026_v2",
+          "probabilities": {
+            "bullseye": "0.479789000000000004975",
+            "miss": "0.297803499999999995025",
+            "partial_only": "0.2174075"
+          },
+          "question_id": "Q05",
+          "source_cutoff": "2026-10-28T21:24:59+00:00",
+          "stress_net_profit_per_1000": {
+            "all_meetings_empirical_dirichlet_0.5": "1441.435185185185283487500",
+            "central": "1168.428375000000017412500",
+            "consensus_hike": "1724.931874999999884580000",
+            "high_dissent": "288.52499999999986816250",
+            "policy_conditioned_binary_unanimity_jeffreys": "1278.405636160714325727500",
+            "policy_conditioned_empirical_dirichlet_0.1": "1256.366602564102508255000",
+            "policy_conditioned_empirical_dirichlet_0.5": "933.266669360051502912500",
+            "policy_conditioned_empirical_dirichlet_1.0": "724.91164772727276255000"
+          },
+          "unit": "members",
+          "void_probability": "0.005"
+        },
+        {
+          "answer": "81.0",
+          "coins": "0",
+          "confidence_proposal": 52,
+          "confidence_unrounded_percent": "52.17285404812658724312341082",
+          "expected_profit": "0E-28",
+          "net_profit_per_1000": "166.3454032370612008280852705",
+          "package": "oct28_2026_v2",
+          "probabilities": {
+            "bullseye": "0.3377606098597945654312341082",
+            "miss": "0.4782714595187341275687658918",
+            "partial_only": "0.183967930621471307"
+          },
+          "question_id": "Q06",
+          "source_cutoff": "2026-10-28T20:49:08+00:00",
+          "stress_net_profit_per_1000": {
+            "central": "166.345403237061200828085271",
+            "earlier_cutoff_350_reporters": "231.469124161225909899336003",
+            "publication_tenths_instead_of_printed_integer": "-34.6625040028248529303507890",
+            "strong_remaining_reporters": "-107.7985650621265335000000000",
+            "weak_remaining_reporters": "-183.8769541914882102500000000",
+            "wide_sector_common_risk": "-300.1664513495739600567256763"
+          },
+          "unit": "percentage_points",
+          "void_probability": "0"
+        },
+        {
+          "answer": "0.3",
+          "coins": "1334",
+          "confidence_proposal": 61,
+          "confidence_unrounded_percent": "60.53015874284293705417156600",
+          "expected_profit": "604.5231460823922404679460713",
+          "net_profit_per_1000": "453.1657766734574516251469800",
+          "package": "oct28_2026_v2",
+          "probabilities": {
+            "bullseye": "0.24256260181659871054171566",
+            "miss": "0.39469841257157062945828434",
+            "partial_only": "0.36273898561183066"
+          },
+          "question_id": "Q07",
+          "source_cutoff": "2026-10-28T21:28:36.922310+00:00",
+          "stress_net_profit_per_1000": {
+            "all_history": "620.365306491465945363431320",
+            "bias_minus_0_10": "13.054928254999889245679560",
+            "bias_plus_0_10": "423.235186875438500554401300",
+            "central": "453.165776673457451625146980",
+            "dispersion_50pct_wider": "97.370055277001215081028200",
+            "previous_judgmental_mixture": "461.067859620018837850690283",
+            "recent36_long72": "747.826195929816172725146980"
+          },
+          "unit": "percentage_points",
+          "void_probability": "0"
+        },
+        {
+          "answer": "-0.3",
+          "coins": "0",
+          "confidence_proposal": 35,
+          "confidence_unrounded_percent": "35.49655360860014512460560644",
+          "expected_profit": "-0E-28",
+          "net_profit_per_1000": "-120.0577403597701176847215013",
+          "package": "oct28_2026_v2",
+          "probabilities": {
+            "bullseye": "0.06501584275738129360932188295",
+            "miss": "0.6450344639139985487539439355",
+            "partial_only": "0.2899496933286201576367341815"
+          },
+          "question_id": "Q08",
+          "source_cutoff": "2026-10-28T20:53:00+00:00",
+          "stress_net_profit_per_1000": {
+            "central": "-120.0577403597701176847215012",
+            "further_yield_strength": "-316.3809419952062175669187016",
+            "neutral_historical_scale": "-111.3185989845116784072092600",
+            "wet_harvest_downside": "-340.8121547820489980573838627"
+          },
+          "unit": "bushels_per_acre",
+          "void_probability": "0"
+        },
+        {
+          "answer": "2.48",
+          "coins": "2417",
+          "confidence_proposal": 69,
+          "confidence_unrounded_percent": "69.40060682164657759906040618",
+          "expected_profit": "1640.931882454499127403445861",
+          "net_profit_per_1000": "678.9126530635081205641066862",
+          "package": "oct28_2026_v3",
+          "probabilities": {
+            "bullseye": "0.2909005166305765685828985626",
+            "miss": "0.3059939317835342240093959382",
+            "partial_only": "0.4031055515858892074077054992"
+          },
+          "question_id": "Q09",
+          "source_cutoff": "2026-10-28T21:27:00+00:00",
+          "stress_net_profit_per_1000": {
+            "broad_regime_t": "147.347570518410385259443571",
+            "central": "678.912653063508120564106686",
+            "matched20_kde": "595.603503213955866165022647",
+            "matched20_normal": "709.507242222350013716242512",
+            "old_central_mixture": "413.163640470961627119163421",
+            "old_strong_new_issue_demand": "-135.1755417168400263645250354",
+            "old_weak_new_issue_demand": "-75.3621426335695434537794794",
+            "recent12_t": "914.064476520955975154505706",
+            "reopening_predictor_t": "113.244790988375487290864892"
+          },
+          "unit": "ratio",
+          "void_probability": "0"
+        },
+        {
+          "answer": "32",
+          "coins": "0",
+          "confidence_proposal": 50,
+          "confidence_unrounded_percent": "49.67273422814639056923371264",
+          "expected_profit": "0E-29",
+          "net_profit_per_1000": "69.83452072214231379762404761",
+          "package": "oct28_2026_v2",
+          "probabilities": {
+            "bullseye": "0.07637983615921450241294979487",
+            "miss": "0.5032726577185360943076628737",
+            "partial_only": "0.4203475061222494032793873315"
+          },
+          "question_id": "Q10",
+          "source_cutoff": "2026-10-28T20:53:00+00:00",
+          "stress_net_profit_per_1000": {
+            "central": "69.834520722142313797624048",
+            "compact_nonprojection": "-108.9604457879141391070124762",
+            "editing_dispersion": "-179.1458111761336004428464897",
+            "exclude_inflation_heading": "42.312705594238952928169995",
+            "extended_inflation_focus": "-213.6394120816515178731781237"
+          },
+          "unit": "occurrences",
+          "void_probability": "0"
+        }
+      ],
+      "selected_metrics": {
+        "conditional_value_at_risk_loss": 4738.809913667381,
+        "cvar_confidence": 0.95,
+        "expected_gross": 17695.267640722424,
+        "expected_net": 7695.267640722424,
+        "payout_standard_deviation": 5757.929325049113,
+        "probability_losing_half_bankroll": 0.020418005819416746,
+        "probability_net_loss": 0.1036962386524561,
+        "states": 243,
+        "value_at_risk_loss": 2498.0
+      },
+      "selected_plan": "risk_reduced_within_profit_budget",
+      "selected_stakes": {
+        "Q01": "2500",
+        "Q02": "0",
+        "Q03": "0",
+        "Q04": "1249",
+        "Q05": "2500",
+        "Q06": "0",
+        "Q07": "1334",
+        "Q08": "0",
+        "Q09": "2417",
+        "Q10": "0"
+      },
+      "simultaneous_worst_named_marginal_stress_profit": "975.2282194673933860289895524",
+      "status": "CONDITIONAL_RESEARCH_PROPOSAL_ONLY",
+      "versions": {
+        "Q01": "oct28_2026_v1",
+        "Q02": "oct28_2026_v2",
+        "Q03": "oct28_2026_v2",
+        "Q04": "oct28_2026_v3",
+        "Q05": "oct28_2026_v2",
+        "Q06": "oct28_2026_v2",
+        "Q07": "oct28_2026_v2",
+        "Q08": "oct28_2026_v2",
+        "Q09": "oct28_2026_v3",
+        "Q10": "oct28_2026_v2"
+      },
+      "delivery_status": "POST_LOCK_RECORD_OF_PRELOCK_PROPOSAL",
+      "prelock_source_cutoff": "2026-10-28T21:41:40+00:00",
+      "postlock_work_resumed_at": "2026-10-29T15:31:50+00:00",
+      "new_submission_possible": false,
+      "postlock_evidence_added_to_predictive_laws": false
+    },
+    "round4_implementation_20261028/final-proposals.json": {
+      "allocation_input_sha256": "324b3c100300cec3de096328562d15e58da44b89ed7b52170a7c73d30bd47c07",
+      "coins_total": "10000",
+      "comonotonic_stress_metrics": {
+        "conditional_value_at_risk_loss": 10000.0,
+        "cvar_confidence": 0.95,
+        "expected_gross": 17086.661908945578,
+        "expected_net": 7086.661908945578,
+        "payout_standard_deviation": 11531.873020950907,
+        "probability_losing_half_bankroll": 0.3028035,
+        "probability_net_loss": 0.36625947997941183,
+        "states": 21,
+        "value_at_risk_loss": 10000.0
+      },
+      "expected_portfolio_profit": "7086.66190894557983666984688736250",
+      "frontier": [
+        {
+          "candidate": {
+            "active_questions": [
+              "Q01",
+              "Q05",
+              "Q07",
+              "Q09"
+            ],
+            "expected_net": "7157.80361024096065293963290125000",
+            "metrics": {
+              "conditional_value_at_risk_loss": 5944.920683545884,
+              "cvar_confidence": 0.95,
+              "expected_gross": 17157.80361024096,
+              "expected_net": 7157.803610240961,
+              "payout_standard_deviation": 6251.0738962658825,
+              "probability_losing_half_bankroll": 0.0390740795541496,
+              "probability_net_loss": 0.12036263990646288,
+              "states": 81,
+              "value_at_risk_loss": 3750.0
+            },
+            "solver": {
+              "expected_profit_validation_tolerance_coins": "0.000001",
+              "mip_gap": 0.0,
+              "note": "Fixed inputs/configuration, complete deterministic enumeration, stable question order, no Monte Carlo. Alternative identical optima may differ across solver versions.",
+              "objective_cvar_loss_fraction": 0.5944920683545883,
+              "scipy_version": "1.18.1",
+              "solver": "SciPy HiGHS MILP",
+              "status": "OPTIMAL_WITH_NUMERICAL_TOLERANCES"
+            },
+            "stakes": {
+              "Q01": "2500",
+              "Q05": "2500",
+              "Q07": "2500",
+              "Q09": "2500"
+            }
+          },
+          "cvar_reduction": 0.0,
+          "eligible_supports": 1,
+          "epsilon": "0",
+          "expected_net_floor": "7157.803610240960652939632901",
+          "failures": [],
+          "relative_cvar_reduction": 0.0,
+          "supports_solved": 1
+        },
+        {
+          "candidate": {
+            "active_questions": [
+              "Q01",
+              "Q04",
+              "Q05",
+              "Q07",
+              "Q09"
+            ],
+            "expected_net": "7122.01595656934382061400963962390",
+            "metrics": {
+              "conditional_value_at_risk_loss": 5059.215859236,
+              "cvar_confidence": 0.95,
+              "expected_gross": 17122.015956569347,
+              "expected_net": 7122.015956569347,
+              "payout_standard_deviation": 5659.292060506663,
+              "probability_losing_half_bankroll": 0.022783913945345638,
+              "probability_net_loss": 0.1251751852919652,
+              "states": 243,
+              "value_at_risk_loss": 2564.25
+            },
+            "solver": {
+              "expected_profit_validation_tolerance_coins": "0.000001",
+              "mip_gap": 0.0,
+              "note": "Fixed inputs/configuration, complete deterministic enumeration, stable question order, no Monte Carlo. Alternative identical optima may differ across solver versions.",
+              "objective_cvar_loss_fraction": 0.5059215859235983,
+              "scipy_version": "1.18.1",
+              "solver": "SciPy HiGHS MILP",
+              "status": "OPTIMAL_WITH_NUMERICAL_TOLERANCES"
+            },
+            "stakes": {
+              "Q01": "2500",
+              "Q04": "1749",
+              "Q05": "2500",
+              "Q07": "1720",
+              "Q09": "1531"
+            }
+          },
+          "cvar_reduction": 885.7048243098834,
+          "eligible_supports": 3,
+          "epsilon": "0.005",
+          "expected_net_floor": "7122.014592189755849674934737",
+          "failures": [],
+          "relative_cvar_reduction": 0.14898513730575114,
+          "supports_solved": 3
+        },
+        {
+          "candidate": {
+            "active_questions": [
+              "Q01",
+              "Q04",
+              "Q05",
+              "Q07",
+              "Q09"
+            ],
+            "expected_net": "7086.66190894557983666984688736250",
+            "metrics": {
+              "conditional_value_at_risk_loss": 5032.598510282197,
+              "cvar_confidence": 0.95,
+              "expected_gross": 17086.661908945578,
+              "expected_net": 7086.661908945578,
+              "payout_standard_deviation": 5633.644259154932,
+              "probability_losing_half_bankroll": 0.024975019233051517,
+              "probability_net_loss": 0.12790665333152199,
+              "states": 243,
+              "value_at_risk_loss": 2331.0
+            },
+            "solver": {
+              "expected_profit_validation_tolerance_coins": "0.000001",
+              "mip_gap": 4.412126349268029e-16,
+              "note": "Fixed inputs/configuration, complete deterministic enumeration, stable question order, no Monte Carlo. Alternative identical optima may differ across solver versions.",
+              "objective_cvar_loss_fraction": 0.5032598510282201,
+              "scipy_version": "1.18.1",
+              "solver": "SciPy HiGHS MILP",
+              "status": "OPTIMAL_WITH_NUMERICAL_TOLERANCES"
+            },
+            "stakes": {
+              "Q01": "2500",
+              "Q04": "1750",
+              "Q05": "2456",
+              "Q07": "1647",
+              "Q09": "1647"
+            }
+          },
+          "cvar_reduction": 912.3221732636866,
+          "eligible_supports": 5,
+          "epsilon": "0.01",
+          "expected_net_floor": "7086.225574138551046410236572",
+          "failures": [],
+          "relative_cvar_reduction": 0.15346246347554743,
+          "supports_solved": 5
+        },
+        {
+          "candidate": {
+            "active_questions": [
+              "Q01",
+              "Q04",
+              "Q05",
+              "Q06",
+              "Q07",
+              "Q09"
+            ],
+            "expected_net": "7014.64759735529981486937414197250",
+            "metrics": {
+              "conditional_value_at_risk_loss": 4866.27384802037,
+              "cvar_confidence": 0.95,
+              "expected_gross": 17014.647597355302,
+              "expected_net": 7014.647597355302,
+              "payout_standard_deviation": 5516.653468402994,
+              "probability_losing_half_bankroll": 0.019721721597358365,
+              "probability_net_loss": 0.11610901992504073,
+              "states": 729,
+              "value_at_risk_loss": 2777.5
+            },
+            "solver": {
+              "expected_profit_validation_tolerance_coins": "0.000001",
+              "mip_gap": 0.0,
+              "note": "Fixed inputs/configuration, complete deterministic enumeration, stable question order, no Monte Carlo. Alternative identical optima may differ across solver versions.",
+              "objective_cvar_loss_fraction": 0.4866273848020524,
+              "scipy_version": "1.18.1",
+              "solver": "SciPy HiGHS MILP",
+              "status": "OPTIMAL_WITH_NUMERICAL_TOLERANCES"
+            },
+            "stakes": {
+              "Q01": "2500",
+              "Q04": "1670",
+              "Q05": "2500",
+              "Q06": "389",
+              "Q07": "1523",
+              "Q09": "1418"
+            }
+          },
+          "cvar_reduction": 1078.6468355255138,
+          "eligible_supports": 20,
+          "epsilon": "0.02",
+          "expected_net_floor": "7014.647538036141439880840243",
+          "failures": [],
+          "relative_cvar_reduction": 0.18144007177605412,
+          "supports_solved": 20
+        }
+      ],
+      "maximum_expected_profit": "7157.80361024096065293963290125000",
+      "maximum_expected_profit_metrics": {
+        "conditional_value_at_risk_loss": 5944.920683545884,
+        "cvar_confidence": 0.95,
+        "expected_gross": 17157.80361024096,
+        "expected_net": 7157.803610240961,
+        "payout_standard_deviation": 6251.0738962658825,
+        "probability_losing_half_bankroll": 0.0390740795541496,
+        "probability_net_loss": 0.12036263990646288,
+        "states": 81,
+        "value_at_risk_loss": 3750.0
+      },
+      "maximum_expected_profit_stakes": {
+        "Q01": "2500",
+        "Q05": "2500",
+        "Q07": "2500",
+        "Q09": "2500"
+      },
+      "model_risk_independence_metrics": {
+        "conditional_value_at_risk_loss": 10000.00000000001,
+        "cvar_confidence": 0.95,
+        "expected_gross": 10615.433172703339,
+        "expected_net": 615.4331727033386,
+        "payout_standard_deviation": 5667.6123265387305,
+        "probability_losing_half_bankroll": 0.19236909705136493,
+        "probability_net_loss": 0.49879558154740145,
+        "states": 59049,
+        "value_at_risk_loss": 10000.0
+      },
+      "official_records_changed": false,
+      "optional_participation": {
+        "coin_search": "Every feasible participation subset; exact linear upper bound prunes only supports unable to reach profit floor. One-coin CVaR MILP solved within each eligible support; no illegal positive subminimum stakes.",
+        "commitments": 0,
+        "legal_supports_enumerated": 848,
+        "limitations": "Optimality conditional on supplied laws, proportional gross assumption, provisional independence and solver numerical tolerances; failures retained. Exact slider/stake UIincrements not verified.",
+        "maximum_positive_stake": 2500,
+        "minimum_positive_stake": 250,
+        "unallocated_coins_lost": true
+      },
+      "q05_void_sensitivity": {
+        "central_payout": "zero gross conservative, unknown actual rule",
+        "central_probability": ".005",
+        "refund_expected_portfolio_profit": "7098.941908945579836669846887",
+        "refund_expected_profit_increment": "12.280",
+        "void_probability_2pct_zero_return_profit": "7006.375575945579836025146887"
+      },
+      "rows": [
+        {
+          "answer": "6.5",
+          "coins": "2500",
+          "confidence_proposal": 79,
+          "confidence_unrounded_percent": "78.92379150008188579660043292",
+          "expected_profit": "2021.688904001603807287527058",
+          "net_profit_per_1000": "808.6755616006415229150108230",
+          "package": "oct28_2026_v1",
+          "probabilities": {
+            "bullseye": "0.5700122804656113619660043292",
+            "miss": "0.2107620849991811420339956708",
+            "partial_only": "0.219225634535207496"
+          },
+          "question_id": "Q01",
+          "source_cutoff": "2026-10-28T17:08:00+00:00",
+          "stress_net_profit_per_1000": {
+            "broad_model_risk": "402.705551534514911445182137",
+            "central": "808.675561600641522915010823",
+            "participation_decline": "537.021751130535999411262589",
+            "weaker_jobs": "240.274557200596629863342012"
+          },
+          "unit": "percentage_points",
+          "void_probability": "0"
+        },
+        {
+          "answer": "2.3",
+          "coins": "0",
+          "confidence_proposal": 44,
+          "confidence_unrounded_percent": "44.09780450313054475203976510",
+          "expected_profit": "-0E-28",
+          "net_profit_per_1000": "-16.67129674613190744900587250",
+          "package": "oct28_2026_v2",
+          "probabilities": {
+            "bullseye": "0.282156165932111412520397651",
+            "miss": "0.559021954968694552479602349",
+            "partial_only": "0.158821879099194035"
+          },
+          "question_id": "Q02",
+          "source_cutoff": "2026-10-28T17:08:00+00:00",
+          "stress_net_profit_per_1000": {
+            "central": "-16.6712967461319074490058725",
+            "imports_persist": "-238.0024816189331422104774150",
+            "larger_surplus": "-275.6868423977575207000000000",
+            "wider_commodity_shipments": "-276.4562690258084668661719750"
+          },
+          "unit": "aud_billions",
+          "void_probability": "0"
+        },
+        {
+          "answer": "6.4",
+          "coins": "0",
+          "confidence_proposal": 51,
+          "confidence_unrounded_percent": "50.82191996433892077340076293",
+          "expected_profit": "0E-28",
+          "net_profit_per_1000": "117.6735068561526350850190732",
+          "package": "oct28_2026_v2",
+          "probabilities": {
+            "bullseye": "0.3043865433069620287340076293",
+            "miss": "0.4917808003566107922659923707",
+            "partial_only": "0.203832656336427179"
+          },
+          "question_id": "Q03",
+          "source_cutoff": "2026-10-28T20:53:00+00:00",
+          "stress_net_profit_per_1000": {
+            "central": "117.673506856152635085019073",
+            "event_volatility": "-353.2174695889673693973779849",
+            "quiet_volatility": "213.074937846197237508843492",
+            "wider_shape": "-130.0044132247322518567134780"
+          },
+          "unit": "percentage_points",
+          "void_probability": "0"
+        },
+        {
+          "answer": "1040.62",
+          "coins": "1750",
+          "confidence_proposal": 63,
+          "confidence_unrounded_percent": "63.37405200205881716100",
+          "expected_profit": "736.042081098487725380000000",
+          "net_profit_per_1000": "420.595474913421557360000000",
+          "package": "oct28_2026_v2",
+          "probabilities": {
+            "bullseye": "0.41539941983652300939",
+            "miss": "0.36625947997941182839000",
+            "partial_only": "0.21834110018406516222"
+          },
+          "question_id": "Q04",
+          "source_cutoff": "2026-10-28T20:49:08+00:00",
+          "stress_net_profit_per_1000": {
+            "central": "420.59547491342155736000000",
+            "inflow_rebound": "97.83209861191180812000000",
+            "outflow_persistence": "-57.50392227075642989250000",
+            "wide_model_risk": "-42.7773450743072215625000"
+          },
+          "unit": "tonnes",
+          "void_probability": "0"
+        },
+        {
+          "answer": "9",
+          "coins": "2456",
+          "confidence_proposal": 70,
+          "confidence_unrounded_percent": "69.719650000000000497500",
+          "expected_profit": "2869.6600890000000427651000",
+          "net_profit_per_1000": "1168.4283750000000174125000",
+          "package": "oct28_2026_v1",
+          "probabilities": {
+            "bullseye": "0.479789000000000004975",
+            "miss": "0.297803499999999995025",
+            "partial_only": "0.2174075"
+          },
+          "question_id": "Q05",
+          "source_cutoff": "2026-10-28T20:54:12.809158+00:00",
+          "stress_net_profit_per_1000": {
+            "central": "1168.428375000000017412500",
+            "consensus_hike": "1724.931874999999884580000",
+            "high_dissent": "288.52499999999986816250"
+          },
+          "unit": "members",
+          "void_probability": "0.005"
+        },
+        {
+          "answer": "81.0",
+          "coins": "0",
+          "confidence_proposal": 52,
+          "confidence_unrounded_percent": "52.17285404812658724312341082",
+          "expected_profit": "0E-28",
+          "net_profit_per_1000": "166.3454032370612008280852705",
+          "package": "oct28_2026_v2",
+          "probabilities": {
+            "bullseye": "0.3377606098597945654312341082",
+            "miss": "0.4782714595187341275687658918",
+            "partial_only": "0.183967930621471307"
+          },
+          "question_id": "Q06",
+          "source_cutoff": "2026-10-28T20:49:08+00:00",
+          "stress_net_profit_per_1000": {
+            "central": "166.345403237061200828085271",
+            "earlier_cutoff_350_reporters": "231.469124161225909899336003",
+            "publication_tenths_instead_of_printed_integer": "-34.6625040028248529303507890",
+            "strong_remaining_reporters": "-107.7985650621265335000000000",
+            "weak_remaining_reporters": "-183.8769541914882102500000000",
+            "wide_sector_common_risk": "-300.1664513495739600567256763"
+          },
+          "unit": "percentage_points",
+          "void_probability": "0"
+        },
+        {
+          "answer": "0.3",
+          "coins": "1647",
+          "confidence_proposal": 62,
+          "confidence_unrounded_percent": "61.53032491931648289253451413",
+          "expected_profit": "759.3787647941710259400868954",
+          "net_profit_per_1000": "461.0678596200188378506902826",
+          "package": "oct28_2026_v1",
+          "probabilities": {
+            "bullseye": "0.23046136123368918",
+            "miss": "0.3846967508068351710746548587",
+            "partial_only": "0.3848418879594756489253451413"
+          },
+          "question_id": "Q07",
+          "source_cutoff": "2026-10-28T20:50:36.699586+00:00",
+          "stress_net_profit_per_1000": {
+            "central": "461.067859620018837850690283",
+            "dispersion_50pct_wider": "93.851266160500849756228393",
+            "downside_energy": "33.398590614843480000000000",
+            "unconditional_2026_baseline": "-231.6917201174267200000000000",
+            "upside_core_energy": "329.249789470842901927697383"
+          },
+          "unit": "percentage_points",
+          "void_probability": "0"
+        },
+        {
+          "answer": "-0.3",
+          "coins": "0",
+          "confidence_proposal": 35,
+          "confidence_unrounded_percent": "35.49655360860014512460560644",
+          "expected_profit": "-0E-28",
+          "net_profit_per_1000": "-120.0577403597701176847215013",
+          "package": "oct28_2026_v2",
+          "probabilities": {
+            "bullseye": "0.06501584275738129360932188295",
+            "miss": "0.6450344639139985487539439355",
+            "partial_only": "0.2899496933286201576367341815"
+          },
+          "question_id": "Q08",
+          "source_cutoff": "2026-10-28T20:53:00+00:00",
+          "stress_net_profit_per_1000": {
+            "central": "-120.0577403597701176847215012",
+            "further_yield_strength": "-316.3809419952062175669187016",
+            "neutral_historical_scale": "-111.3185989845116784072092600",
+            "wet_harvest_downside": "-340.8121547820489980573838627"
+          },
+          "unit": "bushels_per_acre",
+          "void_probability": "0"
+        },
+        {
+          "answer": "2.50",
+          "coins": "1647",
+          "confidence_proposal": 59,
+          "confidence_unrounded_percent": "59.32543914432137991903373842",
+          "expected_profit": "699.8920700513172352971329344",
+          "net_profit_per_1000": "424.9496478757238829976520549",
+          "package": "oct28_2026_v2",
+          "probabilities": {
+            "bullseye": "0.2384408649892962846169772865",
+            "miss": "0.4067456085567862008096626159",
+            "partial_only": "0.3548135264539175145733600977"
+          },
+          "question_id": "Q09",
+          "source_cutoff": "2026-10-28T20:53:00+00:00",
+          "stress_net_profit_per_1000": {
+            "central": "424.949647875723882997652055",
+            "matched_history_only": "689.440596470688182455084165",
+            "strong_new_issue_demand": "-43.1244343571108750273106611",
+            "weak_new_issue_demand": "-128.5018174201145041045005449"
+          },
+          "unit": "ratio",
+          "void_probability": "0"
+        },
+        {
+          "answer": "32",
+          "coins": "0",
+          "confidence_proposal": 50,
+          "confidence_unrounded_percent": "49.67273422814639056923371264",
+          "expected_profit": "0E-29",
+          "net_profit_per_1000": "69.83452072214231379762404761",
+          "package": "oct28_2026_v2",
+          "probabilities": {
+            "bullseye": "0.07637983615921450241294979487",
+            "miss": "0.5032726577185360943076628737",
+            "partial_only": "0.4203475061222494032793873315"
+          },
+          "question_id": "Q10",
+          "source_cutoff": "2026-10-28T20:53:00+00:00",
+          "stress_net_profit_per_1000": {
+            "central": "69.834520722142313797624048",
+            "compact_nonprojection": "-108.9604457879141391070124762",
+            "editing_dispersion": "-179.1458111761336004428464897",
+            "exclude_inflation_heading": "42.312705594238952928169995",
+            "extended_inflation_focus": "-213.6394120816515178731781237"
+          },
+          "unit": "occurrences",
+          "void_probability": "0"
+        }
+      ],
+      "selected_metrics": {
+        "conditional_value_at_risk_loss": 5032.598510282197,
+        "cvar_confidence": 0.95,
+        "expected_gross": 17086.661908945578,
+        "expected_net": 7086.661908945578,
+        "payout_standard_deviation": 5633.644259154932,
+        "probability_losing_half_bankroll": 0.024975019233051517,
+        "probability_net_loss": 0.12790665333152199,
+        "states": 243,
+        "value_at_risk_loss": 2331.0
+      },
+      "selected_plan": "risk_reduced_within_profit_budget",
+      "selected_stakes": {
+        "Q01": "2500",
+        "Q02": "0",
+        "Q03": "0",
+        "Q04": "1750",
+        "Q05": "2456",
+        "Q06": "0",
+        "Q07": "1647",
+        "Q08": "0",
+        "Q09": "1647",
+        "Q10": "0"
+      },
+      "simultaneous_worst_named_marginal_stress_profit": "615.4331727033371024534676325",
+      "status": "CONDITIONAL_RESEARCH_PROPOSAL_ONLY",
+      "versions": {
+        "Q01": "oct28_2026_v1",
+        "Q02": "oct28_2026_v2",
+        "Q03": "oct28_2026_v2",
+        "Q04": "oct28_2026_v2",
+        "Q05": "oct28_2026_v1",
+        "Q06": "oct28_2026_v2",
+        "Q07": "oct28_2026_v1",
+        "Q08": "oct28_2026_v2",
+        "Q09": "oct28_2026_v2",
+        "Q10": "oct28_2026_v2"
+      }
+    },
+    "round4_challenge_review_20261028/allocation-input-all-ten-minimum.json": {
+      "allow_conditional_planning": true,
+      "bankroll": 10000,
+      "mechanics": {
+        "evidence": "docs/round4_intake_20261023/payout-audit.json:11observed prior settlements reconcile; future universal rule unverified. Q05void central zero-return conservative assumption; refund alternative separately evaluated.",
+        "payout_semantics": "gross",
+        "scaling": "proportional",
+        "status": "conditional"
+      },
+      "planning_coin_quantum": 1,
+      "policy": {
+        "cvar_confidence": ".95",
+        "dependence_mode": "independence_assumption",
+        "maximum_expected_profit_sacrifice_fraction": ".01",
+        "minimum_relative_cvar_improvement": ".05",
+        "solver_time_limit_seconds": 60
+      },
+      "questions": [
+        {
+          "displayed_payouts": {
+            "bullseye": "2500",
+            "miss": 0,
+            "partial_only": "1750"
+          },
+          "maximum_stake": 2500,
+          "minimum_stake": 250,
+          "probabilities": {
+            "bullseye": "0.5700122804656113619660043292",
+            "miss": "0.2107620849991811420339956708",
+            "partial_only": "0.219225634535207496"
+          },
+          "question_id": "Q01",
+          "reference_stake": 1000
+        },
+        {
+          "displayed_payouts": {
+            "bullseye": "2500",
+            "miss": 0,
+            "partial_only": "1750"
+          },
+          "maximum_stake": 2500,
+          "minimum_stake": 250,
+          "probabilities": {
+            "bullseye": "0.282156165932111412520397651",
+            "miss": "0.559021954968694552479602349",
+            "partial_only": "0.158821879099194035"
+          },
+          "question_id": "Q02",
+          "reference_stake": 1000
+        },
+        {
+          "displayed_payouts": {
+            "bullseye": "2500",
+            "miss": 0,
+            "partial_only": "1750"
+          },
+          "maximum_stake": 2500,
+          "minimum_stake": 250,
+          "probabilities": {
+            "bullseye": "0.3043865433069620287340076293",
+            "miss": "0.4917808003566107922659923707",
+            "partial_only": "0.203832656336427179"
+          },
+          "question_id": "Q03",
+          "reference_stake": 1000
+        },
+        {
+          "displayed_payouts": {
+            "bullseye": "2500",
+            "miss": 0,
+            "partial_only": "1750"
+          },
+          "maximum_stake": 2500,
+          "minimum_stake": 250,
+          "probabilities": {
+            "bullseye": "0.41072069033694225111",
+            "miss": "0.37261344435054372120000",
+            "partial_only": "0.21666586531251402769"
+          },
+          "question_id": "Q04",
+          "reference_stake": 1000
+        },
+        {
+          "displayed_payouts": {
+            "bullseye": "3500",
+            "miss": 0,
+            "partial_only": "2250"
+          },
+          "maximum_stake": 2500,
+          "minimum_stake": 250,
+          "probabilities": {
+            "bullseye": "0.479789000000000004975",
+            "miss": "0.302803499999999995025",
+            "partial_only": "0.2174075"
+          },
+          "question_id": "Q05",
+          "reference_stake": 1000
+        },
+        {
+          "displayed_payouts": {
+            "bullseye": "2500",
+            "miss": 0,
+            "partial_only": "1750"
+          },
+          "maximum_stake": 2500,
+          "minimum_stake": 250,
+          "probabilities": {
+            "bullseye": "0.3377606098597945654312341082",
+            "miss": "0.4782714595187341275687658918",
+            "partial_only": "0.183967930621471307"
+          },
+          "question_id": "Q06",
+          "reference_stake": 1000
+        },
+        {
+          "displayed_payouts": {
+            "bullseye": "3000",
+            "miss": 0,
+            "partial_only": "2000"
+          },
+          "maximum_stake": 2500,
+          "minimum_stake": 250,
+          "probabilities": {
+            "bullseye": "0.24256260181659871054171566",
+            "miss": "0.39469841257157062945828434",
+            "partial_only": "0.36273898561183066"
+          },
+          "question_id": "Q07",
+          "reference_stake": 1000
+        },
+        {
+          "displayed_payouts": {
+            "bullseye": "3500",
+            "miss": 0,
+            "partial_only": "2250"
+          },
+          "maximum_stake": 2500,
+          "minimum_stake": 250,
+          "probabilities": {
+            "bullseye": "0.06501584275738129360932188295",
+            "miss": "0.6450344639139985487539439355",
+            "partial_only": "0.2899496933286201576367341815"
+          },
+          "question_id": "Q08",
+          "reference_stake": 1000
+        },
+        {
+          "displayed_payouts": {
+            "bullseye": "3000",
+            "miss": 0,
+            "partial_only": "2000"
+          },
+          "maximum_stake": 2500,
+          "minimum_stake": 250,
+          "probabilities": {
+            "bullseye": "0.2909005166305765685828985626",
+            "miss": "0.3059939317835342240093959382",
+            "partial_only": "0.4031055515858892074077054992"
+          },
+          "question_id": "Q09",
+          "reference_stake": 1000
+        },
+        {
+          "displayed_payouts": {
+            "bullseye": "3000",
+            "miss": 0,
+            "partial_only": "2000"
+          },
+          "maximum_stake": 2500,
+          "minimum_stake": 250,
+          "probabilities": {
+            "bullseye": "0.07637983615921450241294979487",
+            "miss": "0.5032726577185360943076628737",
+            "partial_only": "0.4203475061222494032793873315"
+          },
+          "question_id": "Q10",
+          "reference_stake": 1000
+        }
+      ],
+      "schema_version": 1
+    },
+    "round4_challenge_review_20261028/allocation-frontier.json": [
+      {
+        "candidate": {
+          "active_questions": [
+            "Q01",
+            "Q05",
+            "Q07",
+            "Q09"
+          ],
+          "expected_net": "7772.95591584401778129191122300000",
+          "metrics": {
+            "conditional_value_at_risk_loss": 5514.246638403847,
+            "cvar_confidence": 0.95,
+            "expected_gross": 17772.955915844017,
+            "expected_net": 7772.955915844017,
+            "payout_standard_deviation": 6211.237203896732,
+            "probability_losing_half_bankroll": 0.0329628754420135,
+            "probability_net_loss": 0.10155034610006532,
+            "states": 81,
+            "value_at_risk_loss": 3750.0
+          },
+          "solver": {
+            "expected_profit_validation_tolerance_coins": "0.000001",
+            "mip_gap": 0.0,
+            "note": "Fixed inputs/configuration, complete deterministic enumeration, stable question order, no Monte Carlo. Alternative identical optima may differ across solver versions.",
+            "objective_cvar_loss_fraction": 0.5514246638403846,
+            "scipy_version": "1.18.1",
+            "solver": "SciPy HiGHS MILP",
+            "status": "OPTIMAL_WITH_NUMERICAL_TOLERANCES"
+          },
+          "stakes": {
+            "Q01": "2500",
+            "Q05": "2500",
+            "Q07": "2500",
+            "Q09": "2500"
+          }
+        },
+        "cvar_reduction": 0.0,
+        "eligible_supports": 1,
+        "epsilon": "0",
+        "expected_net_floor": "7772.955915844017781291911223",
+        "failures": [],
+        "relative_cvar_reduction": 0.0,
+        "supports_solved": 1
+      },
+      {
+        "candidate": {
+          "active_questions": [
+            "Q01",
+            "Q04",
+            "Q05",
+            "Q07",
+            "Q09"
+          ],
+          "expected_net": "7734.11131452636930864376275846000",
+          "metrics": {
+            "conditional_value_at_risk_loss": 4895.729792750156,
+            "cvar_confidence": 0.95,
+            "expected_gross": 17734.111314526373,
+            "expected_net": 7734.1113145263735,
+            "payout_standard_deviation": 5847.68656080772,
+            "probability_losing_half_bankroll": 0.01865299019567893,
+            "probability_net_loss": 0.1036303959828788,
+            "states": 243,
+            "value_at_risk_loss": 2500.0
+          },
+          "solver": {
+            "expected_profit_validation_tolerance_coins": "0.000001",
+            "mip_gap": 0.0,
+            "note": "Fixed inputs/configuration, complete deterministic enumeration, stable question order, no Monte Carlo. Alternative identical optima may differ across solver versions.",
+            "objective_cvar_loss_fraction": 0.4895729792750147,
+            "scipy_version": "1.18.1",
+            "solver": "SciPy HiGHS MILP",
+            "status": "OPTIMAL_WITH_NUMERICAL_TOLERANCES"
+          },
+          "stakes": {
+            "Q01": "2500",
+            "Q04": "823",
+            "Q05": "2500",
+            "Q07": "1677",
+            "Q09": "2500"
+          }
+        },
+        "cvar_reduction": 618.5168456536912,
+        "eligible_supports": 2,
+        "epsilon": "0.005",
+        "expected_net_floor": "7734.091136264797692385451667",
+        "failures": [],
+        "relative_cvar_reduction": 0.11216706219595703,
+        "supports_solved": 2
+      },
+      {
+        "candidate": {
+          "active_questions": [
+            "Q01",
+            "Q04",
+            "Q05",
+            "Q07",
+            "Q09"
+          ],
+          "expected_net": "7695.26764072242493380456148936540",
+          "metrics": {
+            "conditional_value_at_risk_loss": 4738.809913667381,
+            "cvar_confidence": 0.95,
+            "expected_gross": 17695.267640722424,
+            "expected_net": 7695.267640722424,
+            "payout_standard_deviation": 5757.929325049113,
+            "probability_losing_half_bankroll": 0.020418005819416746,
+            "probability_net_loss": 0.1036962386524561,
+            "states": 243,
+            "value_at_risk_loss": 2498.0
+          },
+          "solver": {
+            "expected_profit_validation_tolerance_coins": "0.000001",
+            "mip_gap": 0.0,
+            "note": "Fixed inputs/configuration, complete deterministic enumeration, stable question order, no Monte Carlo. Alternative identical optima may differ across solver versions.",
+            "objective_cvar_loss_fraction": 0.47388099136673817,
+            "scipy_version": "1.18.1",
+            "solver": "SciPy HiGHS MILP",
+            "status": "OPTIMAL_WITH_NUMERICAL_TOLERANCES"
+          },
+          "stakes": {
+            "Q01": "2500",
+            "Q04": "1249",
+            "Q05": "2500",
+            "Q07": "1334",
+            "Q09": "2417"
+          }
+        },
+        "cvar_reduction": 775.4367247364662,
+        "eligible_supports": 3,
+        "epsilon": "0.01",
+        "expected_net_floor": "7695.226356685577603478992111",
+        "failures": [],
+        "relative_cvar_reduction": 0.14062423674268656,
+        "supports_solved": 3
+      },
+      {
+        "candidate": {
+          "active_questions": [
+            "Q01",
+            "Q04",
+            "Q05",
+            "Q06",
+            "Q07",
+            "Q09"
+          ],
+          "expected_net": "7617.50619585937858769747443348240",
+          "metrics": {
+            "conditional_value_at_risk_loss": 4647.008167949594,
+            "cvar_confidence": 0.95,
+            "expected_gross": 17617.50619585938,
+            "expected_net": 7617.50619585938,
+            "payout_standard_deviation": 5675.267453159907,
+            "probability_losing_half_bankroll": 0.0179256414028976,
+            "probability_net_loss": 0.10657911873839514,
+            "states": 729,
+            "value_at_risk_loss": 2281.0
+          },
+          "solver": {
+            "expected_profit_validation_tolerance_coins": "0.000001",
+            "mip_gap": 4.684747975852647e-07,
+            "note": "Fixed inputs/configuration, complete deterministic enumeration, stable question order, no Monte Carlo. Alternative identical optima may differ across solver versions.",
+            "objective_cvar_loss_fraction": 0.4647008167949593,
+            "scipy_version": "1.18.1",
+            "solver": "SciPy HiGHS MILP",
+            "status": "OPTIMAL_WITH_NUMERICAL_TOLERANCES"
+          },
+          "stakes": {
+            "Q01": "2500",
+            "Q04": "1186",
+            "Q05": "2500",
+            "Q06": "250",
+            "Q07": "1187",
+            "Q09": "2377"
+          }
+        },
+        "cvar_reduction": 867.2384704542528,
+        "eligible_supports": 13,
+        "epsilon": "0.02",
+        "expected_net_floor": "7617.496797527137425666072998",
+        "failures": [],
+        "relative_cvar_reduction": 0.15727233969086366,
+        "supports_solved": 13
+      }
+    ],
+    "round4_challenge_review_20261028/allocation-input-optional.json": {
+      "allow_conditional_planning": true,
+      "bankroll": 10000,
+      "commitments": 0,
+      "mechanics": {
+        "evidence": "docs/round4_intake_20261023/payout-audit.json:11observed prior settlements reconcile; future universal rule unverified. Q05void central zero-return conservative assumption; refund alternative separately evaluated.",
+        "payout_semantics": "gross",
+        "scaling": "proportional",
+        "status": "conditional"
+      },
+      "participation_domains": "Each question zero OR integer250..2500; every support enumerated separately with existing return_first engine.",
+      "planning_coin_quantum": 1,
+      "policy": {
+        "cvar_confidence": ".95",
+        "dependence_mode": "independence_assumption",
+        "maximum_expected_profit_sacrifice_fraction": ".01",
+        "minimum_relative_cvar_improvement": ".05",
+        "solver_time_limit_seconds": 60
+      },
+      "questions": [
+        {
+          "displayed_payouts": {
+            "bullseye": "2500",
+            "miss": 0,
+            "partial_only": "1750"
+          },
+          "maximum_stake": 2500,
+          "minimum_stake": 250,
+          "probabilities": {
+            "bullseye": "0.5700122804656113619660043292",
+            "miss": "0.2107620849991811420339956708",
+            "partial_only": "0.219225634535207496"
+          },
+          "question_id": "Q01",
+          "reference_stake": 1000
+        },
+        {
+          "displayed_payouts": {
+            "bullseye": "2500",
+            "miss": 0,
+            "partial_only": "1750"
+          },
+          "maximum_stake": 2500,
+          "minimum_stake": 250,
+          "probabilities": {
+            "bullseye": "0.282156165932111412520397651",
+            "miss": "0.559021954968694552479602349",
+            "partial_only": "0.158821879099194035"
+          },
+          "question_id": "Q02",
+          "reference_stake": 1000
+        },
+        {
+          "displayed_payouts": {
+            "bullseye": "2500",
+            "miss": 0,
+            "partial_only": "1750"
+          },
+          "maximum_stake": 2500,
+          "minimum_stake": 250,
+          "probabilities": {
+            "bullseye": "0.3043865433069620287340076293",
+            "miss": "0.4917808003566107922659923707",
+            "partial_only": "0.203832656336427179"
+          },
+          "question_id": "Q03",
+          "reference_stake": 1000
+        },
+        {
+          "displayed_payouts": {
+            "bullseye": "2500",
+            "miss": 0,
+            "partial_only": "1750"
+          },
+          "maximum_stake": 2500,
+          "minimum_stake": 250,
+          "probabilities": {
+            "bullseye": "0.41072069033694225111",
+            "miss": "0.37261344435054372120000",
+            "partial_only": "0.21666586531251402769"
+          },
+          "question_id": "Q04",
+          "reference_stake": 1000
+        },
+        {
+          "displayed_payouts": {
+            "bullseye": "3500",
+            "miss": 0,
+            "partial_only": "2250"
+          },
+          "maximum_stake": 2500,
+          "minimum_stake": 250,
+          "probabilities": {
+            "bullseye": "0.479789000000000004975",
+            "miss": "0.302803499999999995025",
+            "partial_only": "0.2174075"
+          },
+          "question_id": "Q05",
+          "reference_stake": 1000
+        },
+        {
+          "displayed_payouts": {
+            "bullseye": "2500",
+            "miss": 0,
+            "partial_only": "1750"
+          },
+          "maximum_stake": 2500,
+          "minimum_stake": 250,
+          "probabilities": {
+            "bullseye": "0.3377606098597945654312341082",
+            "miss": "0.4782714595187341275687658918",
+            "partial_only": "0.183967930621471307"
+          },
+          "question_id": "Q06",
+          "reference_stake": 1000
+        },
+        {
+          "displayed_payouts": {
+            "bullseye": "3000",
+            "miss": 0,
+            "partial_only": "2000"
+          },
+          "maximum_stake": 2500,
+          "minimum_stake": 250,
+          "probabilities": {
+            "bullseye": "0.24256260181659871054171566",
+            "miss": "0.39469841257157062945828434",
+            "partial_only": "0.36273898561183066"
+          },
+          "question_id": "Q07",
+          "reference_stake": 1000
+        },
+        {
+          "displayed_payouts": {
+            "bullseye": "3500",
+            "miss": 0,
+            "partial_only": "2250"
+          },
+          "maximum_stake": 2500,
+          "minimum_stake": 250,
+          "probabilities": {
+            "bullseye": "0.06501584275738129360932188295",
+            "miss": "0.6450344639139985487539439355",
+            "partial_only": "0.2899496933286201576367341815"
+          },
+          "question_id": "Q08",
+          "reference_stake": 1000
+        },
+        {
+          "displayed_payouts": {
+            "bullseye": "3000",
+            "miss": 0,
+            "partial_only": "2000"
+          },
+          "maximum_stake": 2500,
+          "minimum_stake": 250,
+          "probabilities": {
+            "bullseye": "0.2909005166305765685828985626",
+            "miss": "0.3059939317835342240093959382",
+            "partial_only": "0.4031055515858892074077054992"
+          },
+          "question_id": "Q09",
+          "reference_stake": 1000
+        },
+        {
+          "displayed_payouts": {
+            "bullseye": "3000",
+            "miss": 0,
+            "partial_only": "2000"
+          },
+          "maximum_stake": 2500,
+          "minimum_stake": 250,
+          "probabilities": {
+            "bullseye": "0.07637983615921450241294979487",
+            "miss": "0.5032726577185360943076628737",
+            "partial_only": "0.4203475061222494032793873315"
+          },
+          "question_id": "Q10",
+          "reference_stake": 1000
+        }
+      ],
+      "schema_version": 1,
+      "unallocated_coins_lost": true
+    },
+    "round4_implementation_20261028/allocation-input-all-ten-minimum.json": {
+      "allow_conditional_planning": true,
+      "bankroll": 10000,
+      "mechanics": {
+        "evidence": "docs/round4_intake_20261023/payout-audit.json:11observed prior settlements reconcile; future universal rule unverified. Q05void central zero-return conservative assumption; refund alternative separately evaluated.",
+        "payout_semantics": "gross",
+        "scaling": "proportional",
+        "status": "conditional"
+      },
+      "planning_coin_quantum": 1,
+      "policy": {
+        "cvar_confidence": ".95",
+        "dependence_mode": "independence_assumption",
+        "maximum_expected_profit_sacrifice_fraction": ".01",
+        "minimum_relative_cvar_improvement": ".05",
+        "solver_time_limit_seconds": 60
+      },
+      "questions": [
+        {
+          "displayed_payouts": {
+            "bullseye": "2500",
+            "miss": 0,
+            "partial_only": "1750"
+          },
+          "maximum_stake": 2500,
+          "minimum_stake": 250,
+          "probabilities": {
+            "bullseye": "0.5700122804656113619660043292",
+            "miss": "0.2107620849991811420339956708",
+            "partial_only": "0.219225634535207496"
+          },
+          "question_id": "Q01",
+          "reference_stake": 1000
+        },
+        {
+          "displayed_payouts": {
+            "bullseye": "2500",
+            "miss": 0,
+            "partial_only": "1750"
+          },
+          "maximum_stake": 2500,
+          "minimum_stake": 250,
+          "probabilities": {
+            "bullseye": "0.282156165932111412520397651",
+            "miss": "0.559021954968694552479602349",
+            "partial_only": "0.158821879099194035"
+          },
+          "question_id": "Q02",
+          "reference_stake": 1000
+        },
+        {
+          "displayed_payouts": {
+            "bullseye": "2500",
+            "miss": 0,
+            "partial_only": "1750"
+          },
+          "maximum_stake": 2500,
+          "minimum_stake": 250,
+          "probabilities": {
+            "bullseye": "0.3043865433069620287340076293",
+            "miss": "0.4917808003566107922659923707",
+            "partial_only": "0.203832656336427179"
+          },
+          "question_id": "Q03",
+          "reference_stake": 1000
+        },
+        {
+          "displayed_payouts": {
+            "bullseye": "2500",
+            "miss": 0,
+            "partial_only": "1750"
+          },
+          "maximum_stake": 2500,
+          "minimum_stake": 250,
+          "probabilities": {
+            "bullseye": "0.41539941983652300939",
+            "miss": "0.36625947997941182839000",
+            "partial_only": "0.21834110018406516222"
+          },
+          "question_id": "Q04",
+          "reference_stake": 1000
+        },
+        {
+          "displayed_payouts": {
+            "bullseye": "3500",
+            "miss": 0,
+            "partial_only": "2250"
+          },
+          "maximum_stake": 2500,
+          "minimum_stake": 250,
+          "probabilities": {
+            "bullseye": "0.479789000000000004975",
+            "miss": "0.302803499999999995025",
+            "partial_only": "0.2174075"
+          },
+          "question_id": "Q05",
+          "reference_stake": 1000
+        },
+        {
+          "displayed_payouts": {
+            "bullseye": "2500",
+            "miss": 0,
+            "partial_only": "1750"
+          },
+          "maximum_stake": 2500,
+          "minimum_stake": 250,
+          "probabilities": {
+            "bullseye": "0.3377606098597945654312341082",
+            "miss": "0.4782714595187341275687658918",
+            "partial_only": "0.183967930621471307"
+          },
+          "question_id": "Q06",
+          "reference_stake": 1000
+        },
+        {
+          "displayed_payouts": {
+            "bullseye": "3000",
+            "miss": 0,
+            "partial_only": "2000"
+          },
+          "maximum_stake": 2500,
+          "minimum_stake": 250,
+          "probabilities": {
+            "bullseye": "0.23046136123368918",
+            "miss": "0.3846967508068351710746548587",
+            "partial_only": "0.3848418879594756489253451413"
+          },
+          "question_id": "Q07",
+          "reference_stake": 1000
+        },
+        {
+          "displayed_payouts": {
+            "bullseye": "3500",
+            "miss": 0,
+            "partial_only": "2250"
+          },
+          "maximum_stake": 2500,
+          "minimum_stake": 250,
+          "probabilities": {
+            "bullseye": "0.06501584275738129360932188295",
+            "miss": "0.6450344639139985487539439355",
+            "partial_only": "0.2899496933286201576367341815"
+          },
+          "question_id": "Q08",
+          "reference_stake": 1000
+        },
+        {
+          "displayed_payouts": {
+            "bullseye": "3000",
+            "miss": 0,
+            "partial_only": "2000"
+          },
+          "maximum_stake": 2500,
+          "minimum_stake": 250,
+          "probabilities": {
+            "bullseye": "0.2384408649892962846169772865",
+            "miss": "0.4067456085567862008096626159",
+            "partial_only": "0.3548135264539175145733600977"
+          },
+          "question_id": "Q09",
+          "reference_stake": 1000
+        },
+        {
+          "displayed_payouts": {
+            "bullseye": "3000",
+            "miss": 0,
+            "partial_only": "2000"
+          },
+          "maximum_stake": 2500,
+          "minimum_stake": 250,
+          "probabilities": {
+            "bullseye": "0.07637983615921450241294979487",
+            "miss": "0.5032726577185360943076628737",
+            "partial_only": "0.4203475061222494032793873315"
+          },
+          "question_id": "Q10",
+          "reference_stake": 1000
+        }
+      ],
+      "schema_version": 1
+    },
+    "round4_implementation_20261028/allocation-frontier.json": [
+      {
+        "candidate": {
+          "active_questions": [
+            "Q01",
+            "Q05",
+            "Q07",
+            "Q09"
+          ],
+          "expected_net": "7157.80361024096065293963290125000",
+          "metrics": {
+            "conditional_value_at_risk_loss": 5944.920683545884,
+            "cvar_confidence": 0.95,
+            "expected_gross": 17157.80361024096,
+            "expected_net": 7157.803610240961,
+            "payout_standard_deviation": 6251.0738962658825,
+            "probability_losing_half_bankroll": 0.0390740795541496,
+            "probability_net_loss": 0.12036263990646288,
+            "states": 81,
+            "value_at_risk_loss": 3750.0
+          },
+          "solver": {
+            "expected_profit_validation_tolerance_coins": "0.000001",
+            "mip_gap": 0.0,
+            "note": "Fixed inputs/configuration, complete deterministic enumeration, stable question order, no Monte Carlo. Alternative identical optima may differ across solver versions.",
+            "objective_cvar_loss_fraction": 0.5944920683545883,
+            "scipy_version": "1.18.1",
+            "solver": "SciPy HiGHS MILP",
+            "status": "OPTIMAL_WITH_NUMERICAL_TOLERANCES"
+          },
+          "stakes": {
+            "Q01": "2500",
+            "Q05": "2500",
+            "Q07": "2500",
+            "Q09": "2500"
+          }
+        },
+        "cvar_reduction": 0.0,
+        "eligible_supports": 1,
+        "epsilon": "0",
+        "expected_net_floor": "7157.803610240960652939632901",
+        "failures": [],
+        "relative_cvar_reduction": 0.0,
+        "supports_solved": 1
+      },
+      {
+        "candidate": {
+          "active_questions": [
+            "Q01",
+            "Q04",
+            "Q05",
+            "Q07",
+            "Q09"
+          ],
+          "expected_net": "7122.01595656934382061400963962390",
+          "metrics": {
+            "conditional_value_at_risk_loss": 5059.215859236,
+            "cvar_confidence": 0.95,
+            "expected_gross": 17122.015956569347,
+            "expected_net": 7122.015956569347,
+            "payout_standard_deviation": 5659.292060506663,
+            "probability_losing_half_bankroll": 0.022783913945345638,
+            "probability_net_loss": 0.1251751852919652,
+            "states": 243,
+            "value_at_risk_loss": 2564.25
+          },
+          "solver": {
+            "expected_profit_validation_tolerance_coins": "0.000001",
+            "mip_gap": 0.0,
+            "note": "Fixed inputs/configuration, complete deterministic enumeration, stable question order, no Monte Carlo. Alternative identical optima may differ across solver versions.",
+            "objective_cvar_loss_fraction": 0.5059215859235983,
+            "scipy_version": "1.18.1",
+            "solver": "SciPy HiGHS MILP",
+            "status": "OPTIMAL_WITH_NUMERICAL_TOLERANCES"
+          },
+          "stakes": {
+            "Q01": "2500",
+            "Q04": "1749",
+            "Q05": "2500",
+            "Q07": "1720",
+            "Q09": "1531"
+          }
+        },
+        "cvar_reduction": 885.7048243098834,
+        "eligible_supports": 3,
+        "epsilon": "0.005",
+        "expected_net_floor": "7122.014592189755849674934737",
+        "failures": [],
+        "relative_cvar_reduction": 0.14898513730575114,
+        "supports_solved": 3
+      },
+      {
+        "candidate": {
+          "active_questions": [
+            "Q01",
+            "Q04",
+            "Q05",
+            "Q07",
+            "Q09"
+          ],
+          "expected_net": "7086.66190894557983666984688736250",
+          "metrics": {
+            "conditional_value_at_risk_loss": 5032.598510282197,
+            "cvar_confidence": 0.95,
+            "expected_gross": 17086.661908945578,
+            "expected_net": 7086.661908945578,
+            "payout_standard_deviation": 5633.644259154932,
+            "probability_losing_half_bankroll": 0.024975019233051517,
+            "probability_net_loss": 0.12790665333152199,
+            "states": 243,
+            "value_at_risk_loss": 2331.0
+          },
+          "solver": {
+            "expected_profit_validation_tolerance_coins": "0.000001",
+            "mip_gap": 4.412126349268029e-16,
+            "note": "Fixed inputs/configuration, complete deterministic enumeration, stable question order, no Monte Carlo. Alternative identical optima may differ across solver versions.",
+            "objective_cvar_loss_fraction": 0.5032598510282201,
+            "scipy_version": "1.18.1",
+            "solver": "SciPy HiGHS MILP",
+            "status": "OPTIMAL_WITH_NUMERICAL_TOLERANCES"
+          },
+          "stakes": {
+            "Q01": "2500",
+            "Q04": "1750",
+            "Q05": "2456",
+            "Q07": "1647",
+            "Q09": "1647"
+          }
+        },
+        "cvar_reduction": 912.3221732636866,
+        "eligible_supports": 5,
+        "epsilon": "0.01",
+        "expected_net_floor": "7086.225574138551046410236572",
+        "failures": [],
+        "relative_cvar_reduction": 0.15346246347554743,
+        "supports_solved": 5
+      },
+      {
+        "candidate": {
+          "active_questions": [
+            "Q01",
+            "Q04",
+            "Q05",
+            "Q06",
+            "Q07",
+            "Q09"
+          ],
+          "expected_net": "7014.64759735529981486937414197250",
+          "metrics": {
+            "conditional_value_at_risk_loss": 4866.27384802037,
+            "cvar_confidence": 0.95,
+            "expected_gross": 17014.647597355302,
+            "expected_net": 7014.647597355302,
+            "payout_standard_deviation": 5516.653468402994,
+            "probability_losing_half_bankroll": 0.019721721597358365,
+            "probability_net_loss": 0.11610901992504073,
+            "states": 729,
+            "value_at_risk_loss": 2777.5
+          },
+          "solver": {
+            "expected_profit_validation_tolerance_coins": "0.000001",
+            "mip_gap": 0.0,
+            "note": "Fixed inputs/configuration, complete deterministic enumeration, stable question order, no Monte Carlo. Alternative identical optima may differ across solver versions.",
+            "objective_cvar_loss_fraction": 0.4866273848020524,
+            "scipy_version": "1.18.1",
+            "solver": "SciPy HiGHS MILP",
+            "status": "OPTIMAL_WITH_NUMERICAL_TOLERANCES"
+          },
+          "stakes": {
+            "Q01": "2500",
+            "Q04": "1670",
+            "Q05": "2500",
+            "Q06": "389",
+            "Q07": "1523",
+            "Q09": "1418"
+          }
+        },
+        "cvar_reduction": 1078.6468355255138,
+        "eligible_supports": 20,
+        "epsilon": "0.02",
+        "expected_net_floor": "7014.647538036141439880840243",
+        "failures": [],
+        "relative_cvar_reduction": 0.18144007177605412,
+        "supports_solved": 20
+      }
+    ],
+    "round4_implementation_20261028/allocation-input-optional.json": {
+      "allow_conditional_planning": true,
+      "bankroll": 10000,
+      "commitments": 0,
+      "mechanics": {
+        "evidence": "docs/round4_intake_20261023/payout-audit.json:11observed prior settlements reconcile; future universal rule unverified. Q05void central zero-return conservative assumption; refund alternative separately evaluated.",
+        "payout_semantics": "gross",
+        "scaling": "proportional",
+        "status": "conditional"
+      },
+      "participation_domains": "Each question zero OR integer250..2500; every support enumerated separately with existing return_first engine.",
+      "planning_coin_quantum": 1,
+      "policy": {
+        "cvar_confidence": ".95",
+        "dependence_mode": "independence_assumption",
+        "maximum_expected_profit_sacrifice_fraction": ".01",
+        "minimum_relative_cvar_improvement": ".05",
+        "solver_time_limit_seconds": 60
+      },
+      "questions": [
+        {
+          "displayed_payouts": {
+            "bullseye": "2500",
+            "miss": 0,
+            "partial_only": "1750"
+          },
+          "maximum_stake": 2500,
+          "minimum_stake": 250,
+          "probabilities": {
+            "bullseye": "0.5700122804656113619660043292",
+            "miss": "0.2107620849991811420339956708",
+            "partial_only": "0.219225634535207496"
+          },
+          "question_id": "Q01",
+          "reference_stake": 1000
+        },
+        {
+          "displayed_payouts": {
+            "bullseye": "2500",
+            "miss": 0,
+            "partial_only": "1750"
+          },
+          "maximum_stake": 2500,
+          "minimum_stake": 250,
+          "probabilities": {
+            "bullseye": "0.282156165932111412520397651",
+            "miss": "0.559021954968694552479602349",
+            "partial_only": "0.158821879099194035"
+          },
+          "question_id": "Q02",
+          "reference_stake": 1000
+        },
+        {
+          "displayed_payouts": {
+            "bullseye": "2500",
+            "miss": 0,
+            "partial_only": "1750"
+          },
+          "maximum_stake": 2500,
+          "minimum_stake": 250,
+          "probabilities": {
+            "bullseye": "0.3043865433069620287340076293",
+            "miss": "0.4917808003566107922659923707",
+            "partial_only": "0.203832656336427179"
+          },
+          "question_id": "Q03",
+          "reference_stake": 1000
+        },
+        {
+          "displayed_payouts": {
+            "bullseye": "2500",
+            "miss": 0,
+            "partial_only": "1750"
+          },
+          "maximum_stake": 2500,
+          "minimum_stake": 250,
+          "probabilities": {
+            "bullseye": "0.41539941983652300939",
+            "miss": "0.36625947997941182839000",
+            "partial_only": "0.21834110018406516222"
+          },
+          "question_id": "Q04",
+          "reference_stake": 1000
+        },
+        {
+          "displayed_payouts": {
+            "bullseye": "3500",
+            "miss": 0,
+            "partial_only": "2250"
+          },
+          "maximum_stake": 2500,
+          "minimum_stake": 250,
+          "probabilities": {
+            "bullseye": "0.479789000000000004975",
+            "miss": "0.302803499999999995025",
+            "partial_only": "0.2174075"
+          },
+          "question_id": "Q05",
+          "reference_stake": 1000
+        },
+        {
+          "displayed_payouts": {
+            "bullseye": "2500",
+            "miss": 0,
+            "partial_only": "1750"
+          },
+          "maximum_stake": 2500,
+          "minimum_stake": 250,
+          "probabilities": {
+            "bullseye": "0.3377606098597945654312341082",
+            "miss": "0.4782714595187341275687658918",
+            "partial_only": "0.183967930621471307"
+          },
+          "question_id": "Q06",
+          "reference_stake": 1000
+        },
+        {
+          "displayed_payouts": {
+            "bullseye": "3000",
+            "miss": 0,
+            "partial_only": "2000"
+          },
+          "maximum_stake": 2500,
+          "minimum_stake": 250,
+          "probabilities": {
+            "bullseye": "0.23046136123368918",
+            "miss": "0.3846967508068351710746548587",
+            "partial_only": "0.3848418879594756489253451413"
+          },
+          "question_id": "Q07",
+          "reference_stake": 1000
+        },
+        {
+          "displayed_payouts": {
+            "bullseye": "3500",
+            "miss": 0,
+            "partial_only": "2250"
+          },
+          "maximum_stake": 2500,
+          "minimum_stake": 250,
+          "probabilities": {
+            "bullseye": "0.06501584275738129360932188295",
+            "miss": "0.6450344639139985487539439355",
+            "partial_only": "0.2899496933286201576367341815"
+          },
+          "question_id": "Q08",
+          "reference_stake": 1000
+        },
+        {
+          "displayed_payouts": {
+            "bullseye": "3000",
+            "miss": 0,
+            "partial_only": "2000"
+          },
+          "maximum_stake": 2500,
+          "minimum_stake": 250,
+          "probabilities": {
+            "bullseye": "0.2384408649892962846169772865",
+            "miss": "0.4067456085567862008096626159",
+            "partial_only": "0.3548135264539175145733600977"
+          },
+          "question_id": "Q09",
+          "reference_stake": 1000
+        },
+        {
+          "displayed_payouts": {
+            "bullseye": "3000",
+            "miss": 0,
+            "partial_only": "2000"
+          },
+          "maximum_stake": 2500,
+          "minimum_stake": 250,
+          "probabilities": {
+            "bullseye": "0.07637983615921450241294979487",
+            "miss": "0.5032726577185360943076628737",
+            "partial_only": "0.4203475061222494032793873315"
+          },
+          "question_id": "Q10",
+          "reference_stake": 1000
+        }
+      ],
+      "schema_version": 1,
+      "unallocated_coins_lost": true
+    }
+  }
+}

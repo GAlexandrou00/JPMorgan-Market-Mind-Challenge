@@ -1,0 +1,487 @@
+{
+  "round": 6,
+  "question_id": "Q09",
+  "method": "I compared slow, normal and COP-surge submission scenarios, counting distinct eligible Parties. Preparation announcements do not establish an in-window filing commitment. The count law and confidence are judgmental; duplicate documents and translations count only once per Party.",
+  "versions": {
+    "nov11_2026_afternoon": {
+      "format": "registered_law",
+      "law": {
+        "kind": "count_kernel_v1",
+        "centers": [
+          2,
+          5,
+          10
+        ],
+        "scale": 2.0,
+        "weights": [
+          0.25,
+          0.6,
+          0.15
+        ],
+        "upper": 198
+      },
+      "payoff": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "1.2",
+        "partial_tolerance": "4",
+        "bullseye_payout_at_reference_stake": 3000,
+        "partial_payout_at_reference_stake": 2000,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": true,
+        "scaling_rule": "proportional",
+        "scaling_confirmation_source": "CONDITIONAL hypothetical planning copy; Round6 rule unverified",
+        "payout_semantics": "gross",
+        "semantics_confirmation_source": "CONDITIONAL gross planning; historical observed-case evidence only"
+      },
+      "answers": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45",
+        "46",
+        "47",
+        "48",
+        "49",
+        "50",
+        "51",
+        "52",
+        "53",
+        "54",
+        "55",
+        "56",
+        "57",
+        "58",
+        "59",
+        "60",
+        "61",
+        "62",
+        "63",
+        "64",
+        "65",
+        "66",
+        "67",
+        "68",
+        "69",
+        "70",
+        "71",
+        "72",
+        "73",
+        "74",
+        "75",
+        "76",
+        "77",
+        "78",
+        "79",
+        "80",
+        "81",
+        "82",
+        "83",
+        "84",
+        "85",
+        "86",
+        "87",
+        "88",
+        "89",
+        "90",
+        "91",
+        "92",
+        "93",
+        "94",
+        "95",
+        "96",
+        "97",
+        "98",
+        "99",
+        "100",
+        "101",
+        "102",
+        "103",
+        "104",
+        "105",
+        "106",
+        "107",
+        "108",
+        "109",
+        "110",
+        "111",
+        "112",
+        "113",
+        "114",
+        "115",
+        "116",
+        "117",
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125",
+        "126",
+        "127",
+        "128",
+        "129",
+        "130",
+        "131",
+        "132",
+        "133",
+        "134",
+        "135",
+        "136",
+        "137",
+        "138",
+        "139",
+        "140",
+        "141",
+        "142",
+        "143",
+        "144",
+        "145",
+        "146",
+        "147",
+        "148",
+        "149",
+        "150",
+        "151",
+        "152",
+        "153",
+        "154",
+        "155",
+        "156",
+        "157",
+        "158",
+        "159",
+        "160",
+        "161",
+        "162",
+        "163",
+        "164",
+        "165",
+        "166",
+        "167",
+        "168",
+        "169",
+        "170",
+        "171",
+        "172",
+        "173",
+        "174",
+        "175",
+        "176",
+        "177",
+        "178",
+        "179",
+        "180",
+        "181",
+        "182",
+        "183",
+        "184",
+        "185",
+        "186",
+        "187",
+        "188",
+        "189",
+        "190",
+        "191",
+        "192",
+        "193",
+        "194",
+        "195",
+        "196",
+        "197",
+        "198"
+      ],
+      "answer_domain": {
+        "minimum": "0",
+        "maximum": "198",
+        "quantum": "1"
+      },
+      "decimal_places": 0,
+      "dataset": {
+        "rows": []
+      },
+      "model_spec": {},
+      "parameter_basis": [
+        {
+          "parameter_id": "complete_predictive_parameters",
+          "scope_model_hash": "45d9d4fcae26fdd43e272b010ecbbae8f6af72e50cc194dee3275421a65c13fe",
+          "value_or_distribution_ref": {
+            "kind": "count_kernel_v1",
+            "centers": [
+              2,
+              5,
+              10
+            ],
+            "scale": 2.0,
+            "weights": [
+              0.25,
+              0.6,
+              0.15
+            ],
+            "upper": 198
+          },
+          "units": "parties",
+          "role": "predictive_prior",
+          "basis": "JUDGMENT",
+          "rationale": "Official registry/mirror deduplicated Party/date:5 October and6 Nov1-10 submissions, excluding non-Party USA/Yemen. For future8.5day COP window use judgment slow/normal/surge count centers2/5/10, weights25/60/15%, discrete-Laplace scale2. Upper198 is conservative UNFCCC-party universe ceiling, not count of current Paris Parties. No forecast fitted from one conference; all0..198 mass retained. EUone,translationsdeduped. Alreadyfiledparties may update again but past filings not counted as target outcomes.",
+          "uncertainty_method_or_absence": "COMPLETE_HEAVY_TAIL_LAW_AND_UNWEIGHTED_STRUCTURAL_SENSITIVITIES"
+        }
+      ],
+      "limitations": [
+        "Native independent scientific reviewer tool isolation unavailable; source research and deterministic recipes continue.",
+        "Gross/proportional payout, cash forfeiture and inclusive absolute bands require explicit conditional planning.",
+        "Official registry/mirror deduplicated Party/date:5 October and6 Nov1-10 submissions, excluding non-Party USA/Yemen. For future8.5day COP window use judgment slow/normal/surge count centers2/5/10, weights25/60/15%, discrete-Laplace scale2. Upper198 is conservative UNFCCC-party universe ceiling, not count of current Paris Parties. No forecast fitted from one conference; all0..198 mass retained. EUone,translationsdeduped. Alreadyfiledparties may update again but past filings not counted as target outcomes.",
+        "Reporting precision TRANSCRIBED from screenshot. HALF_UP/tie rule remains a conditional computational convention; no official rule verification claimed.",
+        "Independent fresh payout-blind review unavailable. Probabilities are conditional model outputs, not guaranteed accuracy."
+      ],
+      "answer": "5",
+      "data_cutoff": "2026-11-11T12:34:10.411103+00:00",
+      "source_urls": [
+        "https://unfccc.int/NDCREG",
+        "https://raw.githubusercontent.com/openclimatedata/ndcs/master/data/ndcs.csv"
+      ],
+      "fit": {
+        "law": {
+          "kind": "count_kernel_v1",
+          "centers": [
+            2,
+            5,
+            10
+          ],
+          "scale": 2.0,
+          "weights": [
+            0.25,
+            0.6,
+            0.15
+          ],
+          "upper": 198
+        },
+        "recipe": {
+          "kind": "count_kernel_v1",
+          "centers": [
+            2,
+            5,
+            10
+          ],
+          "scale": 2.0,
+          "weights": [
+            0.25,
+            0.6,
+            0.15
+          ],
+          "upper": 198
+        },
+        "parameters": {
+          "complete_predictive_parameters": {
+            "kind": "count_kernel_v1",
+            "centers": [
+              2,
+              5,
+              10
+            ],
+            "scale": 2.0,
+            "weights": [
+              0.25,
+              0.6,
+              0.15
+            ],
+            "upper": 198
+          }
+        },
+        "parameter_basis": [
+          {
+            "parameter_id": "complete_predictive_parameters",
+            "scope_model_hash": "45d9d4fcae26fdd43e272b010ecbbae8f6af72e50cc194dee3275421a65c13fe",
+            "value_or_distribution_ref": {
+              "kind": "count_kernel_v1",
+              "centers": [
+                2,
+                5,
+                10
+              ],
+              "scale": 2.0,
+              "weights": [
+                0.25,
+                0.6,
+                0.15
+              ],
+              "upper": 198
+            },
+            "units": "parties",
+            "role": "predictive_prior",
+            "basis": "JUDGMENT",
+            "rationale": "Official registry/mirror deduplicated Party/date:5 October and6 Nov1-10 submissions, excluding non-Party USA/Yemen. For future8.5day COP window use judgment slow/normal/surge count centers2/5/10, weights25/60/15%, discrete-Laplace scale2. Upper198 is conservative UNFCCC-party universe ceiling, not count of current Paris Parties. No forecast fitted from one conference; all0..198 mass retained. EUone,translationsdeduped. Alreadyfiledparties may update again but past filings not counted as target outcomes.",
+            "uncertainty_method_or_absence": "COMPLETE_HEAVY_TAIL_LAW_AND_UNWEIGHTED_STRUCTURAL_SENSITIVITIES"
+          }
+        ],
+        "diagnostics": {
+          "judgmental": true
+        },
+        "evidence_class": "JUDGMENTAL",
+        "fit_hash": "45d9d4fcae26fdd43e272b010ecbbae8f6af72e50cc194dee3275421a65c13fe"
+      },
+      "publication": {
+        "void_probability": null,
+        "valid_resolution_probability": null,
+        "conditional_case": "GIVEN_VALID_RESOLUTION"
+      },
+      "sensitivity_cases": {
+        "stresses/Q09_cop_surge": {
+          "law": {
+            "kind": "count_kernel_v1",
+            "centers": [
+              10
+            ],
+            "scale": 3.0,
+            "weights": [
+              1.0
+            ],
+            "upper": 198
+          },
+          "payoff": {
+            "reference_stake": 1000,
+            "bullseye_tolerance": "1.2",
+            "partial_tolerance": "4",
+            "bullseye_payout_at_reference_stake": 3000,
+            "partial_payout_at_reference_stake": 2000,
+            "miss_payout_at_reference_stake": 0,
+            "scaling_confirmed": true,
+            "scaling_rule": "proportional",
+            "scaling_confirmation_source": "CONDITIONAL hypothetical planning copy; Round6 rule unverified",
+            "payout_semantics": "gross",
+            "semantics_confirmation_source": "CONDITIONAL gross planning; historical observed-case evidence only"
+          },
+          "answer": "5",
+          "probabilities": {
+            "bullseye": "0.09853823083150850277327063973",
+            "partial_only": "0.3041048715701102119288050306",
+            "miss": "0.5973568975983812852979243297",
+            "void": "0"
+          },
+          "model_spec": {},
+          "parameter_basis": [
+            {
+              "parameter_id": "complete_predictive_parameters",
+              "scope_model_hash": "9a6b9506147449a2b2a65a38b789afd583c336694205fdf37294da7b28ae77e3",
+              "value_or_distribution_ref": {
+                "kind": "count_kernel_v1",
+                "centers": [
+                  10
+                ],
+                "scale": 3.0,
+                "weights": [
+                  1.0
+                ],
+                "upper": 198
+              },
+              "units": "parties",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "Unweighted structural stress: cop_surge. Official registry/mirror deduplicated Party/date:5 October and6 Nov1-10 submissions, excluding non-Party USA/Yemen. For future8.5day COP window use judgment slow/normal/surge count centers2/5/10, weights25/60/15%, discrete-Laplace scale2. Upper198 is conservative UNFCCC-party universe ceiling, not count of current Paris Parties. No forecast fitted from one conference; all0..198 mass retained. EUone,translationsdeduped. Alreadyfiledparties may update again but past filings not counted as target outcomes.",
+              "uncertainty_method_or_absence": "COMPLETE_HEAVY_TAIL_LAW_AND_UNWEIGHTED_STRUCTURAL_SENSITIVITIES"
+            }
+          ]
+        },
+        "stresses/Q09_slow": {
+          "law": {
+            "kind": "count_kernel_v1",
+            "centers": [
+              2
+            ],
+            "scale": 2.0,
+            "weights": [
+              1.0
+            ],
+            "upper": 198
+          },
+          "payoff": {
+            "reference_stake": 1000,
+            "bullseye_tolerance": "1.2",
+            "partial_tolerance": "4",
+            "bullseye_payout_at_reference_stake": 3000,
+            "partial_payout_at_reference_stake": 2000,
+            "miss_payout_at_reference_stake": 0,
+            "scaling_confirmed": true,
+            "scaling_rule": "proportional",
+            "scaling_confirmation_source": "CONDITIONAL hypothetical planning copy; Round6 rule unverified",
+            "payout_semantics": "gross",
+            "semantics_confirmation_source": "CONDITIONAL gross planning; historical observed-case evidence only"
+          },
+          "answer": "5",
+          "probabilities": {
+            "bullseye": "0.2065883615320176398931964730",
+            "partial_only": "0.6755391062814497915708470700",
+            "miss": "0.1178725321865325685359564570",
+            "void": "0"
+          },
+          "model_spec": {},
+          "parameter_basis": [
+            {
+              "parameter_id": "complete_predictive_parameters",
+              "scope_model_hash": "b322dd1ca9d0ca5c8b0bece74f6adfc1e33ece763352b2a78bdf456ed4d9960d",
+              "value_or_distribution_ref": {
+                "kind": "count_kernel_v1",
+                "centers": [
+                  2
+                ],
+                "scale": 2.0,
+                "weights": [
+                  1.0
+                ],
+                "upper": 198
+              },
+              "units": "parties",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "Unweighted structural stress: slow. Official registry/mirror deduplicated Party/date:5 October and6 Nov1-10 submissions, excluding non-Party USA/Yemen. For future8.5day COP window use judgment slow/normal/surge count centers2/5/10, weights25/60/15%, discrete-Laplace scale2. Upper198 is conservative UNFCCC-party universe ceiling, not count of current Paris Parties. No forecast fitted from one conference; all0..198 mass retained. EUone,translationsdeduped. Alreadyfiledparties may update again but past filings not counted as target outcomes.",
+              "uncertainty_method_or_absence": "COMPLETE_HEAVY_TAIL_LAW_AND_UNWEIGHTED_STRUCTURAL_SENSITIVITIES"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "objective": "expected_profit_first",
+  "maximum_expected_profit_sacrifice_fraction": "0.01",
+  "cvar_confidence": "0.95",
+  "minimum_relative_cvar_improvement": "0.05",
+  "planning_coin_quantum": "1",
+  "planning_grid_is_competition_rule": false,
+  "dependence_mode": "independence_assumption",
+  "dependence_status": "PROVISIONAL_UNVERIFIED",
+  "solver_time_limit_seconds": 180,
+  "threshold_status": "proposed_initial_defaults_under_22_October_objective",
+  "official_numerical_writes": false
+}

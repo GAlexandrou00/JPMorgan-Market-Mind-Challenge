@@ -1,0 +1,269 @@
+{
+  "assumptions": {
+    "authorization": "Participant21October: complete research/implementation/allocation autonomously; proposals only, not human approval or submission.",
+    "forecasting_objective": "Credible bullseye coverage, explicit partial return tradeoff and reliability; no optimizer or Kelly.",
+    "independence": "Only conditional branches and explicit within-scenario cash-flow independence; common failures stressed separately.",
+    "kernel": "Empirical normal-kernel smoothing with data-based Silverman bandwidth/floor; not a default single Normal outcome law. Scenario-only targets use declared uniform/discrete branches.",
+    "probability_reliability": "UNCALIBRATED; assumptions, model alternatives and source limitations remain explicit.",
+    "source_cutoff": "2026-10-21T18:52:31.291882+00:00",
+    "state": "No official decision, confidence, stake, approval, implementation job or submission write.",
+    "tail": "Finite reported-outcome grid; KDE tails beyond10 kernel SD folded to edge atoms, theoretical tail approximation below2e-23 per component; bucketed moments approximate. No central-only truncation."
+  },
+  "candidate_answers": [
+    "-2.0",
+    "-1.9",
+    "-1.8",
+    "-1.7",
+    "-1.6",
+    "-1.5",
+    "-1.4",
+    "-1.3",
+    "-1.2",
+    "-1.1",
+    "-1.0",
+    "-0.9",
+    "-0.8",
+    "-0.7",
+    "-0.6",
+    "-0.5",
+    "-0.4",
+    "-0.3",
+    "-0.2",
+    "-0.1",
+    "0.0",
+    "0.1",
+    "0.2",
+    "0.3",
+    "0.4",
+    "0.5",
+    "0.6",
+    "0.7",
+    "0.8",
+    "0.9",
+    "1.0",
+    "1.1",
+    "1.2",
+    "1.3",
+    "1.4",
+    "1.5",
+    "1.6",
+    "1.7",
+    "1.8",
+    "1.9",
+    "2.0",
+    "2.1",
+    "2.2",
+    "2.3",
+    "2.4",
+    "2.5",
+    "2.6",
+    "2.7",
+    "2.8",
+    "2.9",
+    "3.0",
+    "3.1",
+    "3.2",
+    "3.3",
+    "3.4",
+    "3.5",
+    "3.6",
+    "3.7",
+    "3.8",
+    "3.9",
+    "4.0"
+  ],
+  "observations": {
+    "ECB_adjusted_ex_Ireland_qoq": 0.2,
+    "ECB_headline_qoq": 0.3,
+    "prior_year_qoq": 0.3,
+    "qoq": [
+      {
+        "quarter": "2015-Q1",
+        "value": 0.8
+      },
+      {
+        "quarter": "2015-Q2",
+        "value": 0.4
+      },
+      {
+        "quarter": "2015-Q3",
+        "value": 0.4
+      },
+      {
+        "quarter": "2015-Q4",
+        "value": 0.5
+      },
+      {
+        "quarter": "2016-Q1",
+        "value": 0.5
+      },
+      {
+        "quarter": "2016-Q2",
+        "value": 0.2
+      },
+      {
+        "quarter": "2016-Q3",
+        "value": 0.5
+      },
+      {
+        "quarter": "2016-Q4",
+        "value": 0.8
+      },
+      {
+        "quarter": "2017-Q1",
+        "value": 0.8
+      },
+      {
+        "quarter": "2017-Q2",
+        "value": 0.7
+      },
+      {
+        "quarter": "2017-Q3",
+        "value": 0.8
+      },
+      {
+        "quarter": "2017-Q4",
+        "value": 0.8
+      },
+      {
+        "quarter": "2018-Q1",
+        "value": 0.0
+      },
+      {
+        "quarter": "2018-Q2",
+        "value": 0.5
+      },
+      {
+        "quarter": "2018-Q3",
+        "value": 0.2
+      },
+      {
+        "quarter": "2018-Q4",
+        "value": 0.5
+      },
+      {
+        "quarter": "2019-Q1",
+        "value": 0.7
+      },
+      {
+        "quarter": "2019-Q2",
+        "value": 0.3
+      },
+      {
+        "quarter": "2019-Q3",
+        "value": 0.3
+      },
+      {
+        "quarter": "2019-Q4",
+        "value": -0.2
+      },
+      {
+        "quarter": "2020-Q1",
+        "value": -3.1
+      },
+      {
+        "quarter": "2020-Q2",
+        "value": -11.2
+      },
+      {
+        "quarter": "2020-Q3",
+        "value": 11.6
+      },
+      {
+        "quarter": "2020-Q4",
+        "value": 0.3
+      },
+      {
+        "quarter": "2021-Q1",
+        "value": 0.9
+      },
+      {
+        "quarter": "2021-Q2",
+        "value": 2.1
+      },
+      {
+        "quarter": "2021-Q3",
+        "value": 1.9
+      },
+      {
+        "quarter": "2021-Q4",
+        "value": 0.7
+      },
+      {
+        "quarter": "2022-Q1",
+        "value": 0.7
+      },
+      {
+        "quarter": "2022-Q2",
+        "value": 0.9
+      },
+      {
+        "quarter": "2022-Q3",
+        "value": 0.5
+      },
+      {
+        "quarter": "2022-Q4",
+        "value": -0.1
+      },
+      {
+        "quarter": "2023-Q1",
+        "value": -0.2
+      },
+      {
+        "quarter": "2023-Q2",
+        "value": 0.2
+      },
+      {
+        "quarter": "2023-Q3",
+        "value": 0.2
+      },
+      {
+        "quarter": "2023-Q4",
+        "value": 0.1
+      },
+      {
+        "quarter": "2024-Q1",
+        "value": 0.5
+      },
+      {
+        "quarter": "2024-Q2",
+        "value": 0.2
+      },
+      {
+        "quarter": "2024-Q3",
+        "value": 0.6
+      },
+      {
+        "quarter": "2024-Q4",
+        "value": 0.3
+      },
+      {
+        "quarter": "2025-Q1",
+        "value": 0.5
+      },
+      {
+        "quarter": "2025-Q2",
+        "value": 0.0
+      },
+      {
+        "quarter": "2025-Q3",
+        "value": 0.3
+      },
+      {
+        "quarter": "2025-Q4",
+        "value": 0.2
+      },
+      {
+        "quarter": "2026-Q1",
+        "value": 0.0
+      },
+      {
+        "quarter": "2026-Q2",
+        "value": 0.6
+      }
+    ],
+    "yoy_latest": 1.2
+  },
+  "question_id": "Q02",
+  "step": 0.1
+}

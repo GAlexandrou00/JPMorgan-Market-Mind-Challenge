@@ -1,0 +1,854 @@
+{
+  "round": {
+    "number": 5,
+    "complete": true,
+    "started_at": "2026-11-04T17:02:16.263332+00:00",
+    "started_at_kind": "Local intake record creation, not official competition start",
+    "timezone": "Europe/London",
+    "expected_lock_at": "2026-11-04T23:59:00+00:00",
+    "lock_time_confirmed": true,
+    "confirmed_lock_at": "2026-11-04T23:59:00+00:00",
+    "lock_confirmation_source": "data/round_05/evidence/20261104/deadline-emails.json",
+    "lock_confirmation_wording": "Submissions close at Wed, 4 Nov 2026, 23:59 GMT",
+    "lock_confirmation_precision": "Official emails state date/hour/minute; :00 seconds is serialization convention, not independently stated second-level precision.",
+    "definition_updated_at": "2026-11-04T17:02:16.263332+00:00",
+    "intake_scope": "All ten visible official questions captured. Unknown mechanics remain explicit; no forecasts, stakes, approvals or submissions created."
+  },
+  "dashboard_observation": {
+    "questions": 10,
+    "starting_coins": 10000,
+    "available_observed": 10000,
+    "already_staked_observed": 0,
+    "answered_observed": 0,
+    "min_stake": 250,
+    "max_stake": 2500,
+    "points_per_answer": 2,
+    "points_cap": 40,
+    "bonuses_available": 4,
+    "bonuses_earned_observed": 0,
+    "next_bonus": {
+      "question_id": "Q03",
+      "displayed_points": 5,
+      "condition": "UNKNOWN"
+    },
+    "overview_wording_exact": [
+      "Current Round Overview",
+      "Answer at least one question in this round to qualify for a balance update in the next round.",
+      "10,000 unallocated",
+      "0 of 10,000 staked",
+      "0 of 10 answered",
+      "Round 5 of 6 • 0 answered in the round",
+      "THIS ROUND 0 / 40 pts",
+      "BONUSES 0 of 4 earned",
+      "PER ANSWER +2 pts",
+      "NEXT BONUS Q3 +5 pts",
+      "Round cap: 40 pts"
+    ],
+    "confidence_required": true,
+    "confidence_range": [
+      0,
+      100
+    ],
+    "confidence_event": "Within each question-specific partial band, inclusive of bullseyes as a nested event; exact equality convention UNKNOWN",
+    "confidence_scoring_role": "UNKNOWN",
+    "unallocated_coins_lost": null,
+    "unallocated_coins_prior_rule": "Historical competition config says unallocated coins are lost; not reverified by these Round 5 screenshots.",
+    "minimum_answers_for_next_balance": 1,
+    "forecasts_editable_pre_lock": "UNKNOWN from this Round 5 capture; historically transcribed yes",
+    "stakes_editable_pre_lock": "UNKNOWN from this Round 5 capture; historically transcribed yes",
+    "trade_removal_rule_exact": "Trades cannot be fully removed once placed. Minimum stake per trade is 250 coins.",
+    "trade_removal_source": "Earlier live Q01/Q02 accessibility capture; not all screenshot footers visible.",
+    "source_page": "https://jpmorgan.amplifyme.com/",
+    "observed_at": "2026-11-04T16:58:19+00:00",
+    "source_capture": "data/round_05/evidence/20261104/overview-01.png",
+    "timestamp_basis": "Participant screenshot filename; not independently clock-authenticated.",
+    "no_actual_bets_note": "Default stake slider reads 1,000 on blank forms; overview confirms zero trades/answers. Default values are not submitted stakes."
+  },
+  "questions": [
+    {
+      "question_id": "Q01",
+      "title": "Japan Q3 annualised real GDP growth",
+      "wording": "On Monday, November 16, Japan’s Cabinet Office will publish its preliminary estimate of GDP for the third quarter. What will be the official annualised quarter-on-quarter growth rate reported for July to September?",
+      "unit": "percentage_points",
+      "forecast_decimal_places": 1,
+      "input_exact": "Enter your prediction to one decimal place; the figure may be negative, e.g., 1.4% or -0.8%",
+      "resolution": {
+        "authority": "Japan Cabinet Office",
+        "definition": "Resolves on the seasonally adjusted, annualised real GDP growth rate for July–September 2026 as first published in the Cabinet Office’s preliminary estimate on November 16. Later revisions do not change the result.",
+        "scheduled_at": "2026-11-16T08:50:00+09:00",
+        "scheduled_date": "2026-11-16",
+        "first_publication_only": true,
+        "timestamp_basis": "November 16 from question/resolution; 08:50 Tokyo time from Background. Numeric UTC offset is timezone conversion.",
+        "source_url_in_ui": null,
+        "source_link_status": "Authority named; no clickable source URL exposed in captured accessibility text.",
+        "correction_rule_exact": "Later revisions do not change the result."
+      },
+      "background_exact": [
+        "GDP measures the total value of goods and services produced in Japan, adjusted for inflation and seasonality.",
+        "Japan’s headline figure is the annualised rate: the quarter-on-quarter change compounded over four quarters, so it moves roughly four times as much as the plain quarterly change.",
+        "The preliminary estimate is published by the Cabinet Office at 08:50 Tokyo time, about six weeks after the quarter ends.",
+        "A published survey median exists for this figure."
+      ],
+      "confidence_prompt_exact": "How confident are you that your forecast lands within ±1%?",
+      "notes": [
+        "Annualised quarter-on-quarter real growth, not plain quarter-on-quarter growth or year-on-year growth.",
+        "The published survey median is described by the UI; no median was researched or captured in this intake."
+      ],
+      "title_provenance": "Analytical title; official wording below",
+      "analysis_category": "Japan Q3 annualised real GDP growth",
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "0.57",
+        "partial_tolerance": "1",
+        "bullseye_payout_at_reference_stake": 2500,
+        "partial_payout_at_reference_stake": 1750,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±0.57%",
+        "partial_display_exact": "within ±1%",
+        "promotional_badge_exact": "Earn up to 1.5x",
+        "miss_display_exact": "0 • stake lost",
+        "planning_evidence": "docs/round4_intake_20261023/payout-audit.json; prior observed-case audit supports proportional gross returns. This is not new universal Round 5 verification.",
+        "band_interpretation_status": "Numeric tolerances transcribed exactly; absolute-error interpretation is a planning convention. Endpoint inclusivity and any relative-band semantics are not explicitly specified in screenshots."
+      },
+      "confidence_range": [
+        0,
+        100
+      ],
+      "confidence_required": true,
+      "confidence_initial_status_exact": "Not set — drag to answer",
+      "confidence_endpoint_labels_exact": [
+        "Not at all (0)",
+        "Certain (100)"
+      ],
+      "confidence_event": "Within partial tolerance, including bullseyes",
+      "stake_initial_reference": 1000,
+      "min_stake": 250,
+      "max_stake": 2500,
+      "bonus": "UNKNOWN; overview next bonus Q3 +5 pts, condition and other eligible question identities unverified",
+      "source": {
+        "document": "data/round_05/official-intake-reference.json",
+        "section": "Q01",
+        "source_page": "https://jpmorgan.amplifyme.com/",
+        "accessed_at": "2026-11-04T16:56:53+00:00",
+        "timestamp_basis": "Screenshot filename supplied by participant; Europe/London is GMT on this date. Not independently clock-authenticated.",
+        "screenshot": "data/round_05/evidence/20261104/Q01.png",
+        "method": "Participant-supplied full-resolution screenshot, visually transcribed; no competition input by assistant.",
+        "transcribed_at": "2026-11-04T17:02:16.263332+00:00"
+      },
+      "analysis_path": "questions/q01_japan_gdp/analysis.md"
+    },
+    {
+      "question_id": "Q02",
+      "title": "Mexico October headline annual INPC inflation",
+      "wording": "On Monday, November 9, Mexico’s national statistics institute, INEGI, will publish consumer price inflation for October. What will be the official headline annual inflation rate reported for October?",
+      "unit": "percentage_points",
+      "forecast_decimal_places": 2,
+      "input_exact": "Enter your prediction to two decimal places, e.g., 3.76%",
+      "resolution": {
+        "authority": "INEGI",
+        "definition": "Resolves on the headline annual INPC inflation rate for October 2026 as first published by INEGI on November 9, to two decimal places. Later revisions do not change the result.",
+        "scheduled_at": "2026-11-09T06:00:00-06:00",
+        "scheduled_date": "2026-11-09",
+        "first_publication_only": true,
+        "timestamp_basis": "November 9 from question/resolution; 06:00 Mexico City time from Background. Numeric UTC offset is timezone conversion.",
+        "source_url_in_ui": null,
+        "source_link_status": "Authority named; no clickable source URL exposed in captured accessibility text.",
+        "correction_rule_exact": "Later revisions do not change the result."
+      },
+      "background_exact": [
+        "The National Consumer Price Index (INPC) measures the change in prices paid by Mexican households for a basket of goods and services.",
+        "INEGI publishes the annual rate to two decimal places at 06:00 Mexico City time.",
+        "The Bank of Mexico targets 3% inflation, with a tolerance band of one percentage point either side.",
+        "A published survey median exists for this figure."
+      ],
+      "confidence_prompt_exact": "How confident are you that your forecast lands within ±0.1%?",
+      "notes": [
+        "Headline annual October rate, not core, monthly or fortnightly inflation.",
+        "Two-decimal input precision does not establish statistical precision."
+      ],
+      "title_provenance": "Analytical title; official wording below",
+      "analysis_category": "Mexico October headline annual INPC inflation",
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "0.06",
+        "partial_tolerance": "0.1",
+        "bullseye_payout_at_reference_stake": 2500,
+        "partial_payout_at_reference_stake": 1750,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±0.06%",
+        "partial_display_exact": "within ±0.1%",
+        "promotional_badge_exact": "Earn up to 1.5x",
+        "miss_display_exact": "0 • stake lost",
+        "planning_evidence": "docs/round4_intake_20261023/payout-audit.json; prior observed-case audit supports proportional gross returns. This is not new universal Round 5 verification.",
+        "band_interpretation_status": "Numeric tolerances transcribed exactly; absolute-error interpretation is a planning convention. Endpoint inclusivity and any relative-band semantics are not explicitly specified in screenshots."
+      },
+      "confidence_range": [
+        0,
+        100
+      ],
+      "confidence_required": true,
+      "confidence_initial_status_exact": "Not set — drag to answer",
+      "confidence_endpoint_labels_exact": [
+        "Not at all (0)",
+        "Certain (100)"
+      ],
+      "confidence_event": "Within partial tolerance, including bullseyes",
+      "stake_initial_reference": 1000,
+      "min_stake": 250,
+      "max_stake": 2500,
+      "bonus": "UNKNOWN; overview next bonus Q3 +5 pts, condition and other eligible question identities unverified",
+      "source": {
+        "document": "data/round_05/official-intake-reference.json",
+        "section": "Q02",
+        "source_page": "https://jpmorgan.amplifyme.com/",
+        "accessed_at": "2026-11-04T16:57:01+00:00",
+        "timestamp_basis": "Screenshot filename supplied by participant; Europe/London is GMT on this date. Not independently clock-authenticated.",
+        "screenshot": "data/round_05/evidence/20261104/Q02.png",
+        "method": "Participant-supplied full-resolution screenshot, visually transcribed; no competition input by assistant.",
+        "transcribed_at": "2026-11-04T17:02:16.263332+00:00"
+      },
+      "analysis_path": "questions/q02_mexico_inflation/analysis.md"
+    },
+    {
+      "question_id": "Q03",
+      "title": "Cboe equity put/call ratio on November 9",
+      "wording": "Investors buy put options to protect against falls and call options to bet on rises, so the ratio of the two is a daily gauge of nervousness. What will be the Cboe equity put/call ratio on Monday, November 9?",
+      "unit": "ratio",
+      "forecast_decimal_places": 2,
+      "input_exact": "Enter your prediction to two decimal places, e.g., 0.62",
+      "resolution": {
+        "authority": "Cboe",
+        "definition": "Resolves on the “Equity Put/Call Ratio” for Monday, November 9, as published on Cboe’s US options daily market statistics page, to two decimal places.",
+        "scheduled_at": null,
+        "scheduled_date": "2026-11-09",
+        "first_publication_only": null,
+        "source_url_in_ui": null,
+        "source_link_status": "Authority/publication named in screenshot; no source URL visible. Clickable destination, if any, is not established by screenshots.",
+        "timestamp_basis": "Date/time from question and Background; numeric offset is local timezone conversion. Null scheduled_at means exact publication clock UNKNOWN.",
+        "correction_rule_exact": "UNKNOWN; no explicit later-revision rule visible."
+      },
+      "background_exact": [
+        "The equity put/call ratio is the volume of put options divided by the volume of call options traded on individual US stocks during the day; November 9 has no major scheduled US data release.",
+        "A ratio above 1.00 means more puts than calls traded; most days it sits well below that, because calls are traded more heavily on single stocks.",
+        "Cboe publishes the ratio for each trading day on its free daily market statistics page, after the close.",
+        "No consensus forecast is published for the ratio."
+      ],
+      "confidence_prompt_exact": "How confident are you that your forecast lands within ±0.07?",
+      "notes": [
+        "Equity-only ratio; do not substitute total, index or ETF put/call ratios.",
+        "UI says after the close; exact publication clock and correction treatment UNKNOWN.",
+        "UI assertion about no major scheduled US release needs independent calendar verification in research.",
+        "Overview displays next bonus Q3 +5 pts; its earning condition is UNKNOWN."
+      ],
+      "title_provenance": "Analytical title; official wording below",
+      "analysis_category": "Cboe equity put/call ratio on November 9",
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "0.04",
+        "partial_tolerance": "0.07",
+        "bullseye_payout_at_reference_stake": 2500,
+        "partial_payout_at_reference_stake": 1750,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±0.04",
+        "partial_display_exact": "within ±0.07",
+        "promotional_badge_exact": "Earn up to 1.5x",
+        "miss_display_exact": "0 • stake lost",
+        "planning_evidence": "docs/round4_intake_20261023/payout-audit.json; prior observed-case audit supports proportional gross returns. This is not new universal Round 5 verification.",
+        "band_interpretation_status": "Numeric tolerances transcribed exactly; absolute-error interpretation is a planning convention. Endpoint inclusivity and any relative-band semantics are not explicitly specified in screenshots."
+      },
+      "confidence_range": [
+        0,
+        100
+      ],
+      "confidence_required": true,
+      "confidence_initial_status_exact": "Not set — drag to answer",
+      "confidence_endpoint_labels_exact": [
+        "Not at all (0)",
+        "Certain (100)"
+      ],
+      "confidence_event": "Within partial tolerance, including bullseyes",
+      "stake_initial_reference": 1000,
+      "min_stake": 250,
+      "max_stake": 2500,
+      "bonus": "UNKNOWN; overview next bonus Q3 +5 pts, condition and other eligible question identities unverified",
+      "source": {
+        "document": "data/round_05/official-intake-reference.json",
+        "section": "Q03",
+        "source_page": "https://jpmorgan.amplifyme.com/",
+        "accessed_at": "2026-11-04T16:57:10+00:00",
+        "timestamp_basis": "Screenshot filename supplied by participant; Europe/London is GMT on this date. Not independently clock-authenticated.",
+        "screenshot": "data/round_05/evidence/20261104/Q03.png",
+        "method": "Participant-supplied full-resolution screenshot, visually transcribed; no competition input by assistant.",
+        "transcribed_at": "2026-11-04T17:02:16.263332+00:00"
+      },
+      "analysis_path": "questions/q03_equity_put_call_ratio/analysis.md"
+    },
+    {
+      "question_id": "Q04",
+      "title": "Saudi October crude production: direct minus secondary",
+      "wording": "OPEC publishes two estimates of each member’s oil output every month: the figure the country reports itself, and an estimate from independent “secondary sources” such as tanker trackers and agencies. In the November Monthly Oil Market Report, what will be the gap between Saudi Arabia’s October crude production as reported by Saudi Arabia and as estimated by secondary sources?",
+      "unit": "thousand_barrels_per_day",
+      "forecast_decimal_places": 0,
+      "input_exact": "Enter your prediction in thousand barrels per day, as a whole number; negative if Saudi Arabia’s own figure is lower, e.g., 45 or -20",
+      "resolution": {
+        "authority": "OPEC",
+        "definition": "Resolves on OPEC’s November 2026 Monthly Oil Market Report. The result is Saudi Arabia’s October crude oil production based on direct communication minus its October production based on secondary sources, in thousand barrels per day.",
+        "scheduled_at": null,
+        "scheduled_date": "2026-11-12",
+        "first_publication_only": null,
+        "source_url_in_ui": null,
+        "source_link_status": "Authority/publication named in screenshot; no source URL visible. Clickable destination, if any, is not established by screenshots.",
+        "timestamp_basis": "Date/time from question and Background; numeric offset is local timezone conversion. Null scheduled_at means exact publication clock UNKNOWN.",
+        "correction_rule_exact": "UNKNOWN; no explicit later-revision rule visible."
+      },
+      "background_exact": [
+        "OPEC’s Monthly Oil Market Report for November is published on Thursday, November 12, and covers production in October.",
+        "It contains two production tables: one “based on direct communication” from each member, and one “based on secondary sources”.",
+        "The two often differ, and the size of the gap is watched as a sign of how closely members are sticking to their output targets.",
+        "No consensus forecast is published for the gap."
+      ],
+      "confidence_prompt_exact": "How confident are you that your forecast lands within ±41?",
+      "notes": [
+        "Signed difference, direct communication minus secondary sources; not absolute gap, month-on-month change or production level.",
+        "Use the October columns in the November report for both tables; account for source-table units.",
+        "Publication clock, missing direct-communication handling and correction/revision rules UNKNOWN."
+      ],
+      "title_provenance": "Analytical title; official wording below",
+      "analysis_category": "Saudi October crude production: direct minus secondary",
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "14",
+        "partial_tolerance": "41",
+        "bullseye_payout_at_reference_stake": 3000,
+        "partial_payout_at_reference_stake": 2000,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±14",
+        "partial_display_exact": "within ±41",
+        "promotional_badge_exact": "Earn up to 2x",
+        "miss_display_exact": "0 • stake lost",
+        "planning_evidence": "docs/round4_intake_20261023/payout-audit.json; prior observed-case audit supports proportional gross returns. This is not new universal Round 5 verification.",
+        "band_interpretation_status": "Numeric tolerances transcribed exactly; absolute-error interpretation is a planning convention. Endpoint inclusivity and any relative-band semantics are not explicitly specified in screenshots."
+      },
+      "confidence_range": [
+        0,
+        100
+      ],
+      "confidence_required": true,
+      "confidence_initial_status_exact": "Not set — drag to answer",
+      "confidence_endpoint_labels_exact": [
+        "Not at all (0)",
+        "Certain (100)"
+      ],
+      "confidence_event": "Within partial tolerance, including bullseyes",
+      "stake_initial_reference": 1000,
+      "min_stake": 250,
+      "max_stake": 2500,
+      "bonus": "UNKNOWN; overview next bonus Q3 +5 pts, condition and other eligible question identities unverified",
+      "source": {
+        "document": "data/round_05/official-intake-reference.json",
+        "section": "Q04",
+        "source_page": "https://jpmorgan.amplifyme.com/",
+        "accessed_at": "2026-11-04T16:57:22+00:00",
+        "timestamp_basis": "Screenshot filename supplied by participant; Europe/London is GMT on this date. Not independently clock-authenticated.",
+        "screenshot": "data/round_05/evidence/20261104/Q04.png",
+        "method": "Participant-supplied full-resolution screenshot, visually transcribed; no competition input by assistant.",
+        "transcribed_at": "2026-11-04T17:02:16.263332+00:00"
+      },
+      "analysis_path": "questions/q04_saudi_oil_production_gap/analysis.md"
+    },
+    {
+      "question_id": "Q05",
+      "title": "Count of Chinese cities with October new-home price declines",
+      "wording": "China’s National Bureau of Statistics tracks new home prices in 70 large and medium-sized cities every month. Of those 70 cities, how many will record a month-on-month fall in new home prices in October?",
+      "unit": "cities",
+      "forecast_decimal_places": 0,
+      "input_exact": "Enter your prediction as a whole number from 0 to 70, e.g., 52",
+      "resolution": {
+        "authority": "National Bureau of Statistics of China",
+        "definition": "Resolves on the National Bureau of Statistics’ release of October 2026 sales price indices for 70 large and medium-sized cities, published November 16. The result is the number of cities whose month-on-month index for newly built commercial residential buildings is below 100.0; a reading of exactly 100.0 does not count as a fall.",
+        "scheduled_at": "2026-11-16T09:30:00+08:00",
+        "scheduled_date": "2026-11-16",
+        "first_publication_only": null,
+        "source_url_in_ui": null,
+        "source_link_status": "Authority/publication named in screenshot; no source URL visible. Clickable destination, if any, is not established by screenshots.",
+        "timestamp_basis": "Date/time from question and Background; numeric offset is local timezone conversion. Null scheduled_at means exact publication clock UNKNOWN.",
+        "correction_rule_exact": "UNKNOWN; no explicit later-revision rule visible."
+      },
+      "background_exact": [
+        "The survey covers newly built commercial residential properties in 70 cities, from Beijing and Shanghai to smaller provincial centres.",
+        "For each city, the Bureau publishes a month-on-month price index where 100.0 means no change; below 100.0 is a fall.",
+        "The October figures are published by the National Bureau of Statistics at 09:30 Beijing time on Monday, November 16, alongside China’s monthly activity data.",
+        "This question counts cities, not the size of the falls."
+      ],
+      "confidence_prompt_exact": "How confident are you that your forecast lands within ±6?",
+      "notes": [
+        "Integer support 0–70. Count published new-build month-on-month index <100.0; equality excluded explicitly.",
+        "Do not use existing-home, year-on-year, average price change or inferred unrounded city movements.",
+        "Source first-publication/correction treatment UNKNOWN; only Q1/Q2 explicitly exclude later revisions."
+      ],
+      "title_provenance": "Analytical title; official wording below",
+      "analysis_category": "Count of Chinese cities with October new-home price declines",
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "1",
+        "partial_tolerance": "6",
+        "bullseye_payout_at_reference_stake": 3000,
+        "partial_payout_at_reference_stake": 2000,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±1",
+        "partial_display_exact": "within ±6",
+        "promotional_badge_exact": "Earn up to 2x",
+        "miss_display_exact": "0 • stake lost",
+        "planning_evidence": "docs/round4_intake_20261023/payout-audit.json; prior observed-case audit supports proportional gross returns. This is not new universal Round 5 verification.",
+        "band_interpretation_status": "Numeric tolerances transcribed exactly; absolute-error interpretation is a planning convention. Endpoint inclusivity and any relative-band semantics are not explicitly specified in screenshots."
+      },
+      "confidence_range": [
+        0,
+        100
+      ],
+      "confidence_required": true,
+      "confidence_initial_status_exact": "Not set — drag to answer",
+      "confidence_endpoint_labels_exact": [
+        "Not at all (0)",
+        "Certain (100)"
+      ],
+      "confidence_event": "Within partial tolerance, including bullseyes",
+      "stake_initial_reference": 1000,
+      "min_stake": 250,
+      "max_stake": 2500,
+      "bonus": "UNKNOWN; overview next bonus Q3 +5 pts, condition and other eligible question identities unverified",
+      "source": {
+        "document": "data/round_05/official-intake-reference.json",
+        "section": "Q05",
+        "source_page": "https://jpmorgan.amplifyme.com/",
+        "accessed_at": "2026-11-04T16:57:29+00:00",
+        "timestamp_basis": "Screenshot filename supplied by participant; Europe/London is GMT on this date. Not independently clock-authenticated.",
+        "screenshot": "data/round_05/evidence/20261104/Q05.png",
+        "method": "Participant-supplied full-resolution screenshot, visually transcribed; no competition input by assistant.",
+        "transcribed_at": "2026-11-04T17:02:16.263332+00:00"
+      },
+      "input_range": [
+        0,
+        70
+      ],
+      "analysis_path": "questions/q05_china_home_price_declines/analysis.md"
+    },
+    {
+      "question_id": "Q06",
+      "title": "Weekly change in India total foreign exchange reserves",
+      "wording": "India holds one of the world’s largest stocks of foreign exchange reserves, and the Reserve Bank of India uses them to steady the rupee. The RBI publishes the total every Friday. By how much will India’s total foreign exchange reserves change in the week ending Friday, November 6, as reported by the RBI on Friday, November 13?",
+      "unit": "usd_billions",
+      "forecast_decimal_places": 1,
+      "input_exact": "Enter your prediction in US$ billions to one decimal place; negative if reserves fell, e.g., -2.4 or 1.8",
+      "resolution": {
+        "authority": "Reserve Bank of India",
+        "definition": "Resolves on the weekly variation in India’s total foreign exchange reserves for the week ending November 6, 2026, in US dollars, as published in the RBI’s Weekly Statistical Supplement on November 13. The figure, reported in US$ millions, is converted to billions and rounded to one decimal place.",
+        "scheduled_at": "2026-11-13T17:00:00+05:30",
+        "scheduled_date": "2026-11-13",
+        "first_publication_only": null,
+        "source_url_in_ui": null,
+        "source_link_status": "Authority/publication named in screenshot; no source URL visible. Clickable destination, if any, is not established by screenshots.",
+        "timestamp_basis": "Date/time from question and Background; numeric offset is local timezone conversion. Null scheduled_at means exact publication clock UNKNOWN.",
+        "correction_rule_exact": "UNKNOWN; no explicit later-revision rule visible."
+      },
+      "background_exact": [
+        "Foreign exchange reserves are the foreign currency, gold, Special Drawing Rights and IMF position held by a central bank.",
+        "The RBI publishes the level and the change over the week every Friday at 17:00 India time, in its Weekly Statistical Supplement, for the week ending the previous Friday.",
+        "Reserves rise or fall when the RBI buys or sells dollars to manage the rupee, and when the value of its other currencies and gold moves against the dollar.",
+        "No consensus forecast is published for the weekly change."
+      ],
+      "confidence_prompt_exact": "How confident are you that your forecast lands within ±3?",
+      "notes": [
+        "Total reserves variation, not foreign currency assets alone or reserve level.",
+        "Observation week ends November 6; publication is November 13. Published US$ millions /1000, then round to one decimal.",
+        "Publication-vintage/correction treatment and exact rounding tie rule UNKNOWN."
+      ],
+      "title_provenance": "Analytical title; official wording below",
+      "analysis_category": "Weekly change in India total foreign exchange reserves",
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "0.4",
+        "partial_tolerance": "3",
+        "bullseye_payout_at_reference_stake": 3500,
+        "partial_payout_at_reference_stake": 2250,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±0.4",
+        "partial_display_exact": "within ±3",
+        "promotional_badge_exact": "Earn up to 2.5x",
+        "miss_display_exact": "0 • stake lost",
+        "planning_evidence": "docs/round4_intake_20261023/payout-audit.json; prior observed-case audit supports proportional gross returns. This is not new universal Round 5 verification.",
+        "band_interpretation_status": "Numeric tolerances transcribed exactly; absolute-error interpretation is a planning convention. Endpoint inclusivity and any relative-band semantics are not explicitly specified in screenshots."
+      },
+      "confidence_range": [
+        0,
+        100
+      ],
+      "confidence_required": true,
+      "confidence_initial_status_exact": "Not set — drag to answer",
+      "confidence_endpoint_labels_exact": [
+        "Not at all (0)",
+        "Certain (100)"
+      ],
+      "confidence_event": "Within partial tolerance, including bullseyes",
+      "stake_initial_reference": 1000,
+      "min_stake": 250,
+      "max_stake": 2500,
+      "bonus": "UNKNOWN; overview next bonus Q3 +5 pts, condition and other eligible question identities unverified",
+      "source": {
+        "document": "data/round_05/official-intake-reference.json",
+        "section": "Q06",
+        "source_page": "https://jpmorgan.amplifyme.com/",
+        "accessed_at": "2026-11-04T16:57:35+00:00",
+        "timestamp_basis": "Screenshot filename supplied by participant; Europe/London is GMT on this date. Not independently clock-authenticated.",
+        "screenshot": "data/round_05/evidence/20261104/Q06.png",
+        "method": "Participant-supplied full-resolution screenshot, visually transcribed; no competition input by assistant.",
+        "transcribed_at": "2026-11-04T17:02:16.263332+00:00"
+      },
+      "analysis_path": "questions/q06_india_fx_reserve_change/analysis.md"
+    },
+    {
+      "question_id": "Q07",
+      "title": "SCFI composite percentage change November 6 to 13",
+      "wording": "The Shanghai Containerized Freight Index (SCFI) tracks what it costs to ship a container out of Shanghai to ports around the world, and it is published every Friday. By what percentage will the SCFI composite index change between its publication on Friday, November 6 and its publication on Friday, November 13?",
+      "unit": "percentage_points",
+      "forecast_decimal_places": 1,
+      "input_exact": "Enter your prediction as a percentage to one decimal place; negative if rates fall, e.g., -3.2 or 4.5",
+      "resolution": {
+        "authority": "Shanghai Shipping Exchange",
+        "definition": "Resolves on the SCFI composite index published by the Shanghai Shipping Exchange on Friday, November 13, compared with the composite published on Friday, November 6. The result is the percentage change between the two, to one decimal place.",
+        "scheduled_at": "2026-11-13T15:00:00+08:00",
+        "scheduled_date": "2026-11-13",
+        "first_publication_only": null,
+        "source_url_in_ui": null,
+        "source_link_status": "Authority/publication named in screenshot; no source URL visible. Clickable destination, if any, is not established by screenshots.",
+        "timestamp_basis": "Date/time from question and Background; numeric offset is local timezone conversion. Null scheduled_at means exact publication clock UNKNOWN.",
+        "correction_rule_exact": "UNKNOWN; no explicit later-revision rule visible.",
+        "scheduled_at_precision": "Approximate: Background says around 15:00 Beijing time; timestamp is representative only."
+      },
+      "background_exact": [
+        "Most manufactured goods travel by container ship, so freight rates are an early signal of global trade demand and of disruption at sea.",
+        "The Shanghai Shipping Exchange publishes the SCFI every Friday at around 15:00 Beijing time, covering spot rates on 15 routes, from Shanghai to Europe, the US, the Middle East and elsewhere.",
+        "The composite index is a weighted average of those routes and can move several percent in a week when carriers raise or cut prices.",
+        "No consensus forecast is published for the weekly change."
+      ],
+      "confidence_prompt_exact": "How confident are you that your forecast lands within ±3%?",
+      "notes": [
+        "Target derived from two future publications; November 6 denominator is not yet observed at lock.",
+        "Composite SCFI, not CCFI, SCFIS, a route subindex or an absolute point difference.",
+        "15:00 Beijing is approximate (“around”), not a precise promised release time.",
+        "Percentage-change interpretation 100*(Nov13/Nov6-1); tie rounding and correction rules UNKNOWN."
+      ],
+      "title_provenance": "Analytical title; official wording below",
+      "analysis_category": "SCFI composite percentage change November 6 to 13",
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "1.7",
+        "partial_tolerance": "3",
+        "bullseye_payout_at_reference_stake": 2500,
+        "partial_payout_at_reference_stake": 1750,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±1.7%",
+        "partial_display_exact": "within ±3%",
+        "promotional_badge_exact": "Earn up to 1.5x",
+        "miss_display_exact": "0 • stake lost",
+        "planning_evidence": "docs/round4_intake_20261023/payout-audit.json; prior observed-case audit supports proportional gross returns. This is not new universal Round 5 verification.",
+        "band_interpretation_status": "Numeric tolerances transcribed exactly; absolute-error interpretation is a planning convention. Endpoint inclusivity and any relative-band semantics are not explicitly specified in screenshots."
+      },
+      "confidence_range": [
+        0,
+        100
+      ],
+      "confidence_required": true,
+      "confidence_initial_status_exact": "Not set — drag to answer",
+      "confidence_endpoint_labels_exact": [
+        "Not at all (0)",
+        "Certain (100)"
+      ],
+      "confidence_event": "Within partial tolerance, including bullseyes",
+      "stake_initial_reference": 1000,
+      "min_stake": 250,
+      "max_stake": 2500,
+      "bonus": "UNKNOWN; overview next bonus Q3 +5 pts, condition and other eligible question identities unverified",
+      "source": {
+        "document": "data/round_05/official-intake-reference.json",
+        "section": "Q07",
+        "source_page": "https://jpmorgan.amplifyme.com/",
+        "accessed_at": "2026-11-04T16:57:42+00:00",
+        "timestamp_basis": "Screenshot filename supplied by participant; Europe/London is GMT on this date. Not independently clock-authenticated.",
+        "screenshot": "data/round_05/evidence/20261104/Q07.png",
+        "method": "Participant-supplied full-resolution screenshot, visually transcribed; no competition input by assistant.",
+        "transcribed_at": "2026-11-04T17:02:16.263332+00:00"
+      },
+      "analysis_path": "questions/q07_scfi_freight_index_change/analysis.md"
+    },
+    {
+      "question_id": "Q08",
+      "title": "Five-day total net southbound Stock Connect buying",
+      "wording": "Through the Stock Connect scheme, investors in mainland China can buy shares listed in Hong Kong, and their buying has become one of the biggest forces in the Hong Kong market. What will be the total net southbound buying through Stock Connect over the five trading days from Monday, November 9 to Friday, November 13, in Hong Kong dollar billions?",
+      "unit": "hkd_billions",
+      "forecast_decimal_places": 1,
+      "input_exact": "Enter your prediction in HK$ billions to one decimal place; negative if mainland investors were net sellers, e.g., 42.5 or -6.0",
+      "resolution": {
+        "authority": "Hong Kong Exchanges and Clearing (HKEX)",
+        "definition": "Resolves on HKEX’s daily Stock Connect statistics for November 9 to 13, 2026. For each day, southbound net buying is buy turnover minus sell turnover, combined across the Shanghai and Shenzhen connects; the result is the sum of the five days, in HK$ billions to one decimal place.",
+        "scheduled_at": null,
+        "scheduled_date": "2026-11-13",
+        "first_publication_only": null,
+        "source_url_in_ui": null,
+        "source_link_status": "Authority/publication named in screenshot; no source URL visible. Clickable destination, if any, is not established by screenshots.",
+        "timestamp_basis": "Date/time from question and Background; numeric offset is local timezone conversion. Null scheduled_at means exact publication clock UNKNOWN.",
+        "correction_rule_exact": "UNKNOWN; no explicit later-revision rule visible."
+      },
+      "background_exact": [
+        "Stock Connect links the Shanghai and Shenzhen stock exchanges with Hong Kong; “southbound” trading is mainland investors buying and selling Hong Kong-listed shares.",
+        "Net buying is the value of shares bought minus the value sold on the day.",
+        "Hong Kong Exchanges and Clearing (HKEX) publishes southbound buy and sell turnover for each trading day, free, on its website.",
+        "No consensus forecast is published for these flows."
+      ],
+      "confidence_prompt_exact": "How confident are you that your forecast lands within ±18?",
+      "notes": [
+        "Sum Shanghai + Shenzhen, buy turnover minus sell turnover, across all five dates; not northbound or quota balance.",
+        "Convert turnover source units to HK$ billions before final one-decimal reporting.",
+        "Exact final publication clock, unexpected holiday handling, correction rules and rounding ties UNKNOWN."
+      ],
+      "title_provenance": "Analytical title; official wording below",
+      "analysis_category": "Five-day total net southbound Stock Connect buying",
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "5.6",
+        "partial_tolerance": "18",
+        "bullseye_payout_at_reference_stake": 3000,
+        "partial_payout_at_reference_stake": 2000,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±5.6",
+        "partial_display_exact": "within ±18",
+        "promotional_badge_exact": "Earn up to 2x",
+        "miss_display_exact": "0 • stake lost",
+        "planning_evidence": "docs/round4_intake_20261023/payout-audit.json; prior observed-case audit supports proportional gross returns. This is not new universal Round 5 verification.",
+        "band_interpretation_status": "Numeric tolerances transcribed exactly; absolute-error interpretation is a planning convention. Endpoint inclusivity and any relative-band semantics are not explicitly specified in screenshots."
+      },
+      "confidence_range": [
+        0,
+        100
+      ],
+      "confidence_required": true,
+      "confidence_initial_status_exact": "Not set — drag to answer",
+      "confidence_endpoint_labels_exact": [
+        "Not at all (0)",
+        "Certain (100)"
+      ],
+      "confidence_event": "Within partial tolerance, including bullseyes",
+      "stake_initial_reference": 1000,
+      "min_stake": 250,
+      "max_stake": 2500,
+      "bonus": "UNKNOWN; overview next bonus Q3 +5 pts, condition and other eligible question identities unverified",
+      "source": {
+        "document": "data/round_05/official-intake-reference.json",
+        "section": "Q08",
+        "source_page": "https://jpmorgan.amplifyme.com/",
+        "accessed_at": "2026-11-04T16:57:51+00:00",
+        "timestamp_basis": "Screenshot filename supplied by participant; Europe/London is GMT on this date. Not independently clock-authenticated.",
+        "screenshot": "data/round_05/evidence/20261104/Q08.png",
+        "method": "Participant-supplied full-resolution screenshot, visually transcribed; no competition input by assistant.",
+        "transcribed_at": "2026-11-04T17:02:16.263332+00:00"
+      },
+      "analysis_path": "questions/q08_southbound_stock_connect_flows/analysis.md"
+    },
+    {
+      "question_id": "Q09",
+      "title": "Korean November 1–10 semiconductor export growth",
+      "wording": "South Korea publishes export figures for the first ten days of every month, an early read on global demand for memory chips. What will be the year-on-year percentage change in semiconductor exports for November 1 to 10, as reported by the Korea Customs Service on Wednesday, November 11?",
+      "unit": "percentage_points",
+      "forecast_decimal_places": 1,
+      "input_exact": "Enter your prediction to one decimal place; negative if exports fell, e.g., 38.5",
+      "resolution": {
+        "authority": "Korea Customs Service",
+        "definition": "Resolves on the year-on-year percentage change in semiconductor exports for November 1–10, 2026, as published in the Korea Customs Service’s preliminary ten-day trade release on November 11, to one decimal place.",
+        "scheduled_at": null,
+        "scheduled_date": "2026-11-11",
+        "first_publication_only": null,
+        "source_url_in_ui": null,
+        "source_link_status": "Authority/publication named in screenshot; no source URL visible. Clickable destination, if any, is not established by screenshots.",
+        "timestamp_basis": "Date/time from question and Background; numeric offset is local timezone conversion. Null scheduled_at means exact publication clock UNKNOWN.",
+        "correction_rule_exact": "UNKNOWN; no explicit later-revision rule visible."
+      },
+      "background_exact": [
+        "Semiconductors are South Korea’s largest export, led by memory chips from Samsung Electronics and SK Hynix.",
+        "The Korea Customs Service publishes preliminary exports for the first ten days of each month on the 11th, broken down by product.",
+        "The year-on-year change compares November 1–10, 2026 with the same days in 2025; the number of working days can differ between the two periods.",
+        "No consensus forecast is published for the ten-day figure."
+      ],
+      "confidence_prompt_exact": "How confident are you that your forecast lands within ±20%?",
+      "notes": [
+        "Product-specific unadjusted year-on-year ten-day export value change; not total exports, full month or per-working-day growth.",
+        "Preserve large distinction between ±2.6 bullseye and ±20 partial; a high partial probability does not imply bullseye certainty.",
+        "Publication clock UNKNOWN. Preliminary release named, but correction/revision treatment not explicitly stated."
+      ],
+      "title_provenance": "Analytical title; official wording below",
+      "analysis_category": "Korean November 1–10 semiconductor export growth",
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "2.6",
+        "partial_tolerance": "20",
+        "bullseye_payout_at_reference_stake": 3500,
+        "partial_payout_at_reference_stake": 2250,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±2.6%",
+        "partial_display_exact": "within ±20%",
+        "promotional_badge_exact": "Earn up to 2.5x",
+        "miss_display_exact": "0 • stake lost",
+        "planning_evidence": "docs/round4_intake_20261023/payout-audit.json; prior observed-case audit supports proportional gross returns. This is not new universal Round 5 verification.",
+        "band_interpretation_status": "Numeric tolerances transcribed exactly; absolute-error interpretation is a planning convention. Endpoint inclusivity and any relative-band semantics are not explicitly specified in screenshots."
+      },
+      "confidence_range": [
+        0,
+        100
+      ],
+      "confidence_required": true,
+      "confidence_initial_status_exact": "Not set — drag to answer",
+      "confidence_endpoint_labels_exact": [
+        "Not at all (0)",
+        "Certain (100)"
+      ],
+      "confidence_event": "Within partial tolerance, including bullseyes",
+      "stake_initial_reference": 1000,
+      "min_stake": 250,
+      "max_stake": 2500,
+      "bonus": "UNKNOWN; overview next bonus Q3 +5 pts, condition and other eligible question identities unverified",
+      "source": {
+        "document": "data/round_05/official-intake-reference.json",
+        "section": "Q09",
+        "source_page": "https://jpmorgan.amplifyme.com/",
+        "accessed_at": "2026-11-04T16:58:02+00:00",
+        "timestamp_basis": "Screenshot filename supplied by participant; Europe/London is GMT on this date. Not independently clock-authenticated.",
+        "screenshot": "data/round_05/evidence/20261104/Q09.png",
+        "method": "Participant-supplied full-resolution screenshot, visually transcribed; no competition input by assistant.",
+        "transcribed_at": "2026-11-04T17:02:16.263332+00:00"
+      },
+      "analysis_path": "questions/q09_korea_semiconductor_exports/analysis.md"
+    },
+    {
+      "question_id": "Q10",
+      "title": "Sony July–September 2026 PS5 unit shipments",
+      "wording": "Sony reports how many PlayStation 5 consoles it shipped each quarter, one of the few hardware numbers in gaming that is published every three months. How many PS5 units, across all models including the PS5 Pro, will Sony report shipping in July to September 2026, in its fiscal second-quarter results on Thursday, November 5?",
+      "unit": "million_units",
+      "forecast_decimal_places": 1,
+      "input_exact": "Enter your prediction in millions of units to one decimal place, e.g., 3.4",
+      "resolution": {
+        "authority": "Sony Group",
+        "definition": "Resolves on the PS5 hardware unit sales figure for July–September 2026 as stated in Sony Group’s fiscal 2026 second-quarter results materials, published on November 5, in millions of units to one decimal place.",
+        "scheduled_at": null,
+        "scheduled_date": "2026-11-05",
+        "first_publication_only": null,
+        "source_url_in_ui": null,
+        "source_link_status": "Authority/publication named in screenshot; no source URL visible. Clickable destination, if any, is not established by screenshots.",
+        "timestamp_basis": "Date/time from question and Background; numeric offset is local timezone conversion. Null scheduled_at means exact publication clock UNKNOWN.",
+        "correction_rule_exact": "UNKNOWN; no explicit later-revision rule visible."
+      },
+      "background_exact": [
+        "The PlayStation 5 launched in November 2020; Sony now sells a standard model, a Digital Edition and the PS5 Pro, and reports them together as a single PS5 figure.",
+        "Sony’s fiscal year runs April to March, so July–September is its second quarter.",
+        "Units shipped are consoles sold into shops and distributors, not to end consumers, and are stated in millions to one decimal place in Sony’s supplemental financial information.",
+        "Sony publishes its fiscal Q2 results on Thursday, November 5, after the Tokyo market close."
+      ],
+      "confidence_prompt_exact": "How confident are you that your forecast lands within ±0.5?",
+      "notes": [
+        "Quarterly sell-in hardware units across PS5 variants; not cumulative units, retail sell-through, revenue or PS4.",
+        "Observation is July–September 2026, Sony fiscal 2026 Q2; avoid calendar/fiscal-year confusion.",
+        "UI says after Tokyo market close; exact publication clock and correction rules UNKNOWN. Earliest resolving question."
+      ],
+      "title_provenance": "Analytical title; official wording below",
+      "analysis_category": "Sony July–September 2026 PS5 unit shipments",
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "0.29",
+        "partial_tolerance": "0.5",
+        "bullseye_payout_at_reference_stake": 2500,
+        "partial_payout_at_reference_stake": 1750,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±0.29",
+        "partial_display_exact": "within ±0.5",
+        "promotional_badge_exact": "Earn up to 1.5x",
+        "miss_display_exact": "0 • stake lost",
+        "planning_evidence": "docs/round4_intake_20261023/payout-audit.json; prior observed-case audit supports proportional gross returns. This is not new universal Round 5 verification.",
+        "band_interpretation_status": "Numeric tolerances transcribed exactly; absolute-error interpretation is a planning convention. Endpoint inclusivity and any relative-band semantics are not explicitly specified in screenshots."
+      },
+      "confidence_range": [
+        0,
+        100
+      ],
+      "confidence_required": true,
+      "confidence_initial_status_exact": "Not set — drag to answer",
+      "confidence_endpoint_labels_exact": [
+        "Not at all (0)",
+        "Certain (100)"
+      ],
+      "confidence_event": "Within partial tolerance, including bullseyes",
+      "stake_initial_reference": 1000,
+      "min_stake": 250,
+      "max_stake": 2500,
+      "bonus": "UNKNOWN; overview next bonus Q3 +5 pts, condition and other eligible question identities unverified",
+      "source": {
+        "document": "data/round_05/official-intake-reference.json",
+        "section": "Q10",
+        "source_page": "https://jpmorgan.amplifyme.com/",
+        "accessed_at": "2026-11-04T16:58:09+00:00",
+        "timestamp_basis": "Screenshot filename supplied by participant; Europe/London is GMT on this date. Not independently clock-authenticated.",
+        "screenshot": "data/round_05/evidence/20261104/Q10.png",
+        "method": "Participant-supplied full-resolution screenshot, visually transcribed; no competition input by assistant.",
+        "transcribed_at": "2026-11-04T17:02:16.263332+00:00"
+      },
+      "analysis_path": "questions/q10_sony_ps5_shipments/analysis.md"
+    }
+  ]
+}

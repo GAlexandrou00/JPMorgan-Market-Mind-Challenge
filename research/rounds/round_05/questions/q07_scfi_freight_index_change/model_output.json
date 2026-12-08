@@ -1,0 +1,42 @@
+{
+  "round": 5,
+  "question_id": "Q07",
+  "versions": {
+    "nov04_2026_v1": {
+      "answer": "-0.4",
+      "probabilities": {
+        "bullseye": "0.26702798607580014",
+        "partial_only": "0.17709326350035156",
+        "miss": "0.5558787504238483",
+        "void": "0"
+      }
+    },
+    "nov04_2026_v2": {
+      "answer": "-0.4",
+      "probabilities": {
+        "bullseye": "0.26702798694618474",
+        "partial_only": "0.17709326407759156",
+        "miss": "0.5558787489762237",
+        "void": "0"
+      }
+    },
+    "nov04_2026_v3": {
+      "answer": "-0.4",
+      "probabilities": {
+        "bullseye": "0.26702798694618474",
+        "partial_only": "0.17709326407759156",
+        "miss": "0.5558787489762237",
+        "void": "0"
+      }
+    },
+    "nov04_2026_v4": {
+      "answer": "0.5",
+      "probabilities": {
+        "bullseye": "0.2828080266742492",
+        "partial_only": "0.1666721896571183",
+        "miss": "0.5505197836686325",
+        "void": "0"
+      }
+    }
+  }
+}

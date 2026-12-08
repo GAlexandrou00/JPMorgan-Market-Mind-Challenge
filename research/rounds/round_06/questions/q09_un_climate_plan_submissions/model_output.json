@@ -1,0 +1,15 @@
+{
+  "round": 6,
+  "question_id": "Q09",
+  "versions": {
+    "nov11_2026_afternoon": {
+      "answer": "5",
+      "probabilities": {
+        "bullseye": "0.3971015301854764636100450975",
+        "partial_only": "0.4354896863077809812288933817",
+        "miss": "0.1674087835067425551610615208",
+        "void": "0"
+      }
+    }
+  }
+}

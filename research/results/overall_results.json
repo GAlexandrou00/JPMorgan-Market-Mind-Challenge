@@ -1,0 +1,18 @@
+{
+  "overall_rank": 17,
+  "participants": 1048,
+  "ranking_basis": "personal_leaderboard_confirmation",
+  "questions": 60,
+  "entered": 45,
+  "skipped": 15,
+  "staked_coins": 60000,
+  "net_coins": 42449,
+  "sum_of_independent_round_end_balances": 102449,
+  "aggregate_return_percent": "70.74833333333333333333333333",
+  "compounded": false,
+  "events": {
+    "bullseye": 16,
+    "partial_only": 13,
+    "miss": 16
+  }
+}

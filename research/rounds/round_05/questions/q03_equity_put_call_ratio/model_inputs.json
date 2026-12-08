@@ -1,0 +1,2003 @@
+{
+  "round": 5,
+  "question_id": "Q03",
+  "method": "I anchored the equity put–call ratio on recent exact equity readings and used a robust historical scale. A seven-year archive gap and changes in market structure make that scale a reference-class proxy rather than a matched forecast-error estimate.",
+  "versions": {
+    "nov04_2026_v1": {
+      "format": "registered_law",
+      "law": {
+        "kind": "reported_v1",
+        "latent": {
+          "kind": "student_mixture_v1",
+          "locations": [
+            0.6
+          ],
+          "scales": [
+            0.08895599999999991
+          ],
+          "dfs": [
+            5.0
+          ],
+          "weights": [
+            1.0
+          ],
+          "support": [
+            0.0,
+            null
+          ],
+          "support_mode": "CONDITION",
+          "transform": "IDENTITY",
+          "recipe": {}
+        },
+        "quantum": "0.01",
+        "reporting_kind": "ROUND",
+        "tie_rule": "HALF_UP",
+        "negative_value_rule": "SYMMETRIC"
+      },
+      "payoff": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "0.04",
+        "partial_tolerance": "0.07",
+        "bullseye_payout_at_reference_stake": 2500,
+        "partial_payout_at_reference_stake": 1750,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": true,
+        "scaling_rule": "proportional",
+        "scaling_confirmation_source": "CONDITIONAL planning: observed historical gross proportional case, not universal Round5 evidence",
+        "payout_semantics": "gross",
+        "semantics_confirmation_source": "CONDITIONAL historical-case planning only"
+      },
+      "answers": [
+        "0.10",
+        "0.11",
+        "0.12",
+        "0.13",
+        "0.14",
+        "0.15",
+        "0.16",
+        "0.17",
+        "0.18",
+        "0.19",
+        "0.20",
+        "0.21",
+        "0.22",
+        "0.23",
+        "0.24",
+        "0.25",
+        "0.26",
+        "0.27",
+        "0.28",
+        "0.29",
+        "0.30",
+        "0.31",
+        "0.32",
+        "0.33",
+        "0.34",
+        "0.35",
+        "0.36",
+        "0.37",
+        "0.38",
+        "0.39",
+        "0.40",
+        "0.41",
+        "0.42",
+        "0.43",
+        "0.44",
+        "0.45",
+        "0.46",
+        "0.47",
+        "0.48",
+        "0.49",
+        "0.50",
+        "0.51",
+        "0.52",
+        "0.53",
+        "0.54",
+        "0.55",
+        "0.56",
+        "0.57",
+        "0.58",
+        "0.59",
+        "0.60",
+        "0.61",
+        "0.62",
+        "0.63",
+        "0.64",
+        "0.65",
+        "0.66",
+        "0.67",
+        "0.68",
+        "0.69",
+        "0.70",
+        "0.71",
+        "0.72",
+        "0.73",
+        "0.74",
+        "0.75",
+        "0.76",
+        "0.77",
+        "0.78",
+        "0.79",
+        "0.80",
+        "0.81",
+        "0.82",
+        "0.83",
+        "0.84",
+        "0.85",
+        "0.86",
+        "0.87",
+        "0.88",
+        "0.89",
+        "0.90",
+        "0.91",
+        "0.92",
+        "0.93",
+        "0.94",
+        "0.95",
+        "0.96",
+        "0.97",
+        "0.98",
+        "0.99",
+        "1.00",
+        "1.01",
+        "1.02",
+        "1.03",
+        "1.04",
+        "1.05",
+        "1.06",
+        "1.07",
+        "1.08",
+        "1.09",
+        "1.10",
+        "1.11",
+        "1.12",
+        "1.13",
+        "1.14",
+        "1.15",
+        "1.16",
+        "1.17",
+        "1.18",
+        "1.19",
+        "1.20",
+        "1.21",
+        "1.22",
+        "1.23",
+        "1.24",
+        "1.25",
+        "1.26",
+        "1.27",
+        "1.28",
+        "1.29",
+        "1.30",
+        "1.31",
+        "1.32",
+        "1.33",
+        "1.34",
+        "1.35",
+        "1.36",
+        "1.37",
+        "1.38",
+        "1.39",
+        "1.40",
+        "1.41",
+        "1.42",
+        "1.43",
+        "1.44",
+        "1.45",
+        "1.46",
+        "1.47",
+        "1.48",
+        "1.49",
+        "1.50",
+        "1.51",
+        "1.52",
+        "1.53",
+        "1.54",
+        "1.55",
+        "1.56",
+        "1.57",
+        "1.58",
+        "1.59",
+        "1.60",
+        "1.61",
+        "1.62",
+        "1.63",
+        "1.64",
+        "1.65",
+        "1.66",
+        "1.67",
+        "1.68",
+        "1.69",
+        "1.70",
+        "1.71",
+        "1.72",
+        "1.73",
+        "1.74",
+        "1.75",
+        "1.76",
+        "1.77",
+        "1.78",
+        "1.79",
+        "1.80"
+      ],
+      "answer_domain": {
+        "minimum": "0.1",
+        "maximum": "1.8",
+        "quantum": "0.01"
+      },
+      "decimal_places": 2,
+      "dataset": {
+        "rows": []
+      },
+      "model_spec": {},
+      "parameter_basis": [
+        {
+          "parameter_id": "location",
+          "scope_model_hash": "7609253af7a6f21ea989cc70c99710fa48966373e3836ac1fa838d0e3790c66f",
+          "value_or_distribution_ref": ".60",
+          "units": "ratio",
+          "role": "predictive_prior",
+          "basis": "JUDGMENT",
+          "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+          "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+        },
+        {
+          "parameter_id": "scale",
+          "scope_model_hash": "7609253af7a6f21ea989cc70c99710fa48966373e3836ac1fa838d0e3790c66f",
+          "value_or_distribution_ref": "0.08895599999999991",
+          "units": "ratio",
+          "role": "predictive_prior",
+          "basis": "JUDGMENT",
+          "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+          "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+        },
+        {
+          "parameter_id": "df",
+          "scope_model_hash": "7609253af7a6f21ea989cc70c99710fa48966373e3836ac1fa838d0e3790c66f",
+          "value_or_distribution_ref": 5,
+          "units": "ratio",
+          "role": "predictive_prior",
+          "basis": "JUDGMENT",
+          "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+          "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+        },
+        {
+          "parameter_id": "support",
+          "scope_model_hash": "7609253af7a6f21ea989cc70c99710fa48966373e3836ac1fa838d0e3790c66f",
+          "value_or_distribution_ref": [
+            0,
+            null
+          ],
+          "units": "ratio",
+          "role": "predictive_prior",
+          "basis": "JUDGMENT",
+          "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+          "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+        }
+      ],
+      "limitations": [
+        "Native independent scientific reviewer tool isolation unavailable; source research and deterministic recipes continue.",
+        "Gross/proportional payout, cash forfeiture and inclusive absolute bands require explicit conditional planning.",
+        "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate."
+      ],
+      "answer": "0.60",
+      "data_cutoff": "2026-11-04T17:21:39.861101+00:00",
+      "publication": {
+        "void_probability": null,
+        "valid_resolution_probability": null,
+        "conditional_case": "GIVEN_VALID_RESOLUTION"
+      },
+      "fit": {
+        "law": {
+          "kind": "reported_v1",
+          "latent": {
+            "kind": "student_mixture_v1",
+            "locations": [
+              0.6
+            ],
+            "scales": [
+              0.08895599999999991
+            ],
+            "dfs": [
+              5.0
+            ],
+            "weights": [
+              1.0
+            ],
+            "support": [
+              0.0,
+              null
+            ],
+            "support_mode": "CONDITION",
+            "transform": "IDENTITY",
+            "recipe": {}
+          },
+          "quantum": "0.01",
+          "reporting_kind": "ROUND",
+          "tie_rule": "HALF_UP",
+          "negative_value_rule": "SYMMETRIC"
+        },
+        "recipe": {
+          "kind": "reported_v1",
+          "latent": {
+            "kind": "student_mixture_v1",
+            "locations": [
+              0.6
+            ],
+            "scales": [
+              0.08895599999999991
+            ],
+            "dfs": [
+              5.0
+            ],
+            "weights": [
+              1.0
+            ],
+            "support": [
+              0.0,
+              null
+            ],
+            "support_mode": "CONDITION",
+            "transform": "IDENTITY",
+            "recipe": {}
+          },
+          "quantum": "0.01",
+          "reporting_kind": "ROUND",
+          "tie_rule": "HALF_UP",
+          "negative_value_rule": "SYMMETRIC"
+        },
+        "parameters": {
+          "location": ".60",
+          "scale": "0.08895599999999991",
+          "df": 5,
+          "support": [
+            0,
+            null
+          ]
+        },
+        "parameter_basis": [
+          {
+            "parameter_id": "location",
+            "scope_model_hash": "7609253af7a6f21ea989cc70c99710fa48966373e3836ac1fa838d0e3790c66f",
+            "value_or_distribution_ref": ".60",
+            "units": "ratio",
+            "role": "predictive_prior",
+            "basis": "JUDGMENT",
+            "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+            "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+          },
+          {
+            "parameter_id": "scale",
+            "scope_model_hash": "7609253af7a6f21ea989cc70c99710fa48966373e3836ac1fa838d0e3790c66f",
+            "value_or_distribution_ref": "0.08895599999999991",
+            "units": "ratio",
+            "role": "predictive_prior",
+            "basis": "JUDGMENT",
+            "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+            "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+          },
+          {
+            "parameter_id": "df",
+            "scope_model_hash": "7609253af7a6f21ea989cc70c99710fa48966373e3836ac1fa838d0e3790c66f",
+            "value_or_distribution_ref": 5,
+            "units": "ratio",
+            "role": "predictive_prior",
+            "basis": "JUDGMENT",
+            "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+            "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+          },
+          {
+            "parameter_id": "support",
+            "scope_model_hash": "7609253af7a6f21ea989cc70c99710fa48966373e3836ac1fa838d0e3790c66f",
+            "value_or_distribution_ref": [
+              0,
+              null
+            ],
+            "units": "ratio",
+            "role": "predictive_prior",
+            "basis": "JUDGMENT",
+            "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+            "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+          }
+        ],
+        "diagnostics": {
+          "judgmental": true
+        },
+        "evidence_class": "JUDGMENTAL",
+        "fit_hash": "7609253af7a6f21ea989cc70c99710fa48966373e3836ac1fa838d0e3790c66f"
+      },
+      "sensitivity_cases": {
+        "stresses/Q03_scale_0.5": {
+          "law": {
+            "kind": "reported_v1",
+            "latent": {
+              "kind": "student_mixture_v1",
+              "locations": [
+                0.6
+              ],
+              "scales": [
+                0.044477999999999955
+              ],
+              "dfs": [
+                5.0
+              ],
+              "weights": [
+                1.0
+              ],
+              "support": [
+                0.0,
+                null
+              ],
+              "support_mode": "CONDITION",
+              "transform": "IDENTITY",
+              "recipe": {}
+            },
+            "quantum": "0.01",
+            "reporting_kind": "ROUND",
+            "tie_rule": "HALF_UP",
+            "negative_value_rule": "SYMMETRIC"
+          },
+          "payoff": {
+            "reference_stake": 1000,
+            "bullseye_tolerance": "0.04",
+            "partial_tolerance": "0.07",
+            "bullseye_payout_at_reference_stake": 2500,
+            "partial_payout_at_reference_stake": 1750,
+            "miss_payout_at_reference_stake": 0,
+            "scaling_confirmed": true,
+            "scaling_rule": "proportional",
+            "scaling_confirmation_source": "CONDITIONAL planning: observed historical gross proportional case, not universal Round5 evidence",
+            "payout_semantics": "gross",
+            "semantics_confirmation_source": "CONDITIONAL historical-case planning only"
+          },
+          "answer": "0.60",
+          "probabilities": {
+            "bullseye": "0.6419215671280448",
+            "partial_only": "0.2055336355632295",
+            "miss": "0.1525447973087257",
+            "void": "0"
+          },
+          "model_spec": {},
+          "parameter_basis": [
+            {
+              "parameter_id": "location",
+              "scope_model_hash": "83651cc6795e975a2a8d7d567cc1e4601fb3cf56f82809a95d5fbedaedd71cbc",
+              "value_or_distribution_ref": ".60",
+              "units": "ratio",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "scale",
+              "scope_model_hash": "83651cc6795e975a2a8d7d567cc1e4601fb3cf56f82809a95d5fbedaedd71cbc",
+              "value_or_distribution_ref": "0.044477999999999955",
+              "units": "ratio",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "df",
+              "scope_model_hash": "83651cc6795e975a2a8d7d567cc1e4601fb3cf56f82809a95d5fbedaedd71cbc",
+              "value_or_distribution_ref": 5,
+              "units": "ratio",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "support",
+              "scope_model_hash": "83651cc6795e975a2a8d7d567cc1e4601fb3cf56f82809a95d5fbedaedd71cbc",
+              "value_or_distribution_ref": [
+                0,
+                null
+              ],
+              "units": "ratio",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            }
+          ]
+        },
+        "stresses/Q03_scale_2": {
+          "law": {
+            "kind": "reported_v1",
+            "latent": {
+              "kind": "student_mixture_v1",
+              "locations": [
+                0.6
+              ],
+              "scales": [
+                0.17791199999999982
+              ],
+              "dfs": [
+                5.0
+              ],
+              "weights": [
+                1.0
+              ],
+              "support": [
+                0.0,
+                null
+              ],
+              "support_mode": "CONDITION",
+              "transform": "IDENTITY",
+              "recipe": {}
+            },
+            "quantum": "0.01",
+            "reporting_kind": "ROUND",
+            "tie_rule": "HALF_UP",
+            "negative_value_rule": "SYMMETRIC"
+          },
+          "payoff": {
+            "reference_stake": 1000,
+            "bullseye_tolerance": "0.04",
+            "partial_tolerance": "0.07",
+            "bullseye_payout_at_reference_stake": 2500,
+            "partial_payout_at_reference_stake": 1750,
+            "miss_payout_at_reference_stake": 0,
+            "scaling_confirmed": true,
+            "scaling_rule": "proportional",
+            "scaling_confirmation_source": "CONDITIONAL planning: observed historical gross proportional case, not universal Round5 evidence",
+            "payout_semantics": "gross",
+            "semantics_confirmation_source": "CONDITIONAL historical-case planning only"
+          },
+          "answer": "0.60",
+          "probabilities": {
+            "bullseye": "0.19151045983234066",
+            "partial_only": "0.12072809276563779",
+            "miss": "0.68776144740202155",
+            "void": "0"
+          },
+          "model_spec": {},
+          "parameter_basis": [
+            {
+              "parameter_id": "location",
+              "scope_model_hash": "5926269a82730ca54b904522d59e4242e603e0d983c3e9733966850b1776bc67",
+              "value_or_distribution_ref": ".60",
+              "units": "ratio",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "scale",
+              "scope_model_hash": "5926269a82730ca54b904522d59e4242e603e0d983c3e9733966850b1776bc67",
+              "value_or_distribution_ref": "0.17791199999999982",
+              "units": "ratio",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "df",
+              "scope_model_hash": "5926269a82730ca54b904522d59e4242e603e0d983c3e9733966850b1776bc67",
+              "value_or_distribution_ref": 5,
+              "units": "ratio",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "support",
+              "scope_model_hash": "5926269a82730ca54b904522d59e4242e603e0d983c3e9733966850b1776bc67",
+              "value_or_distribution_ref": [
+                0,
+                null
+              ],
+              "units": "ratio",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            }
+          ]
+        }
+      }
+    },
+    "nov04_2026_v2": {
+      "format": "registered_law",
+      "law": {
+        "kind": "reported_v1",
+        "latent": {
+          "kind": "student_mixture_v1",
+          "locations": [
+            0.6
+          ],
+          "scales": [
+            0.08895599999999991
+          ],
+          "dfs": [
+            5.0
+          ],
+          "weights": [
+            1.0
+          ],
+          "support": [
+            0.0,
+            null
+          ],
+          "support_mode": "CONDITION",
+          "transform": "IDENTITY",
+          "recipe": {}
+        },
+        "quantum": "0.01",
+        "reporting_kind": "ROUND",
+        "tie_rule": "HALF_UP",
+        "negative_value_rule": "SYMMETRIC"
+      },
+      "payoff": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "0.04",
+        "partial_tolerance": "0.07",
+        "bullseye_payout_at_reference_stake": 2500,
+        "partial_payout_at_reference_stake": 1750,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": true,
+        "scaling_rule": "proportional",
+        "scaling_confirmation_source": "CONDITIONAL planning: observed historical gross proportional case, not universal Round5 evidence",
+        "payout_semantics": "gross",
+        "semantics_confirmation_source": "CONDITIONAL historical-case planning only"
+      },
+      "answers": [
+        "0.10",
+        "0.11",
+        "0.12",
+        "0.13",
+        "0.14",
+        "0.15",
+        "0.16",
+        "0.17",
+        "0.18",
+        "0.19",
+        "0.20",
+        "0.21",
+        "0.22",
+        "0.23",
+        "0.24",
+        "0.25",
+        "0.26",
+        "0.27",
+        "0.28",
+        "0.29",
+        "0.30",
+        "0.31",
+        "0.32",
+        "0.33",
+        "0.34",
+        "0.35",
+        "0.36",
+        "0.37",
+        "0.38",
+        "0.39",
+        "0.40",
+        "0.41",
+        "0.42",
+        "0.43",
+        "0.44",
+        "0.45",
+        "0.46",
+        "0.47",
+        "0.48",
+        "0.49",
+        "0.50",
+        "0.51",
+        "0.52",
+        "0.53",
+        "0.54",
+        "0.55",
+        "0.56",
+        "0.57",
+        "0.58",
+        "0.59",
+        "0.60",
+        "0.61",
+        "0.62",
+        "0.63",
+        "0.64",
+        "0.65",
+        "0.66",
+        "0.67",
+        "0.68",
+        "0.69",
+        "0.70",
+        "0.71",
+        "0.72",
+        "0.73",
+        "0.74",
+        "0.75",
+        "0.76",
+        "0.77",
+        "0.78",
+        "0.79",
+        "0.80",
+        "0.81",
+        "0.82",
+        "0.83",
+        "0.84",
+        "0.85",
+        "0.86",
+        "0.87",
+        "0.88",
+        "0.89",
+        "0.90",
+        "0.91",
+        "0.92",
+        "0.93",
+        "0.94",
+        "0.95",
+        "0.96",
+        "0.97",
+        "0.98",
+        "0.99",
+        "1.00",
+        "1.01",
+        "1.02",
+        "1.03",
+        "1.04",
+        "1.05",
+        "1.06",
+        "1.07",
+        "1.08",
+        "1.09",
+        "1.10",
+        "1.11",
+        "1.12",
+        "1.13",
+        "1.14",
+        "1.15",
+        "1.16",
+        "1.17",
+        "1.18",
+        "1.19",
+        "1.20",
+        "1.21",
+        "1.22",
+        "1.23",
+        "1.24",
+        "1.25",
+        "1.26",
+        "1.27",
+        "1.28",
+        "1.29",
+        "1.30",
+        "1.31",
+        "1.32",
+        "1.33",
+        "1.34",
+        "1.35",
+        "1.36",
+        "1.37",
+        "1.38",
+        "1.39",
+        "1.40",
+        "1.41",
+        "1.42",
+        "1.43",
+        "1.44",
+        "1.45",
+        "1.46",
+        "1.47",
+        "1.48",
+        "1.49",
+        "1.50",
+        "1.51",
+        "1.52",
+        "1.53",
+        "1.54",
+        "1.55",
+        "1.56",
+        "1.57",
+        "1.58",
+        "1.59",
+        "1.60",
+        "1.61",
+        "1.62",
+        "1.63",
+        "1.64",
+        "1.65",
+        "1.66",
+        "1.67",
+        "1.68",
+        "1.69",
+        "1.70",
+        "1.71",
+        "1.72",
+        "1.73",
+        "1.74",
+        "1.75",
+        "1.76",
+        "1.77",
+        "1.78",
+        "1.79",
+        "1.80"
+      ],
+      "answer_domain": {
+        "minimum": "0.1",
+        "maximum": "1.8",
+        "quantum": "0.01"
+      },
+      "decimal_places": 2,
+      "dataset": {
+        "rows": []
+      },
+      "model_spec": {},
+      "parameter_basis": [
+        {
+          "parameter_id": "location",
+          "scope_model_hash": "7609253af7a6f21ea989cc70c99710fa48966373e3836ac1fa838d0e3790c66f",
+          "value_or_distribution_ref": ".60",
+          "units": "ratio",
+          "role": "predictive_prior",
+          "basis": "JUDGMENT",
+          "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+          "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+        },
+        {
+          "parameter_id": "scale",
+          "scope_model_hash": "7609253af7a6f21ea989cc70c99710fa48966373e3836ac1fa838d0e3790c66f",
+          "value_or_distribution_ref": "0.08895599999999991",
+          "units": "ratio",
+          "role": "predictive_prior",
+          "basis": "JUDGMENT",
+          "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+          "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+        },
+        {
+          "parameter_id": "df",
+          "scope_model_hash": "7609253af7a6f21ea989cc70c99710fa48966373e3836ac1fa838d0e3790c66f",
+          "value_or_distribution_ref": 5,
+          "units": "ratio",
+          "role": "predictive_prior",
+          "basis": "JUDGMENT",
+          "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+          "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+        },
+        {
+          "parameter_id": "support",
+          "scope_model_hash": "7609253af7a6f21ea989cc70c99710fa48966373e3836ac1fa838d0e3790c66f",
+          "value_or_distribution_ref": [
+            0,
+            null
+          ],
+          "units": "ratio",
+          "role": "predictive_prior",
+          "basis": "JUDGMENT",
+          "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+          "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+        }
+      ],
+      "limitations": [
+        "Native independent scientific reviewer tool isolation unavailable; source research and deterministic recipes continue.",
+        "Gross/proportional payout, cash forfeiture and inclusive absolute bands require explicit conditional planning.",
+        "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+        "HALF_UP is a conditional reporting convention, not newly verified publisher tie policy. Latent continuous laws have zero exact tie mass, so HALF_UP/HALF_EVEN/HALF_DOWN induce the identical reported law. Truncation is a separate structural stress. Reporting-rule VERIFIED inside this planning branch means the convention is fixed for the conditional calculation; original intake remains unconfirmed."
+      ],
+      "answer": "0.60",
+      "data_cutoff": "2026-11-04T17:21:39.861101+00:00",
+      "publication": {
+        "void_probability": null,
+        "valid_resolution_probability": null,
+        "conditional_case": "GIVEN_VALID_RESOLUTION"
+      },
+      "fit": {
+        "law": {
+          "kind": "reported_v1",
+          "latent": {
+            "kind": "student_mixture_v1",
+            "locations": [
+              0.6
+            ],
+            "scales": [
+              0.08895599999999991
+            ],
+            "dfs": [
+              5.0
+            ],
+            "weights": [
+              1.0
+            ],
+            "support": [
+              0.0,
+              null
+            ],
+            "support_mode": "CONDITION",
+            "transform": "IDENTITY",
+            "recipe": {}
+          },
+          "quantum": "0.01",
+          "reporting_kind": "ROUND",
+          "tie_rule": "HALF_UP",
+          "negative_value_rule": "SYMMETRIC"
+        },
+        "recipe": {
+          "kind": "reported_v1",
+          "latent": {
+            "kind": "student_mixture_v1",
+            "locations": [
+              0.6
+            ],
+            "scales": [
+              0.08895599999999991
+            ],
+            "dfs": [
+              5.0
+            ],
+            "weights": [
+              1.0
+            ],
+            "support": [
+              0.0,
+              null
+            ],
+            "support_mode": "CONDITION",
+            "transform": "IDENTITY",
+            "recipe": {}
+          },
+          "quantum": "0.01",
+          "reporting_kind": "ROUND",
+          "tie_rule": "HALF_UP",
+          "negative_value_rule": "SYMMETRIC"
+        },
+        "parameters": {
+          "location": ".60",
+          "scale": "0.08895599999999991",
+          "df": 5,
+          "support": [
+            0,
+            null
+          ]
+        },
+        "parameter_basis": [
+          {
+            "parameter_id": "location",
+            "scope_model_hash": "7609253af7a6f21ea989cc70c99710fa48966373e3836ac1fa838d0e3790c66f",
+            "value_or_distribution_ref": ".60",
+            "units": "ratio",
+            "role": "predictive_prior",
+            "basis": "JUDGMENT",
+            "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+            "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+          },
+          {
+            "parameter_id": "scale",
+            "scope_model_hash": "7609253af7a6f21ea989cc70c99710fa48966373e3836ac1fa838d0e3790c66f",
+            "value_or_distribution_ref": "0.08895599999999991",
+            "units": "ratio",
+            "role": "predictive_prior",
+            "basis": "JUDGMENT",
+            "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+            "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+          },
+          {
+            "parameter_id": "df",
+            "scope_model_hash": "7609253af7a6f21ea989cc70c99710fa48966373e3836ac1fa838d0e3790c66f",
+            "value_or_distribution_ref": 5,
+            "units": "ratio",
+            "role": "predictive_prior",
+            "basis": "JUDGMENT",
+            "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+            "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+          },
+          {
+            "parameter_id": "support",
+            "scope_model_hash": "7609253af7a6f21ea989cc70c99710fa48966373e3836ac1fa838d0e3790c66f",
+            "value_or_distribution_ref": [
+              0,
+              null
+            ],
+            "units": "ratio",
+            "role": "predictive_prior",
+            "basis": "JUDGMENT",
+            "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+            "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+          }
+        ],
+        "diagnostics": {
+          "judgmental": true
+        },
+        "evidence_class": "JUDGMENTAL",
+        "fit_hash": "7609253af7a6f21ea989cc70c99710fa48966373e3836ac1fa838d0e3790c66f"
+      },
+      "sensitivity_cases": {
+        "stresses/Q03_reporting_truncate": {
+          "law": {
+            "kind": "reported_v1",
+            "latent": {
+              "kind": "student_mixture_v1",
+              "locations": [
+                0.6
+              ],
+              "scales": [
+                0.08895599999999991
+              ],
+              "dfs": [
+                5.0
+              ],
+              "weights": [
+                1.0
+              ],
+              "support": [
+                0.0,
+                null
+              ],
+              "support_mode": "CONDITION",
+              "transform": "IDENTITY",
+              "recipe": {}
+            },
+            "quantum": "0.01",
+            "reporting_kind": "TRUNCATE",
+            "tie_rule": "HALF_UP",
+            "negative_value_rule": "SYMMETRIC"
+          },
+          "payoff": {
+            "reference_stake": 1000,
+            "bullseye_tolerance": "0.04",
+            "partial_tolerance": "0.07",
+            "bullseye_payout_at_reference_stake": 2500,
+            "partial_payout_at_reference_stake": 1750,
+            "miss_payout_at_reference_stake": 0,
+            "scaling_confirmed": true,
+            "scaling_rule": "proportional",
+            "scaling_confirmation_source": "CONDITIONAL planning: observed historical gross proportional case, not universal Round5 evidence",
+            "payout_semantics": "gross",
+            "semantics_confirmation_source": "CONDITIONAL historical-case planning only"
+          },
+          "answer": "0.60",
+          "probabilities": {
+            "bullseye": "0.3651459550167546",
+            "partial_only": "0.1968199775719700",
+            "miss": "0.4380340674112754",
+            "void": "0"
+          },
+          "model_spec": {},
+          "parameter_basis": [
+            {
+              "parameter_id": "location",
+              "scope_model_hash": "7609253af7a6f21ea989cc70c99710fa48966373e3836ac1fa838d0e3790c66f",
+              "value_or_distribution_ref": ".60",
+              "units": "ratio",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "scale",
+              "scope_model_hash": "7609253af7a6f21ea989cc70c99710fa48966373e3836ac1fa838d0e3790c66f",
+              "value_or_distribution_ref": "0.08895599999999991",
+              "units": "ratio",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "df",
+              "scope_model_hash": "7609253af7a6f21ea989cc70c99710fa48966373e3836ac1fa838d0e3790c66f",
+              "value_or_distribution_ref": 5,
+              "units": "ratio",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "support",
+              "scope_model_hash": "7609253af7a6f21ea989cc70c99710fa48966373e3836ac1fa838d0e3790c66f",
+              "value_or_distribution_ref": [
+                0,
+                null
+              ],
+              "units": "ratio",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            }
+          ]
+        },
+        "stresses/Q03_scale_0.5": {
+          "law": {
+            "kind": "reported_v1",
+            "latent": {
+              "kind": "student_mixture_v1",
+              "locations": [
+                0.6
+              ],
+              "scales": [
+                0.044477999999999955
+              ],
+              "dfs": [
+                5.0
+              ],
+              "weights": [
+                1.0
+              ],
+              "support": [
+                0.0,
+                null
+              ],
+              "support_mode": "CONDITION",
+              "transform": "IDENTITY",
+              "recipe": {}
+            },
+            "quantum": "0.01",
+            "reporting_kind": "ROUND",
+            "tie_rule": "HALF_UP",
+            "negative_value_rule": "SYMMETRIC"
+          },
+          "payoff": {
+            "reference_stake": 1000,
+            "bullseye_tolerance": "0.04",
+            "partial_tolerance": "0.07",
+            "bullseye_payout_at_reference_stake": 2500,
+            "partial_payout_at_reference_stake": 1750,
+            "miss_payout_at_reference_stake": 0,
+            "scaling_confirmed": true,
+            "scaling_rule": "proportional",
+            "scaling_confirmation_source": "CONDITIONAL planning: observed historical gross proportional case, not universal Round5 evidence",
+            "payout_semantics": "gross",
+            "semantics_confirmation_source": "CONDITIONAL historical-case planning only"
+          },
+          "answer": "0.60",
+          "probabilities": {
+            "bullseye": "0.6419215671280448",
+            "partial_only": "0.2055336355632295",
+            "miss": "0.1525447973087257",
+            "void": "0"
+          },
+          "model_spec": {},
+          "parameter_basis": [
+            {
+              "parameter_id": "location",
+              "scope_model_hash": "83651cc6795e975a2a8d7d567cc1e4601fb3cf56f82809a95d5fbedaedd71cbc",
+              "value_or_distribution_ref": ".60",
+              "units": "ratio",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "scale",
+              "scope_model_hash": "83651cc6795e975a2a8d7d567cc1e4601fb3cf56f82809a95d5fbedaedd71cbc",
+              "value_or_distribution_ref": "0.044477999999999955",
+              "units": "ratio",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "df",
+              "scope_model_hash": "83651cc6795e975a2a8d7d567cc1e4601fb3cf56f82809a95d5fbedaedd71cbc",
+              "value_or_distribution_ref": 5,
+              "units": "ratio",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "support",
+              "scope_model_hash": "83651cc6795e975a2a8d7d567cc1e4601fb3cf56f82809a95d5fbedaedd71cbc",
+              "value_or_distribution_ref": [
+                0,
+                null
+              ],
+              "units": "ratio",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            }
+          ]
+        },
+        "stresses/Q03_scale_2": {
+          "law": {
+            "kind": "reported_v1",
+            "latent": {
+              "kind": "student_mixture_v1",
+              "locations": [
+                0.6
+              ],
+              "scales": [
+                0.17791199999999982
+              ],
+              "dfs": [
+                5.0
+              ],
+              "weights": [
+                1.0
+              ],
+              "support": [
+                0.0,
+                null
+              ],
+              "support_mode": "CONDITION",
+              "transform": "IDENTITY",
+              "recipe": {}
+            },
+            "quantum": "0.01",
+            "reporting_kind": "ROUND",
+            "tie_rule": "HALF_UP",
+            "negative_value_rule": "SYMMETRIC"
+          },
+          "payoff": {
+            "reference_stake": 1000,
+            "bullseye_tolerance": "0.04",
+            "partial_tolerance": "0.07",
+            "bullseye_payout_at_reference_stake": 2500,
+            "partial_payout_at_reference_stake": 1750,
+            "miss_payout_at_reference_stake": 0,
+            "scaling_confirmed": true,
+            "scaling_rule": "proportional",
+            "scaling_confirmation_source": "CONDITIONAL planning: observed historical gross proportional case, not universal Round5 evidence",
+            "payout_semantics": "gross",
+            "semantics_confirmation_source": "CONDITIONAL historical-case planning only"
+          },
+          "answer": "0.60",
+          "probabilities": {
+            "bullseye": "0.19151045983234066",
+            "partial_only": "0.12072809276563779",
+            "miss": "0.68776144740202155",
+            "void": "0"
+          },
+          "model_spec": {},
+          "parameter_basis": [
+            {
+              "parameter_id": "location",
+              "scope_model_hash": "5926269a82730ca54b904522d59e4242e603e0d983c3e9733966850b1776bc67",
+              "value_or_distribution_ref": ".60",
+              "units": "ratio",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "scale",
+              "scope_model_hash": "5926269a82730ca54b904522d59e4242e603e0d983c3e9733966850b1776bc67",
+              "value_or_distribution_ref": "0.17791199999999982",
+              "units": "ratio",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "df",
+              "scope_model_hash": "5926269a82730ca54b904522d59e4242e603e0d983c3e9733966850b1776bc67",
+              "value_or_distribution_ref": 5,
+              "units": "ratio",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "support",
+              "scope_model_hash": "5926269a82730ca54b904522d59e4242e603e0d983c3e9733966850b1776bc67",
+              "value_or_distribution_ref": [
+                0,
+                null
+              ],
+              "units": "ratio",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            }
+          ]
+        }
+      }
+    },
+    "nov04_2026_v3": {
+      "format": "registered_law",
+      "law": {
+        "kind": "reported_v1",
+        "latent": {
+          "kind": "student_mixture_v1",
+          "locations": [
+            0.6
+          ],
+          "scales": [
+            0.08895599999999991
+          ],
+          "dfs": [
+            5.0
+          ],
+          "weights": [
+            1.0
+          ],
+          "support": [
+            0.0,
+            null
+          ],
+          "support_mode": "CONDITION",
+          "transform": "IDENTITY",
+          "recipe": {}
+        },
+        "quantum": "0.01",
+        "reporting_kind": "ROUND",
+        "tie_rule": "HALF_UP",
+        "negative_value_rule": "SYMMETRIC"
+      },
+      "payoff": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "0.04",
+        "partial_tolerance": "0.07",
+        "bullseye_payout_at_reference_stake": 2500,
+        "partial_payout_at_reference_stake": 1750,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": true,
+        "scaling_rule": "proportional",
+        "scaling_confirmation_source": "CONDITIONAL planning: observed historical gross proportional case, not universal Round5 evidence",
+        "payout_semantics": "gross",
+        "semantics_confirmation_source": "CONDITIONAL historical-case planning only"
+      },
+      "answers": [
+        "0.10",
+        "0.11",
+        "0.12",
+        "0.13",
+        "0.14",
+        "0.15",
+        "0.16",
+        "0.17",
+        "0.18",
+        "0.19",
+        "0.20",
+        "0.21",
+        "0.22",
+        "0.23",
+        "0.24",
+        "0.25",
+        "0.26",
+        "0.27",
+        "0.28",
+        "0.29",
+        "0.30",
+        "0.31",
+        "0.32",
+        "0.33",
+        "0.34",
+        "0.35",
+        "0.36",
+        "0.37",
+        "0.38",
+        "0.39",
+        "0.40",
+        "0.41",
+        "0.42",
+        "0.43",
+        "0.44",
+        "0.45",
+        "0.46",
+        "0.47",
+        "0.48",
+        "0.49",
+        "0.50",
+        "0.51",
+        "0.52",
+        "0.53",
+        "0.54",
+        "0.55",
+        "0.56",
+        "0.57",
+        "0.58",
+        "0.59",
+        "0.60",
+        "0.61",
+        "0.62",
+        "0.63",
+        "0.64",
+        "0.65",
+        "0.66",
+        "0.67",
+        "0.68",
+        "0.69",
+        "0.70",
+        "0.71",
+        "0.72",
+        "0.73",
+        "0.74",
+        "0.75",
+        "0.76",
+        "0.77",
+        "0.78",
+        "0.79",
+        "0.80",
+        "0.81",
+        "0.82",
+        "0.83",
+        "0.84",
+        "0.85",
+        "0.86",
+        "0.87",
+        "0.88",
+        "0.89",
+        "0.90",
+        "0.91",
+        "0.92",
+        "0.93",
+        "0.94",
+        "0.95",
+        "0.96",
+        "0.97",
+        "0.98",
+        "0.99",
+        "1.00",
+        "1.01",
+        "1.02",
+        "1.03",
+        "1.04",
+        "1.05",
+        "1.06",
+        "1.07",
+        "1.08",
+        "1.09",
+        "1.10",
+        "1.11",
+        "1.12",
+        "1.13",
+        "1.14",
+        "1.15",
+        "1.16",
+        "1.17",
+        "1.18",
+        "1.19",
+        "1.20",
+        "1.21",
+        "1.22",
+        "1.23",
+        "1.24",
+        "1.25",
+        "1.26",
+        "1.27",
+        "1.28",
+        "1.29",
+        "1.30",
+        "1.31",
+        "1.32",
+        "1.33",
+        "1.34",
+        "1.35",
+        "1.36",
+        "1.37",
+        "1.38",
+        "1.39",
+        "1.40",
+        "1.41",
+        "1.42",
+        "1.43",
+        "1.44",
+        "1.45",
+        "1.46",
+        "1.47",
+        "1.48",
+        "1.49",
+        "1.50",
+        "1.51",
+        "1.52",
+        "1.53",
+        "1.54",
+        "1.55",
+        "1.56",
+        "1.57",
+        "1.58",
+        "1.59",
+        "1.60",
+        "1.61",
+        "1.62",
+        "1.63",
+        "1.64",
+        "1.65",
+        "1.66",
+        "1.67",
+        "1.68",
+        "1.69",
+        "1.70",
+        "1.71",
+        "1.72",
+        "1.73",
+        "1.74",
+        "1.75",
+        "1.76",
+        "1.77",
+        "1.78",
+        "1.79",
+        "1.80"
+      ],
+      "answer_domain": {
+        "minimum": "0.1",
+        "maximum": "1.8",
+        "quantum": "0.01"
+      },
+      "decimal_places": 2,
+      "dataset": {
+        "rows": []
+      },
+      "model_spec": {},
+      "parameter_basis": [
+        {
+          "parameter_id": "location",
+          "scope_model_hash": "7609253af7a6f21ea989cc70c99710fa48966373e3836ac1fa838d0e3790c66f",
+          "value_or_distribution_ref": ".60",
+          "units": "ratio",
+          "role": "predictive_prior",
+          "basis": "JUDGMENT",
+          "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+          "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+        },
+        {
+          "parameter_id": "scale",
+          "scope_model_hash": "7609253af7a6f21ea989cc70c99710fa48966373e3836ac1fa838d0e3790c66f",
+          "value_or_distribution_ref": "0.08895599999999991",
+          "units": "ratio",
+          "role": "predictive_prior",
+          "basis": "JUDGMENT",
+          "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+          "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+        },
+        {
+          "parameter_id": "df",
+          "scope_model_hash": "7609253af7a6f21ea989cc70c99710fa48966373e3836ac1fa838d0e3790c66f",
+          "value_or_distribution_ref": 5,
+          "units": "ratio",
+          "role": "predictive_prior",
+          "basis": "JUDGMENT",
+          "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+          "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+        },
+        {
+          "parameter_id": "support",
+          "scope_model_hash": "7609253af7a6f21ea989cc70c99710fa48966373e3836ac1fa838d0e3790c66f",
+          "value_or_distribution_ref": [
+            0,
+            null
+          ],
+          "units": "ratio",
+          "role": "predictive_prior",
+          "basis": "JUDGMENT",
+          "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+          "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+        }
+      ],
+      "limitations": [
+        "Native independent scientific reviewer tool isolation unavailable; source research and deterministic recipes continue.",
+        "Gross/proportional payout, cash forfeiture and inclusive absolute bands require explicit conditional planning.",
+        "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+        "HALF_UP is a conditional reporting convention, not newly verified publisher tie policy. Latent continuous laws have zero exact tie mass, so HALF_UP/HALF_EVEN/HALF_DOWN induce the identical reported law. Truncation is a separate structural stress. Reporting-rule VERIFIED inside this planning branch means the convention is fixed for the conditional calculation; original intake remains unconfirmed."
+      ],
+      "answer": "0.60",
+      "data_cutoff": "2026-11-04T17:21:39.861101+00:00",
+      "publication": {
+        "void_probability": null,
+        "valid_resolution_probability": null,
+        "conditional_case": "GIVEN_VALID_RESOLUTION"
+      },
+      "fit": {
+        "law": {
+          "kind": "reported_v1",
+          "latent": {
+            "kind": "student_mixture_v1",
+            "locations": [
+              0.6
+            ],
+            "scales": [
+              0.08895599999999991
+            ],
+            "dfs": [
+              5.0
+            ],
+            "weights": [
+              1.0
+            ],
+            "support": [
+              0.0,
+              null
+            ],
+            "support_mode": "CONDITION",
+            "transform": "IDENTITY",
+            "recipe": {}
+          },
+          "quantum": "0.01",
+          "reporting_kind": "ROUND",
+          "tie_rule": "HALF_UP",
+          "negative_value_rule": "SYMMETRIC"
+        },
+        "recipe": {
+          "kind": "reported_v1",
+          "latent": {
+            "kind": "student_mixture_v1",
+            "locations": [
+              0.6
+            ],
+            "scales": [
+              0.08895599999999991
+            ],
+            "dfs": [
+              5.0
+            ],
+            "weights": [
+              1.0
+            ],
+            "support": [
+              0.0,
+              null
+            ],
+            "support_mode": "CONDITION",
+            "transform": "IDENTITY",
+            "recipe": {}
+          },
+          "quantum": "0.01",
+          "reporting_kind": "ROUND",
+          "tie_rule": "HALF_UP",
+          "negative_value_rule": "SYMMETRIC"
+        },
+        "parameters": {
+          "location": ".60",
+          "scale": "0.08895599999999991",
+          "df": 5,
+          "support": [
+            0,
+            null
+          ]
+        },
+        "parameter_basis": [
+          {
+            "parameter_id": "location",
+            "scope_model_hash": "7609253af7a6f21ea989cc70c99710fa48966373e3836ac1fa838d0e3790c66f",
+            "value_or_distribution_ref": ".60",
+            "units": "ratio",
+            "role": "predictive_prior",
+            "basis": "JUDGMENT",
+            "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+            "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+          },
+          {
+            "parameter_id": "scale",
+            "scope_model_hash": "7609253af7a6f21ea989cc70c99710fa48966373e3836ac1fa838d0e3790c66f",
+            "value_or_distribution_ref": "0.08895599999999991",
+            "units": "ratio",
+            "role": "predictive_prior",
+            "basis": "JUDGMENT",
+            "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+            "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+          },
+          {
+            "parameter_id": "df",
+            "scope_model_hash": "7609253af7a6f21ea989cc70c99710fa48966373e3836ac1fa838d0e3790c66f",
+            "value_or_distribution_ref": 5,
+            "units": "ratio",
+            "role": "predictive_prior",
+            "basis": "JUDGMENT",
+            "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+            "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+          },
+          {
+            "parameter_id": "support",
+            "scope_model_hash": "7609253af7a6f21ea989cc70c99710fa48966373e3836ac1fa838d0e3790c66f",
+            "value_or_distribution_ref": [
+              0,
+              null
+            ],
+            "units": "ratio",
+            "role": "predictive_prior",
+            "basis": "JUDGMENT",
+            "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+            "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+          }
+        ],
+        "diagnostics": {
+          "judgmental": true
+        },
+        "evidence_class": "JUDGMENTAL",
+        "fit_hash": "7609253af7a6f21ea989cc70c99710fa48966373e3836ac1fa838d0e3790c66f"
+      },
+      "sensitivity_cases": {
+        "stresses/Q03_reporting_truncate": {
+          "law": {
+            "kind": "reported_v1",
+            "latent": {
+              "kind": "student_mixture_v1",
+              "locations": [
+                0.6
+              ],
+              "scales": [
+                0.08895599999999991
+              ],
+              "dfs": [
+                5.0
+              ],
+              "weights": [
+                1.0
+              ],
+              "support": [
+                0.0,
+                null
+              ],
+              "support_mode": "CONDITION",
+              "transform": "IDENTITY",
+              "recipe": {}
+            },
+            "quantum": "0.01",
+            "reporting_kind": "TRUNCATE",
+            "tie_rule": "HALF_UP",
+            "negative_value_rule": "SYMMETRIC"
+          },
+          "payoff": {
+            "reference_stake": 1000,
+            "bullseye_tolerance": "0.04",
+            "partial_tolerance": "0.07",
+            "bullseye_payout_at_reference_stake": 2500,
+            "partial_payout_at_reference_stake": 1750,
+            "miss_payout_at_reference_stake": 0,
+            "scaling_confirmed": true,
+            "scaling_rule": "proportional",
+            "scaling_confirmation_source": "CONDITIONAL planning: observed historical gross proportional case, not universal Round5 evidence",
+            "payout_semantics": "gross",
+            "semantics_confirmation_source": "CONDITIONAL historical-case planning only"
+          },
+          "answer": "0.60",
+          "probabilities": {
+            "bullseye": "0.3651459550167546",
+            "partial_only": "0.1968199775719700",
+            "miss": "0.4380340674112754",
+            "void": "0"
+          },
+          "model_spec": {},
+          "parameter_basis": [
+            {
+              "parameter_id": "location",
+              "scope_model_hash": "7609253af7a6f21ea989cc70c99710fa48966373e3836ac1fa838d0e3790c66f",
+              "value_or_distribution_ref": ".60",
+              "units": "ratio",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "scale",
+              "scope_model_hash": "7609253af7a6f21ea989cc70c99710fa48966373e3836ac1fa838d0e3790c66f",
+              "value_or_distribution_ref": "0.08895599999999991",
+              "units": "ratio",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "df",
+              "scope_model_hash": "7609253af7a6f21ea989cc70c99710fa48966373e3836ac1fa838d0e3790c66f",
+              "value_or_distribution_ref": 5,
+              "units": "ratio",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "support",
+              "scope_model_hash": "7609253af7a6f21ea989cc70c99710fa48966373e3836ac1fa838d0e3790c66f",
+              "value_or_distribution_ref": [
+                0,
+                null
+              ],
+              "units": "ratio",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            }
+          ]
+        },
+        "stresses/Q03_scale_0.5": {
+          "law": {
+            "kind": "reported_v1",
+            "latent": {
+              "kind": "student_mixture_v1",
+              "locations": [
+                0.6
+              ],
+              "scales": [
+                0.044477999999999955
+              ],
+              "dfs": [
+                5.0
+              ],
+              "weights": [
+                1.0
+              ],
+              "support": [
+                0.0,
+                null
+              ],
+              "support_mode": "CONDITION",
+              "transform": "IDENTITY",
+              "recipe": {}
+            },
+            "quantum": "0.01",
+            "reporting_kind": "ROUND",
+            "tie_rule": "HALF_UP",
+            "negative_value_rule": "SYMMETRIC"
+          },
+          "payoff": {
+            "reference_stake": 1000,
+            "bullseye_tolerance": "0.04",
+            "partial_tolerance": "0.07",
+            "bullseye_payout_at_reference_stake": 2500,
+            "partial_payout_at_reference_stake": 1750,
+            "miss_payout_at_reference_stake": 0,
+            "scaling_confirmed": true,
+            "scaling_rule": "proportional",
+            "scaling_confirmation_source": "CONDITIONAL planning: observed historical gross proportional case, not universal Round5 evidence",
+            "payout_semantics": "gross",
+            "semantics_confirmation_source": "CONDITIONAL historical-case planning only"
+          },
+          "answer": "0.60",
+          "probabilities": {
+            "bullseye": "0.6419215671280448",
+            "partial_only": "0.2055336355632295",
+            "miss": "0.1525447973087257",
+            "void": "0"
+          },
+          "model_spec": {},
+          "parameter_basis": [
+            {
+              "parameter_id": "location",
+              "scope_model_hash": "83651cc6795e975a2a8d7d567cc1e4601fb3cf56f82809a95d5fbedaedd71cbc",
+              "value_or_distribution_ref": ".60",
+              "units": "ratio",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "scale",
+              "scope_model_hash": "83651cc6795e975a2a8d7d567cc1e4601fb3cf56f82809a95d5fbedaedd71cbc",
+              "value_or_distribution_ref": "0.044477999999999955",
+              "units": "ratio",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "df",
+              "scope_model_hash": "83651cc6795e975a2a8d7d567cc1e4601fb3cf56f82809a95d5fbedaedd71cbc",
+              "value_or_distribution_ref": 5,
+              "units": "ratio",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "support",
+              "scope_model_hash": "83651cc6795e975a2a8d7d567cc1e4601fb3cf56f82809a95d5fbedaedd71cbc",
+              "value_or_distribution_ref": [
+                0,
+                null
+              ],
+              "units": "ratio",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            }
+          ]
+        },
+        "stresses/Q03_scale_2": {
+          "law": {
+            "kind": "reported_v1",
+            "latent": {
+              "kind": "student_mixture_v1",
+              "locations": [
+                0.6
+              ],
+              "scales": [
+                0.17791199999999982
+              ],
+              "dfs": [
+                5.0
+              ],
+              "weights": [
+                1.0
+              ],
+              "support": [
+                0.0,
+                null
+              ],
+              "support_mode": "CONDITION",
+              "transform": "IDENTITY",
+              "recipe": {}
+            },
+            "quantum": "0.01",
+            "reporting_kind": "ROUND",
+            "tie_rule": "HALF_UP",
+            "negative_value_rule": "SYMMETRIC"
+          },
+          "payoff": {
+            "reference_stake": 1000,
+            "bullseye_tolerance": "0.04",
+            "partial_tolerance": "0.07",
+            "bullseye_payout_at_reference_stake": 2500,
+            "partial_payout_at_reference_stake": 1750,
+            "miss_payout_at_reference_stake": 0,
+            "scaling_confirmed": true,
+            "scaling_rule": "proportional",
+            "scaling_confirmation_source": "CONDITIONAL planning: observed historical gross proportional case, not universal Round5 evidence",
+            "payout_semantics": "gross",
+            "semantics_confirmation_source": "CONDITIONAL historical-case planning only"
+          },
+          "answer": "0.60",
+          "probabilities": {
+            "bullseye": "0.19151045983234066",
+            "partial_only": "0.12072809276563779",
+            "miss": "0.68776144740202155",
+            "void": "0"
+          },
+          "model_spec": {},
+          "parameter_basis": [
+            {
+              "parameter_id": "location",
+              "scope_model_hash": "5926269a82730ca54b904522d59e4242e603e0d983c3e9733966850b1776bc67",
+              "value_or_distribution_ref": ".60",
+              "units": "ratio",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "scale",
+              "scope_model_hash": "5926269a82730ca54b904522d59e4242e603e0d983c3e9733966850b1776bc67",
+              "value_or_distribution_ref": "0.17791199999999982",
+              "units": "ratio",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "df",
+              "scope_model_hash": "5926269a82730ca54b904522d59e4242e603e0d983c3e9733966850b1776bc67",
+              "value_or_distribution_ref": 5,
+              "units": "ratio",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            },
+            {
+              "parameter_id": "support",
+              "scope_model_hash": "5926269a82730ca54b904522d59e4242e603e0d983c3e9733966850b1776bc67",
+              "value_or_distribution_ref": [
+                0,
+                null
+              ],
+              "units": "ratio",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "Recent exact primary EQUITY ratios .60,.67,.60 anchor median.60. Judgment Student df5 scale1.4826*MAD of post2012-definition legacy2006-2019 archive. Seven-year history gap and changed market structure prevent calibration claim; historical scale is a reference-class proxy, not a matched2026 forecast-error estimate.",
+              "uncertainty_method_or_absence": "STRUCTURAL_SENSITIVITY"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

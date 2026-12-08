@@ -1,0 +1,94 @@
+{
+  "run_at": "2026-10-13T13:27:37.505280+00:00",
+  "kind": "dated_bulletin_archive_diagnostic",
+  "rows": [
+    {
+      "release_date": "2026-02-17",
+      "reference_period": "2025 Oct\u2013Dec",
+      "centred_series_label": "2025 NOV",
+      "headline_rate": "5.2",
+      "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/february2026",
+      "provenance": "Manual transcription of dated primary bulletin headline from web tool, accessed 2026-10-13; no contemporaneous file hash/correction archive acquired"
+    },
+    {
+      "release_date": "2026-03-19",
+      "reference_period": "2025 Nov\u20132026 Jan",
+      "centred_series_label": "2025 DEC",
+      "headline_rate": "5.2",
+      "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/march2026",
+      "provenance": "Manual transcription of dated primary bulletin headline from web tool, accessed 2026-10-13; no contemporaneous file hash/correction archive acquired"
+    },
+    {
+      "release_date": "2026-04-21",
+      "reference_period": "2025 Dec\u20132026 Feb",
+      "centred_series_label": "2026 JAN",
+      "headline_rate": "4.9",
+      "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/april2026",
+      "provenance": "Manual transcription of dated primary bulletin headline from web tool, accessed 2026-10-13; no contemporaneous file hash/correction archive acquired"
+    },
+    {
+      "release_date": "2026-05-19",
+      "reference_period": "2026 Jan\u2013Mar",
+      "centred_series_label": "2026 FEB",
+      "headline_rate": "5.0",
+      "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/may2026",
+      "provenance": "Manual transcription of dated primary bulletin headline from web tool, accessed 2026-10-13; no contemporaneous file hash/correction archive acquired"
+    },
+    {
+      "release_date": "2026-06-18",
+      "reference_period": "2026 Feb\u2013Apr",
+      "centred_series_label": "2026 MAR",
+      "headline_rate": "4.9",
+      "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/june2026",
+      "provenance": "Manual transcription of dated primary bulletin headline from web tool, accessed 2026-10-13; no contemporaneous file hash/correction archive acquired"
+    },
+    {
+      "release_date": "2026-07-21",
+      "reference_period": "2026 Mar\u2013May",
+      "centred_series_label": "2026 APR",
+      "headline_rate": "4.9",
+      "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/july2026",
+      "provenance": "Manual transcription of dated primary bulletin headline from web tool, accessed 2026-10-13; no contemporaneous file hash/correction archive acquired"
+    },
+    {
+      "release_date": "2026-08-18",
+      "reference_period": "2026 Apr\u2013Jun",
+      "centred_series_label": "2026 MAY",
+      "headline_rate": "4.9",
+      "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/august2026",
+      "provenance": "Manual transcription of dated primary bulletin headline from web tool, accessed 2026-10-13; no contemporaneous file hash/correction archive acquired"
+    },
+    {
+      "release_date": "2026-09-15",
+      "reference_period": "2026 May\u2013Jul",
+      "centred_series_label": "2026 JUN",
+      "headline_rate": "4.9",
+      "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/september2026",
+      "provenance": "Manual transcription of dated primary bulletin headline from web tool, accessed 2026-10-13; no contemporaneous file hash/correction archive acquired"
+    }
+  ],
+  "n_headlines": 8,
+  "n_transitions": 7,
+  "actual_minus_previous_headline_errors": [
+    "0.0",
+    "-0.3",
+    "0.1",
+    "-0.1",
+    "0.0",
+    "0.0",
+    "0.0"
+  ],
+  "persistence_MAE_pp": 0.07142857142857142,
+  "persistence_RMSE_pp": 0.12535663410560174,
+  "persistence_prediction_minus_actual_bias_pp": 0.04285714285714286,
+  "zero_change_count": 4,
+  "within_0_11_count": 6,
+  "within_0_20_count": 6,
+  "limitations": [
+    "Seven overlapping transitions only; selected contiguous 2026 regime, not general calibration.",
+    "Predictor is previous bulletin first headline, not necessarily latest revised prior period available at each cutoff.",
+    "Publication-day latest predictor may have been unavailable seven days earlier; exact vintage/lead-time backtest not run.",
+    "Dated HTML accessed now; no immutable first-publication snapshots acquired.",
+    "Historical counts are not proposed future hit probabilities; no tail, ensemble or source weights fitted."
+  ]
+}

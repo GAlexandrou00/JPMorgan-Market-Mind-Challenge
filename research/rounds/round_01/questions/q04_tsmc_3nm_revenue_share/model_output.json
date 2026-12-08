@@ -1,0 +1,75 @@
+{
+  "round": 1,
+  "question_id": "Q04",
+  "versions": {
+    "desktop_20261007_v1": {
+      "answer": "31",
+      "probabilities": {
+        "bullseye": "0.1520",
+        "partial_only": "0.5170",
+        "miss": "0.3310"
+      },
+      "law": {
+        "type": "discrete",
+        "nodes": [
+          {
+            "value": "26",
+            "weight": "0.0200"
+          },
+          {
+            "value": "27",
+            "weight": "0.0400"
+          },
+          {
+            "value": "28",
+            "weight": "0.0770"
+          },
+          {
+            "value": "29",
+            "weight": "0.1120"
+          },
+          {
+            "value": "30",
+            "weight": "0.1320"
+          },
+          {
+            "value": "31",
+            "weight": "0.1520"
+          },
+          {
+            "value": "32",
+            "weight": "0.1500"
+          },
+          {
+            "value": "33",
+            "weight": "0.1230"
+          },
+          {
+            "value": "34",
+            "weight": "0.0900"
+          },
+          {
+            "value": "35",
+            "weight": "0.0490"
+          },
+          {
+            "value": "36",
+            "weight": "0.0250"
+          },
+          {
+            "value": "37",
+            "weight": "0.0100"
+          },
+          {
+            "value": "24",
+            "weight": "0.0100"
+          },
+          {
+            "value": "25",
+            "weight": "0.0100"
+          }
+        ]
+      }
+    }
+  }
+}

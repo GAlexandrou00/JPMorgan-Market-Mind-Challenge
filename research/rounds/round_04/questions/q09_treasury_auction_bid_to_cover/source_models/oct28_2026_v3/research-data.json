@@ -1,0 +1,820 @@
+{
+  "question_id": "Q09",
+  "information_cutoff": "2026-10-28T21:27:00+00:00",
+  "candidate_answers": [
+    "1.50",
+    "1.51",
+    "1.52",
+    "1.53",
+    "1.54",
+    "1.55",
+    "1.56",
+    "1.57",
+    "1.58",
+    "1.59",
+    "1.60",
+    "1.61",
+    "1.62",
+    "1.63",
+    "1.64",
+    "1.65",
+    "1.66",
+    "1.67",
+    "1.68",
+    "1.69",
+    "1.70",
+    "1.71",
+    "1.72",
+    "1.73",
+    "1.74",
+    "1.75",
+    "1.76",
+    "1.77",
+    "1.78",
+    "1.79",
+    "1.80",
+    "1.81",
+    "1.82",
+    "1.83",
+    "1.84",
+    "1.85",
+    "1.86",
+    "1.87",
+    "1.88",
+    "1.89",
+    "1.90",
+    "1.91",
+    "1.92",
+    "1.93",
+    "1.94",
+    "1.95",
+    "1.96",
+    "1.97",
+    "1.98",
+    "1.99",
+    "2.00",
+    "2.01",
+    "2.02",
+    "2.03",
+    "2.04",
+    "2.05",
+    "2.06",
+    "2.07",
+    "2.08",
+    "2.09",
+    "2.10",
+    "2.11",
+    "2.12",
+    "2.13",
+    "2.14",
+    "2.15",
+    "2.16",
+    "2.17",
+    "2.18",
+    "2.19",
+    "2.20",
+    "2.21",
+    "2.22",
+    "2.23",
+    "2.24",
+    "2.25",
+    "2.26",
+    "2.27",
+    "2.28",
+    "2.29",
+    "2.30",
+    "2.31",
+    "2.32",
+    "2.33",
+    "2.34",
+    "2.35",
+    "2.36",
+    "2.37",
+    "2.38",
+    "2.39",
+    "2.40",
+    "2.41",
+    "2.42",
+    "2.43",
+    "2.44",
+    "2.45",
+    "2.46",
+    "2.47",
+    "2.48",
+    "2.49",
+    "2.50",
+    "2.51",
+    "2.52",
+    "2.53",
+    "2.54",
+    "2.55",
+    "2.56",
+    "2.57",
+    "2.58",
+    "2.59",
+    "2.60",
+    "2.61",
+    "2.62",
+    "2.63",
+    "2.64",
+    "2.65",
+    "2.66",
+    "2.67",
+    "2.68",
+    "2.69",
+    "2.70",
+    "2.71",
+    "2.72",
+    "2.73",
+    "2.74",
+    "2.75",
+    "2.76",
+    "2.77",
+    "2.78",
+    "2.79",
+    "2.80",
+    "2.81",
+    "2.82",
+    "2.83",
+    "2.84",
+    "2.85",
+    "2.86",
+    "2.87",
+    "2.88",
+    "2.89",
+    "2.90",
+    "2.91",
+    "2.92",
+    "2.93",
+    "2.94",
+    "2.95",
+    "2.96",
+    "2.97",
+    "2.98",
+    "2.99",
+    "3.00",
+    "3.01",
+    "3.02",
+    "3.03",
+    "3.04",
+    "3.05",
+    "3.06",
+    "3.07",
+    "3.08",
+    "3.09",
+    "3.10",
+    "3.11",
+    "3.12",
+    "3.13",
+    "3.14",
+    "3.15",
+    "3.16",
+    "3.17",
+    "3.18",
+    "3.19",
+    "3.20",
+    "3.21",
+    "3.22",
+    "3.23",
+    "3.24",
+    "3.25",
+    "3.26",
+    "3.27",
+    "3.28",
+    "3.29",
+    "3.30",
+    "3.31",
+    "3.32",
+    "3.33",
+    "3.34",
+    "3.35",
+    "3.36",
+    "3.37",
+    "3.38",
+    "3.39",
+    "3.40",
+    "3.41",
+    "3.42",
+    "3.43",
+    "3.44",
+    "3.45",
+    "3.46",
+    "3.47",
+    "3.48",
+    "3.49",
+    "3.50"
+  ],
+  "history": [
+    {
+      "date": "2000-02-09",
+      "bid_to_cover": "1.45",
+      "offering_amount": "10000000000"
+    },
+    {
+      "date": "2000-08-09",
+      "bid_to_cover": "1.95",
+      "offering_amount": "10000000000"
+    },
+    {
+      "date": "2001-02-07",
+      "bid_to_cover": "2.10",
+      "offering_amount": "11000000000"
+    },
+    {
+      "date": "2001-08-08",
+      "bid_to_cover": "2.85",
+      "offering_amount": "11000000000"
+    },
+    {
+      "date": "2002-02-06",
+      "bid_to_cover": "1.80",
+      "offering_amount": "13000000000"
+    },
+    {
+      "date": "2002-08-07",
+      "bid_to_cover": "1.29",
+      "offering_amount": "18000000000"
+    },
+    {
+      "date": "2002-11-06",
+      "bid_to_cover": "1.90",
+      "offering_amount": "18000000000"
+    },
+    {
+      "date": "2003-02-12",
+      "bid_to_cover": "1.85",
+      "offering_amount": "18000000000"
+    },
+    {
+      "date": "2003-05-08",
+      "bid_to_cover": "1.22",
+      "offering_amount": "18000000000"
+    },
+    {
+      "date": "2003-08-07",
+      "bid_to_cover": "2.00",
+      "offering_amount": "18000000000"
+    },
+    {
+      "date": "2003-11-13",
+      "bid_to_cover": "1.90",
+      "offering_amount": "17000000000"
+    },
+    {
+      "date": "2004-02-12",
+      "bid_to_cover": "2.00",
+      "offering_amount": "16000000000"
+    },
+    {
+      "date": "2004-05-13",
+      "bid_to_cover": "2.78",
+      "offering_amount": "15000000000"
+    },
+    {
+      "date": "2004-08-12",
+      "bid_to_cover": "2.90",
+      "offering_amount": "14000000000"
+    },
+    {
+      "date": "2004-11-10",
+      "bid_to_cover": "2.05",
+      "offering_amount": "14000000000"
+    },
+    {
+      "date": "2005-02-10",
+      "bid_to_cover": "2.05",
+      "offering_amount": "14000000000"
+    },
+    {
+      "date": "2005-05-12",
+      "bid_to_cover": "2.33",
+      "offering_amount": "14000000000"
+    },
+    {
+      "date": "2005-08-11",
+      "bid_to_cover": "2.59",
+      "offering_amount": "13000000000"
+    },
+    {
+      "date": "2005-11-10",
+      "bid_to_cover": "2.24",
+      "offering_amount": "13000000000"
+    },
+    {
+      "date": "2006-02-08",
+      "bid_to_cover": "2.32",
+      "offering_amount": "13000000000"
+    },
+    {
+      "date": "2006-05-11",
+      "bid_to_cover": "2.53",
+      "offering_amount": "13000000000"
+    },
+    {
+      "date": "2006-08-09",
+      "bid_to_cover": "2.23",
+      "offering_amount": "13000000000"
+    },
+    {
+      "date": "2006-11-09",
+      "bid_to_cover": "2.21",
+      "offering_amount": "13000000000"
+    },
+    {
+      "date": "2007-02-07",
+      "bid_to_cover": "2.41",
+      "offering_amount": "13000000000"
+    },
+    {
+      "date": "2007-05-08",
+      "bid_to_cover": "2.30",
+      "offering_amount": "13000000000"
+    },
+    {
+      "date": "2007-08-08",
+      "bid_to_cover": "2.30",
+      "offering_amount": "13000000000"
+    },
+    {
+      "date": "2007-11-07",
+      "bid_to_cover": "2.34",
+      "offering_amount": "13000000000"
+    },
+    {
+      "date": "2008-02-06",
+      "bid_to_cover": "2.34",
+      "offering_amount": "13000000000"
+    },
+    {
+      "date": "2008-05-07",
+      "bid_to_cover": "2.21",
+      "offering_amount": "15000000000"
+    },
+    {
+      "date": "2008-08-06",
+      "bid_to_cover": "2.61",
+      "offering_amount": "17000000000"
+    },
+    {
+      "date": "2008-11-12",
+      "bid_to_cover": "2.20",
+      "offering_amount": "20000000000"
+    },
+    {
+      "date": "2009-02-11",
+      "bid_to_cover": "2.21",
+      "offering_amount": "21000000000"
+    },
+    {
+      "date": "2009-05-06",
+      "bid_to_cover": "2.47",
+      "offering_amount": "22000000000"
+    },
+    {
+      "date": "2009-08-12",
+      "bid_to_cover": "2.49",
+      "offering_amount": "23000000000"
+    },
+    {
+      "date": "2009-11-10",
+      "bid_to_cover": "2.81",
+      "offering_amount": "25000000000"
+    },
+    {
+      "date": "2010-02-10",
+      "bid_to_cover": "2.67",
+      "offering_amount": "25000000000"
+    },
+    {
+      "date": "2010-05-12",
+      "bid_to_cover": "2.96",
+      "offering_amount": "24000000000"
+    },
+    {
+      "date": "2010-08-11",
+      "bid_to_cover": "3.04",
+      "offering_amount": "24000000000"
+    },
+    {
+      "date": "2010-11-09",
+      "bid_to_cover": "2.80",
+      "offering_amount": "24000000000"
+    },
+    {
+      "date": "2011-02-09",
+      "bid_to_cover": "3.23",
+      "offering_amount": "24000000000"
+    },
+    {
+      "date": "2011-05-11",
+      "bid_to_cover": "3.00",
+      "offering_amount": "24000000000"
+    },
+    {
+      "date": "2011-08-10",
+      "bid_to_cover": "3.22",
+      "offering_amount": "24000000000"
+    },
+    {
+      "date": "2011-11-09",
+      "bid_to_cover": "2.64",
+      "offering_amount": "24000000000"
+    },
+    {
+      "date": "2012-02-08",
+      "bid_to_cover": "3.05",
+      "offering_amount": "24000000000"
+    },
+    {
+      "date": "2012-05-09",
+      "bid_to_cover": "2.90",
+      "offering_amount": "24000000000"
+    },
+    {
+      "date": "2012-08-08",
+      "bid_to_cover": "2.49",
+      "offering_amount": "24000000000"
+    },
+    {
+      "date": "2012-11-07",
+      "bid_to_cover": "2.59",
+      "offering_amount": "24000000000"
+    },
+    {
+      "date": "2013-02-13",
+      "bid_to_cover": "2.68",
+      "offering_amount": "24000000000"
+    },
+    {
+      "date": "2013-05-08",
+      "bid_to_cover": "2.70",
+      "offering_amount": "24000000000"
+    },
+    {
+      "date": "2013-08-07",
+      "bid_to_cover": "2.45",
+      "offering_amount": "24000000000"
+    },
+    {
+      "date": "2013-11-13",
+      "bid_to_cover": "2.70",
+      "offering_amount": "24000000000"
+    },
+    {
+      "date": "2014-02-12",
+      "bid_to_cover": "2.54",
+      "offering_amount": "24000000000"
+    },
+    {
+      "date": "2014-05-07",
+      "bid_to_cover": "2.63",
+      "offering_amount": "24000000000"
+    },
+    {
+      "date": "2014-08-13",
+      "bid_to_cover": "2.83",
+      "offering_amount": "24000000000"
+    },
+    {
+      "date": "2014-11-12",
+      "bid_to_cover": "2.52",
+      "offering_amount": "24000000000"
+    },
+    {
+      "date": "2015-02-11",
+      "bid_to_cover": "2.62",
+      "offering_amount": "24000000000"
+    },
+    {
+      "date": "2015-05-13",
+      "bid_to_cover": "2.72",
+      "offering_amount": "24000000000"
+    },
+    {
+      "date": "2015-08-12",
+      "bid_to_cover": "2.40",
+      "offering_amount": "24000000000"
+    },
+    {
+      "date": "2015-11-10",
+      "bid_to_cover": "2.58",
+      "offering_amount": "24000000000"
+    },
+    {
+      "date": "2016-02-10",
+      "bid_to_cover": "2.56",
+      "offering_amount": "23000000000"
+    },
+    {
+      "date": "2016-05-11",
+      "bid_to_cover": "2.68",
+      "offering_amount": "23000000000"
+    },
+    {
+      "date": "2016-08-10",
+      "bid_to_cover": "2.43",
+      "offering_amount": "23000000000"
+    },
+    {
+      "date": "2016-11-09",
+      "bid_to_cover": "2.22",
+      "offering_amount": "23000000000"
+    },
+    {
+      "date": "2017-02-08",
+      "bid_to_cover": "2.29",
+      "offering_amount": "23000000000"
+    },
+    {
+      "date": "2017-05-10",
+      "bid_to_cover": "2.33",
+      "offering_amount": "23000000000"
+    },
+    {
+      "date": "2017-08-09",
+      "bid_to_cover": "2.23",
+      "offering_amount": "23000000000"
+    },
+    {
+      "date": "2017-11-08",
+      "bid_to_cover": "2.48",
+      "offering_amount": "23000000000"
+    },
+    {
+      "date": "2018-02-07",
+      "bid_to_cover": "2.34",
+      "offering_amount": "24000000000"
+    },
+    {
+      "date": "2018-05-09",
+      "bid_to_cover": "2.56",
+      "offering_amount": "25000000000"
+    },
+    {
+      "date": "2018-08-08",
+      "bid_to_cover": "2.55",
+      "offering_amount": "26000000000"
+    },
+    {
+      "date": "2018-11-06",
+      "bid_to_cover": "2.54",
+      "offering_amount": "27000000000"
+    },
+    {
+      "date": "2019-02-06",
+      "bid_to_cover": "2.35",
+      "offering_amount": "27000000000"
+    },
+    {
+      "date": "2019-05-08",
+      "bid_to_cover": "2.17",
+      "offering_amount": "27000000000"
+    },
+    {
+      "date": "2019-08-07",
+      "bid_to_cover": "2.20",
+      "offering_amount": "27000000000"
+    },
+    {
+      "date": "2019-11-06",
+      "bid_to_cover": "2.49",
+      "offering_amount": "27000000000"
+    },
+    {
+      "date": "2020-02-12",
+      "bid_to_cover": "2.58",
+      "offering_amount": "27000000000"
+    },
+    {
+      "date": "2020-05-12",
+      "bid_to_cover": "2.69",
+      "offering_amount": "32000000000"
+    },
+    {
+      "date": "2020-08-12",
+      "bid_to_cover": "2.41",
+      "offering_amount": "38000000000"
+    },
+    {
+      "date": "2020-11-10",
+      "bid_to_cover": "2.32",
+      "offering_amount": "41000000000"
+    },
+    {
+      "date": "2021-02-10",
+      "bid_to_cover": "2.37",
+      "offering_amount": "41000000000"
+    },
+    {
+      "date": "2021-05-12",
+      "bid_to_cover": "2.45",
+      "offering_amount": "41000000000"
+    },
+    {
+      "date": "2021-08-11",
+      "bid_to_cover": "2.65",
+      "offering_amount": "41000000000"
+    },
+    {
+      "date": "2021-11-09",
+      "bid_to_cover": "2.35",
+      "offering_amount": "39000000000"
+    },
+    {
+      "date": "2022-02-09",
+      "bid_to_cover": "2.68",
+      "offering_amount": "37000000000"
+    },
+    {
+      "date": "2022-05-11",
+      "bid_to_cover": "2.49",
+      "offering_amount": "36000000000"
+    },
+    {
+      "date": "2022-08-10",
+      "bid_to_cover": "2.53",
+      "offering_amount": "35000000000"
+    },
+    {
+      "date": "2022-11-09",
+      "bid_to_cover": "2.23",
+      "offering_amount": "35000000000"
+    },
+    {
+      "date": "2023-02-08",
+      "bid_to_cover": "2.66",
+      "offering_amount": "35000000000"
+    },
+    {
+      "date": "2023-05-10",
+      "bid_to_cover": "2.45",
+      "offering_amount": "35000000000"
+    },
+    {
+      "date": "2023-08-09",
+      "bid_to_cover": "2.56",
+      "offering_amount": "38000000000"
+    },
+    {
+      "date": "2023-11-08",
+      "bid_to_cover": "2.45",
+      "offering_amount": "40000000000"
+    },
+    {
+      "date": "2024-02-07",
+      "bid_to_cover": "2.56",
+      "offering_amount": "42000000000"
+    },
+    {
+      "date": "2024-05-08",
+      "bid_to_cover": "2.49",
+      "offering_amount": "42000000000"
+    },
+    {
+      "date": "2024-08-07",
+      "bid_to_cover": "2.32",
+      "offering_amount": "42000000000"
+    },
+    {
+      "date": "2024-11-05",
+      "bid_to_cover": "2.58",
+      "offering_amount": "42000000000"
+    },
+    {
+      "date": "2025-02-12",
+      "bid_to_cover": "2.48",
+      "offering_amount": "42000000000"
+    },
+    {
+      "date": "2025-05-06",
+      "bid_to_cover": "2.60",
+      "offering_amount": "42000000000"
+    },
+    {
+      "date": "2025-08-06",
+      "bid_to_cover": "2.35",
+      "offering_amount": "42000000000"
+    },
+    {
+      "date": "2025-11-12",
+      "bid_to_cover": "2.43",
+      "offering_amount": "42000000000"
+    },
+    {
+      "date": "2026-02-11",
+      "bid_to_cover": "2.39",
+      "offering_amount": "42000000000"
+    },
+    {
+      "date": "2026-05-12",
+      "bid_to_cover": "2.40",
+      "offering_amount": "42000000000"
+    },
+    {
+      "date": "2026-08-12",
+      "bid_to_cover": "2.53",
+      "offering_amount": "42000000000"
+    }
+  ],
+  "window": 20,
+  "old_central_components": [
+    {
+      "weight": 0.65,
+      "mean": "historical_mean",
+      "sd": "historical_predictive_sd",
+      "name": "Matched nominal10y new-issue base rate"
+    },
+    {
+      "weight": 0.25,
+      "mean": 2.64,
+      "sd": 0.13,
+      "name": "Strong recent end-demand partly carries into new issue"
+    },
+    {
+      "weight": 0.1,
+      "mean": 2.3,
+      "sd": 0.18,
+      "name": "Refinancing or volatility disappoints demand"
+    }
+  ],
+  "assumptions": {
+    "probability_status": "Judgmental predictive laws anchored in matched records; no out-of-sample calibration established. Numerical reproduction is not calibration.",
+    "confidence_mapping": "P(bullseye)+P(partial-only), integer percentage rounding half-up; official confidence effect UNKNOWN.",
+    "payout_assumption": "Numeric displayed tier returns only; any gross/proportional return assumption is conditional on docs/round4_intake_20261023/payout-audit.json, not universally verified.",
+    "void_probability": 0,
+    "publication_assumption": "Central/stress laws conditional on normal publication/auction. No empirically defensible void estimate; 0 is a planning assumption, not verified impossibility.",
+    "moment_limitation": "Extreme tail buckets preserve all candidate scoring classifications; moments treating bucket labels as actual tail values are approximate.",
+    "parameter_basis": "Recent20 newissue mean2.4765 sd0.115907,predictive tscale0.1187695 df19. Window20=5years chosen as simple recent-regime baseline; mean12 and KDE alternatives retained, not combined using fitted weights.",
+    "tail_convention": "Positive0.01..10 grid; above10.005 bucket20, uniformly miss for1.50..3.50 candidate domain. Tail bucket affects moments, not candidate scoring.",
+    "source_gaps": "Latest primary Aug5 Treasury statement anticipates stable coupon sizes for severalquarters;42bnnewissue is supported expectation, not announced Nov size. Nov4 refunding/CPI Nov10 are postlock catalysts. No official/professional numeric BTC forecast acquired.",
+    "revision_reason": "Replace unsupported65/25/10 mixture central with a parsimonious matched-newissue5-year posterior predictive law; old mixture retained as a full stress. Exact rolling-origin diagnostics do not establish a reliable current-regime reopening effect or calibration. Revision is evidence/structure choice, not a fitted upward calibration adjustment.",
+    "predictive_family": "IID Normal unknown mean/variance with Jeffreys prior yields Student-t(df=n-1,loc=samplemean,scale=s*sqrt(1+1/n)); n20 most recent nominal10y NEW issues. Model assumptions, rather than empirical guarantee. Rounded0.01, conditionpositive.",
+    "validation": "Common pre-origin chronological model diagnostics2010on67,2021on23,2024on11; no test-origin actual seen by predictors. Current archived data may embed old corrections. Modelcomparison exploratory without untouched selection holdout. No uniform calibration multiplier inferred from prior-round outcomes.",
+    "source_match_review": "Preceding reopening predictors exclude4 original10y CUSIPs reissued at3y or6y remaining maturity. They are not matched10y auctions. The20-observation new-issue central sample is unaffected."
+  },
+  "stress_specs": {
+    "recent12_t": {
+      "family": "t",
+      "window": 12
+    },
+    "matched20_normal": {
+      "family": "normal",
+      "window": 20
+    },
+    "matched20_kde": {
+      "family": "kde",
+      "window": 20,
+      "bandwidth_floor": 0.04
+    },
+    "broad_regime_t": {
+      "family": "t",
+      "window": 20,
+      "scale_multiplier": 1.6
+    },
+    "reopening_predictor_t": {
+      "family": "t_explicit",
+      "mean": 2.580855499746799,
+      "scale": 0.16519927058536868,
+      "df": 39
+    },
+    "old_central_mixture": {
+      "family": "old_mixture"
+    },
+    "old_weak_new_issue_demand": {
+      "family": "normal_mixture",
+      "components": [
+        {
+          "weight": 0.85,
+          "mean": 2.36,
+          "sd": 0.19
+        },
+        {
+          "weight": 0.15,
+          "mean": 2.36,
+          "sd": 0.35
+        }
+      ]
+    },
+    "old_strong_new_issue_demand": {
+      "family": "normal_mixture",
+      "components": [
+        {
+          "weight": 0.85,
+          "mean": 2.64,
+          "sd": 0.15
+        },
+        {
+          "weight": 0.15,
+          "mean": 2.64,
+          "sd": 0.28
+        }
+      ]
+    }
+  },
+  "publication_branches": {
+    "normal_auction_probability_assumed": 1,
+    "exceptional_void_probability": "UNKNOWN; no separate empirical estimate",
+    "withinweek_reschedule": "Included per official question",
+    "outsideweek_reschedule": "Unspecified"
+  }
+}

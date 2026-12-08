@@ -1,0 +1,411 @@
+{
+  "round": {
+    "number": 1,
+    "complete": true,
+    "started_at": "2026-10-01T00:00:00+01:00",
+    "timezone": "Europe/London",
+    "expected_lock_at": "2026-10-08T00:00:00+01:00",
+    "lock_time_confirmed": false,
+    "confirmed_lock_at": null,
+    "timing_source": "User statement in execution brief; expected lock approximate, update if the interface supplies a precise deadline."
+  },
+  "dashboard_observation": {
+    "points": 0,
+    "points_cap": 40,
+    "bonuses_earned": 0,
+    "bonuses_available": 4,
+    "next_bonus_question": "Q03",
+    "next_bonus_displayed_points": 5,
+    "bonus_condition": null,
+    "observation_time": null
+  },
+  "questions": [
+    {
+      "question_id": "Q01",
+      "title": "US SEPTEMBER HEADLINE CPI YOY",
+      "wording": "On Wednesday, October 14, the US Bureau of Labor Statistics will publish the Consumer Price Index for September. What will be the official headline US CPI year-on-year inflation rate reported for September?",
+      "analysis_category": "Macro / US inflation",
+      "analysis_category_provenance": "User-supplied analytical label; not an official competition rule",
+      "unit": "percentage_points",
+      "forecast_decimal_places": 1,
+      "resolution": {
+        "authority": "US Bureau of Labor Statistics",
+        "definition": "Headline/all-items CPI, 12-month change, not seasonally adjusted; first publication, ignoring later revisions.",
+        "scheduled_at": "2026-10-14T08:30:00-04:00",
+        "scheduled_date": "2026-10-14",
+        "first_publication_only": true,
+        "time_kind": "scheduled_publication_or_announcement"
+      },
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "0.11",
+        "partial_tolerance": "0.2",
+        "bullseye_payout_at_reference_stake": 2500,
+        "partial_payout_at_reference_stake": 1750,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null
+      },
+      "consensus_forecast_published": true,
+      "source": {
+        "document": "docs/execution_brief.md",
+        "section": "11 / Q01",
+        "full_transcription": "Q01 — US SEPTEMBER HEADLINE CPI YOY\n\nQuestion:\n\nOn Wednesday, October 14, the US Bureau of Labor Statistics will publish the Consumer Price Index for September. What will be the official headline US CPI year-on-year inflation rate reported for September?\n\nInput:\n- one decimal place;\n- example format: 2.9%.\n\nResolution concept:\n- headline/all-items CPI;\n- 12-month percentage change;\n- not seasonally adjusted;\n- first published value;\n- later revisions do not change the result.\n\nResolution authority:\nUS Bureau of Labor Statistics.\n\nScheduled publication:\n14 October 2026 at 08:30 ET.\n\nDisplayed payout information at the 1,000-coin stake shown in the interface:\n\n- Bullseye: within ±0.11 percentage points → 2,500 coins displayed.\n- Partial: within ±0.2 percentage points → 1,750 coins displayed.\n- Miss: 0; stake lost.\n\nA published survey median exists.\n\nIMPORTANT:\nStore these as the payout values displayed by the interface at the displayed reference stake unless proportional scaling has been independently confirmed."
+      },
+      "analysis_path": "questions/q01_us_headline_cpi/analysis.md"
+    },
+    {
+      "question_id": "Q02",
+      "title": "UK AUGUST GDP MOM",
+      "wording": "On Thursday, October 15 2026, the Office for National Statistics will publish its GDP monthly estimate for August. What will be the official month-on-month percentage change in UK GDP reported for August?",
+      "analysis_category": "Macro / UK growth",
+      "analysis_category_provenance": "User-supplied analytical label; not an official competition rule",
+      "unit": "percentage_points",
+      "forecast_decimal_places": 1,
+      "resolution": {
+        "authority": "UK Office for National Statistics",
+        "definition": "Headline August GDP month-on-month percentage change; first publication, ignoring later revisions.",
+        "scheduled_at": "2026-10-15T07:00:00+01:00",
+        "scheduled_date": "2026-10-15",
+        "first_publication_only": true,
+        "time_kind": "scheduled_publication_or_announcement"
+      },
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "0.11",
+        "partial_tolerance": "0.2",
+        "bullseye_payout_at_reference_stake": 2500,
+        "partial_payout_at_reference_stake": 1750,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null
+      },
+      "consensus_forecast_published": true,
+      "source": {
+        "document": "docs/execution_brief.md",
+        "section": "11 / Q02",
+        "full_transcription": "Q02 — UK AUGUST GDP MOM\n\nQuestion:\n\nOn Thursday, October 15 2026, the Office for National Statistics will publish its GDP monthly estimate for August. What will be the official month-on-month percentage change in UK GDP reported for August?\n\nInput:\n- one decimal place;\n- may be positive or negative.\n\nResolution authority:\nUK Office for National Statistics.\n\nResolution:\n- headline month-on-month percentage change for August;\n- first published figure;\n- later revisions do not alter competition resolution.\n\nScheduled publication:\n15 October 2026 at 07:00 UK time.\n\nDisplayed payout at the reference 1,000-coin stake:\n\n- Bullseye: within ±0.11 percentage points → 2,500 coins.\n- Partial: within ±0.2 percentage points → 1,750 coins.\n- Miss: 0; stake lost.\n\nA published survey median exists."
+      },
+      "analysis_path": "questions/q02_uk_gdp/analysis.md"
+    },
+    {
+      "question_id": "Q03",
+      "title": "US CPI FUEL OIL MONTHLY CHANGE",
+      "wording": "The headline CPI figure is an average of more than 200 item categories, and the energy items inside it move far more than the total. In the September CPI report published on Wednesday, October 14 2026, what will be the seasonally adjusted percentage change from August to September in the Fuel oil index?",
+      "analysis_category": "US inflation subcomponent / energy",
+      "analysis_category_provenance": "User-supplied analytical label; not an official competition rule",
+      "unit": "percentage_points",
+      "forecast_decimal_places": 1,
+      "resolution": {
+        "authority": "US Bureau of Labor Statistics",
+        "definition": "BLS CPI Table A, Fuel oil, August–September 2026 seasonally adjusted percent change.",
+        "scheduled_at": null,
+        "scheduled_date": "2026-10-14",
+        "first_publication_only": null,
+        "time_kind": "scheduled_publication_or_announcement"
+      },
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "0.9",
+        "partial_tolerance": "3",
+        "bullseye_payout_at_reference_stake": 3000,
+        "partial_payout_at_reference_stake": 2000,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null
+      },
+      "consensus_forecast_published": false,
+      "source": {
+        "document": "docs/execution_brief.md",
+        "section": "11 / Q03",
+        "full_transcription": "Q03 — US CPI FUEL OIL MONTHLY CHANGE\n\nQuestion:\n\nThe headline CPI figure is an average of more than 200 item categories, and the energy items inside it move far more than the total. In the September CPI report published on Wednesday, October 14 2026, what will be the seasonally adjusted percentage change from August to September in the Fuel oil index?\n\nInput:\n- one decimal place;\n- value may be positive or negative.\n\nResolution:\nBLS CPI Table A value for Fuel oil, Aug.–Sep. 2026 seasonally adjusted percent change.\n\nResolution authority:\nUS Bureau of Labor Statistics.\n\nDisplayed payout at the reference 1,000-coin stake:\n\n- Bullseye: within ±0.9 percentage points → 3,000 coins.\n- Partial: within ±3 percentage points → 2,000 coins.\n- Miss: 0; stake lost.\n\nNo consensus forecast is published for this component according to the competition background.\n\nThe Round 1 dashboard currently identifies Q3 as the next +5 point bonus.\n\nThe exact bonus condition is UNKNOWN.\n\nDo not invent it."
+      },
+      "bonus_observation": {
+        "displayed_points": 5,
+        "condition": null
+      },
+      "analysis_path": "questions/q03_us_fuel_oil_cpi/analysis.md"
+    },
+    {
+      "question_id": "Q04",
+      "title": "TSMC Q3 3-NANOMETRE REVENUE SHARE",
+      "wording": "Taiwan Semiconductor Manufacturing Co. reports third-quarter results on Thursday, October 15 2026, and breaks its wafer revenue down by process node. What percentage of TSMC's Q3 2026 wafer revenue will come from 3-nanometer technology?",
+      "analysis_category": "Semiconductors / company fundamentals",
+      "analysis_category_provenance": "User-supplied analytical label; not an official competition rule",
+      "unit": "percentage_points",
+      "forecast_decimal_places": 0,
+      "resolution": {
+        "authority": "TSMC quarterly results / management report",
+        "definition": "3-nanometre percentage of wafer revenue in Q3 2026 results.",
+        "scheduled_at": null,
+        "scheduled_date": "2026-10-15",
+        "first_publication_only": null,
+        "time_kind": "scheduled_publication_or_announcement"
+      },
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "0.62",
+        "partial_tolerance": "2",
+        "bullseye_payout_at_reference_stake": 3000,
+        "partial_payout_at_reference_stake": 2000,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null
+      },
+      "consensus_forecast_published": false,
+      "source": {
+        "document": "docs/execution_brief.md",
+        "section": "11 / Q04",
+        "full_transcription": "Q04 — TSMC Q3 3-NANOMETRE REVENUE SHARE\n\nQuestion:\n\nTaiwan Semiconductor Manufacturing Co. reports third-quarter results on Thursday, October 15 2026, and breaks its wafer revenue down by process node. What percentage of TSMC's Q3 2026 wafer revenue will come from 3-nanometer technology?\n\nInput:\n- whole-number percentage;\n- example: 24%.\n\nResolution:\n3-nanometre percentage of wafer revenue stated in TSMC's Q3 2026 results.\n\nResolution authority:\nTSMC quarterly results / management report.\n\nDisplayed payout at reference 1,000-coin stake:\n\n- Bullseye: within ±0.62 percentage points → 3,000 coins.\n- Partial: within ±2 percentage points → 2,000 coins.\n- Miss: 0; stake lost.\n\nBackground states no consensus forecast is published specifically for the process-node breakdown."
+      },
+      "analysis_path": "questions/q04_tsmc_3nm_revenue_share/analysis.md"
+    },
+    {
+      "question_id": "Q05",
+      "title": "BRENT-WTI WEEKLY SPREAD RANGE",
+      "wording": "What will be the difference between the widest and narrowest daily settlement spread between front-month ICE Brent and front-month NYMEX WTI over the five sessions from Monday, October 12 2026 to Friday, October 16 2026?",
+      "analysis_category": "Oil / relative-value spread",
+      "analysis_category_provenance": "User-supplied analytical label; not an official competition rule",
+      "unit": "USD_per_barrel",
+      "forecast_decimal_places": 2,
+      "resolution": {
+        "authority": "Official ICE Brent and NYMEX WTI front-month settlements",
+        "definition": "For October 12–16 sessions: max(Brent settlement - WTI settlement) minus min(Brent settlement - WTI settlement).",
+        "scheduled_at": null,
+        "scheduled_date": null,
+        "first_publication_only": null,
+        "observation_window": {
+          "start": "2026-10-12",
+          "end": "2026-10-16",
+          "sessions": 5
+        },
+        "time_kind": "observation_window_only"
+      },
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "0.20",
+        "partial_tolerance": "0.35",
+        "bullseye_payout_at_reference_stake": 2500,
+        "partial_payout_at_reference_stake": 1750,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null
+      },
+      "consensus_forecast_published": null,
+      "source": {
+        "document": "docs/execution_brief.md",
+        "section": "11 / Q05",
+        "full_transcription": "Q05 — BRENT-WTI WEEKLY SPREAD RANGE\n\nQuestion:\n\nWhat will be the difference between the widest and narrowest daily settlement spread between front-month ICE Brent and front-month NYMEX WTI over the five sessions from Monday, October 12 2026 to Friday, October 16 2026?\n\nInput:\n- dollars per barrel;\n- two decimal places.\n\nDefinition:\nFor each day:\n\ndaily spread = front-month Brent settlement - front-month WTI settlement.\n\nThen calculate:\n\nmaximum daily spread during the five sessions\nminus\nminimum daily spread during the five sessions.\n\nDisplayed payout at reference 1,000-coin stake:\n\n- Bullseye: within ±$0.20 → 2,500 coins.\n- Partial: within ±$0.35 → 1,750 coins.\n- Miss: 0; stake lost.\n\nResolution:\nofficial ICE Brent and NYMEX WTI front-month settlement prices for the five sessions."
+      },
+      "analysis_path": "questions/q05_brent_wti_spread_range/analysis.md"
+    },
+    {
+      "question_id": "Q06",
+      "title": "NVIDIA WEEKLY TRADING RANGE",
+      "wording": "Nvidia (NVDA) heads into the week ahead of a heavy semiconductor earnings calendar. What will be the difference between Nvidia's highest and lowest traded prices during regular Nasdaq sessions from Monday, October 12 2026 to Friday, October 16 2026?",
+      "analysis_category": "Equity volatility",
+      "analysis_category_provenance": "User-supplied analytical label; not an official competition rule",
+      "unit": "USD",
+      "forecast_decimal_places": 2,
+      "resolution": {
+        "authority": "Nasdaq official regular-session daily high and low prices",
+        "definition": "October 12–16 highest regular-session traded price minus lowest; exclude pre-market and after-hours.",
+        "scheduled_at": null,
+        "scheduled_date": null,
+        "first_publication_only": null,
+        "observation_window": {
+          "start": "2026-10-12",
+          "end": "2026-10-16",
+          "sessions": 5
+        },
+        "time_kind": "observation_window_only"
+      },
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "2",
+        "partial_tolerance": "3.50",
+        "bullseye_payout_at_reference_stake": 2500,
+        "partial_payout_at_reference_stake": 1750,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null
+      },
+      "consensus_forecast_published": null,
+      "source": {
+        "document": "docs/execution_brief.md",
+        "section": "11 / Q06",
+        "full_transcription": "Q06 — NVIDIA WEEKLY TRADING RANGE\n\nQuestion:\n\nNvidia (NVDA) heads into the week ahead of a heavy semiconductor earnings calendar. What will be the difference between Nvidia's highest and lowest traded prices during regular Nasdaq sessions from Monday, October 12 2026 to Friday, October 16 2026?\n\nInput:\n- dollars;\n- two decimal places.\n\nDefinition:\n\nweekly range =\nhighest regular-session traded price during the five sessions\nminus\nlowest regular-session traded price during the five sessions.\n\nExclude pre-market and after-hours trading.\n\nResolution:\nNasdaq official daily high and low prices during regular trading.\n\nDisplayed payout at reference 1,000-coin stake:\n\n- Bullseye: within ±$2 → 2,500 coins.\n- Partial: within ±$3.50 → 1,750 coins.\n- Miss: 0; stake lost."
+      },
+      "analysis_path": "questions/q06_nvidia_weekly_range/analysis.md"
+    },
+    {
+      "question_id": "Q07",
+      "title": "COMEX COPPER COT NET NON-COMMERCIAL POSITION",
+      "wording": "Every Friday the Commodity Futures Trading Commission publishes its Commitments of Traders report, showing how speculative traders are positioned in each major futures contract. What will be the net non-commercial position in COMEX copper futures, long contracts minus short contracts, in the Legacy futures-only report for positions as of Tuesday, October 13 2026, published Friday, October 16 2026?",
+      "analysis_category": "Commodity positioning",
+      "analysis_category_provenance": "User-supplied analytical label; not an official competition rule",
+      "unit": "contracts",
+      "forecast_decimal_places": 0,
+      "resolution": {
+        "authority": "US Commodity Futures Trading Commission Legacy futures-only COT report",
+        "definition": "COMEX copper non-commercial long minus short contracts; positions as of October 13, published October 16.",
+        "scheduled_at": null,
+        "scheduled_date": "2026-10-16",
+        "first_publication_only": null,
+        "time_kind": "scheduled_publication_or_announcement",
+        "positions_as_of": "2026-10-13"
+      },
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "3100",
+        "partial_tolerance": "10000",
+        "bullseye_payout_at_reference_stake": 3000,
+        "partial_payout_at_reference_stake": 2000,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null
+      },
+      "consensus_forecast_published": false,
+      "source": {
+        "document": "docs/execution_brief.md",
+        "section": "11 / Q07",
+        "full_transcription": "Q07 — COMEX COPPER COT NET NON-COMMERCIAL POSITION\n\nQuestion:\n\nEvery Friday the Commodity Futures Trading Commission publishes its Commitments of Traders report, showing how speculative traders are positioned in each major futures contract. What will be the net non-commercial position in COMEX copper futures, long contracts minus short contracts, in the Legacy futures-only report for positions as of Tuesday, October 13 2026, published Friday, October 16 2026?\n\nInput:\n- whole number of contracts;\n- negative value means net short.\n\nDefinition:\n\nnet non-commercial position =\nnon-commercial long contracts\nminus\nnon-commercial short contracts.\n\nResolution authority:\nUS Commodity Futures Trading Commission Legacy futures-only COT report.\n\nDisplayed payout at reference 1,000-coin stake:\n\n- Bullseye: within ±3,100 contracts → 3,000 coins.\n- Partial: within ±10,000 contracts → 2,000 coins.\n- Miss: 0; stake lost.\n\nNo consensus forecast is published according to the competition background."
+      },
+      "analysis_path": "questions/q07_copper_net_positioning/analysis.md"
+    },
+    {
+      "question_id": "Q08",
+      "title": "US PRE-ELECTION BALLOTS",
+      "wording": "Millions of Americans vote before election day by mail or in person. How many pre-election ballots will have been cast nationally by 12:00 ET on Monday, November 2 2026, according to the University of Florida Election Lab's early-vote tracker?",
+      "analysis_category": "Election administration / early voting",
+      "analysis_category_provenance": "User-supplied analytical label; not an official competition rule",
+      "unit": "millions_of_ballots",
+      "forecast_decimal_places": 1,
+      "resolution": {
+        "authority": "University of Florida Election Lab early-vote tracker",
+        "definition": "National total at 12:00 ET on November 2; ballots returned and accepted, not requested.",
+        "scheduled_at": "2026-11-02T12:00:00-05:00",
+        "scheduled_date": "2026-11-02",
+        "first_publication_only": null,
+        "time_kind": "observation_cutoff",
+        "timezone": "America/New_York"
+      },
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "0.8",
+        "partial_tolerance": "6",
+        "bullseye_payout_at_reference_stake": 3500,
+        "partial_payout_at_reference_stake": 2250,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null
+      },
+      "consensus_forecast_published": false,
+      "source": {
+        "document": "docs/execution_brief.md",
+        "section": "11 / Q08",
+        "full_transcription": "Q08 — US PRE-ELECTION BALLOTS\n\nQuestion:\n\nMillions of Americans vote before election day by mail or in person. How many pre-election ballots will have been cast nationally by 12:00 ET on Monday, November 2 2026, according to the University of Florida Election Lab's early-vote tracker?\n\nInput:\n- millions;\n- one decimal place.\n\nResolution authority:\nUniversity of Florida Election Lab early-vote tracker.\n\nDefinition:\nnational total of pre-election ballots cast shown at 12:00 ET on 2 November 2026.\n\nThe tracker counts ballots returned and accepted rather than merely requested.\n\nDisplayed payout at reference 1,000-coin stake:\n\n- Bullseye: within ±0.8 million → 3,500 coins.\n- Partial: within ±6 million → 2,250 coins.\n- Miss: 0; stake lost.\n\nNo consensus forecast is published according to the competition background."
+      },
+      "analysis_path": "questions/q08_us_early_voting/analysis.md"
+    },
+    {
+      "question_id": "Q09",
+      "title": "HOUSE RACES CALLED REPUBLICAN BY AP",
+      "wording": "Americans vote in the midterm elections on Tuesday, November 3 2026, with all 435 House seats contested. Counting continues for days in close districts. How many House races will the Associated Press have called for the Republican Party by 09:00 ET on Wednesday, November 4 2026?",
+      "analysis_category": "Election counting / AP calls",
+      "analysis_category_provenance": "User-supplied analytical label; not an official competition rule",
+      "unit": "seats",
+      "forecast_decimal_places": 0,
+      "resolution": {
+        "authority": "Associated Press running national tally of called House races",
+        "definition": "Republican House races called by exactly 09:00 ET on November 4; uncalled races excluded and later calls ignored.",
+        "scheduled_at": "2026-11-04T09:00:00-05:00",
+        "scheduled_date": "2026-11-04",
+        "first_publication_only": null,
+        "time_kind": "observation_cutoff",
+        "timezone": "America/New_York"
+      },
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "1",
+        "partial_tolerance": "12",
+        "bullseye_payout_at_reference_stake": 3500,
+        "partial_payout_at_reference_stake": 2250,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null
+      },
+      "consensus_forecast_published": null,
+      "source": {
+        "document": "docs/execution_brief.md",
+        "section": "11 / Q09",
+        "full_transcription": "Q09 — HOUSE RACES CALLED REPUBLICAN BY AP\n\nQuestion:\n\nAmericans vote in the midterm elections on Tuesday, November 3 2026, with all 435 House seats contested. Counting continues for days in close districts. How many House races will the Associated Press have called for the Republican Party by 09:00 ET on Wednesday, November 4 2026?\n\nInput:\n- whole number of seats.\n\nResolution authority:\nAssociated Press running national tally of called House races.\n\nDefinition:\nCount only House races that AP has called for Republican candidates by exactly 09:00 ET on 4 November 2026.\n\nUncalled races do not count.\n\nLater calls do not alter the competition result.\n\nDisplayed payout at reference 1,000-coin stake:\n\n- Bullseye: within ±1 seat → 3,500 coins.\n- Partial: within ±12 seats → 2,250 coins.\n- Miss: 0; stake lost.\n\nThis is an election forecasting question.\n\nResearch should remain neutral and quantitative.\n\nDo not turn this project into political advocacy."
+      },
+      "analysis_path": "questions/q09_republican_house_races_called/analysis.md"
+    },
+    {
+      "question_id": "Q10",
+      "title": "ECONOMICS NOBEL LAUREATE AVERAGE AGE",
+      "wording": "The Royal Swedish Academy of Sciences announces the 2026 Sveriges Riksbank Prize in Economic Sciences on Monday, October 12 2026. The prize can be awarded to up to three laureates. What will be the average age, in completed years on announcement day, of the 2026 laureates?",
+      "analysis_category": "Nobel economics / demographics",
+      "analysis_category_provenance": "User-supplied analytical label; not an official competition rule",
+      "unit": "years",
+      "forecast_decimal_places": 1,
+      "resolution": {
+        "authority": "Nobel Prize organisation official laureate dates of birth",
+        "definition": "Arithmetic mean of each laureate’s completed age on October 12, 2026; up to three laureates.",
+        "scheduled_at": null,
+        "scheduled_date": "2026-10-12",
+        "first_publication_only": null,
+        "time_kind": "scheduled_publication_or_announcement"
+      },
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "3.7",
+        "partial_tolerance": "6.5",
+        "bullseye_payout_at_reference_stake": 2500,
+        "partial_payout_at_reference_stake": 1750,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null
+      },
+      "consensus_forecast_published": null,
+      "source": {
+        "document": "docs/execution_brief.md",
+        "section": "11 / Q10",
+        "full_transcription": "Q10 — ECONOMICS NOBEL LAUREATE AVERAGE AGE\n\nQuestion:\n\nThe Royal Swedish Academy of Sciences announces the 2026 Sveriges Riksbank Prize in Economic Sciences on Monday, October 12 2026. The prize can be awarded to up to three laureates. What will be the average age, in completed years on announcement day, of the 2026 laureates?\n\nInput:\n- one decimal place.\n\nDefinition:\nFor each laureate:\nage in completed years on 12 October 2026.\n\nThen calculate the arithmetic mean of those ages.\n\nResolution authority:\nofficial laureate dates of birth published by the Nobel Prize organisation.\n\nDisplayed payout at reference 1,000-coin stake:\n\n- Bullseye: within ±3.7 years → 2,500 coins.\n- Partial: within ±6.5 years → 1,750 coins.\n- Miss: 0; stake lost."
+      },
+      "analysis_path": "questions/q10_economics_nobel_average_age/analysis.md"
+    }
+  ]
+}

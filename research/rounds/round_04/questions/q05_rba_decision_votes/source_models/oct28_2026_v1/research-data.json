@@ -1,0 +1,258 @@
+{
+  "cutoff": "2026-10-28T20:49:08+00:00",
+  "publication_only_proposal": true,
+  "official_decision": false,
+  "question_id": "Q05",
+  "unit": "votes",
+  "precision": 0,
+  "vote_history": [
+    [
+      "2025-07-08",
+      6,
+      "hold"
+    ],
+    [
+      "2025-08-12",
+      9,
+      "cut25"
+    ],
+    [
+      "2025-09-30",
+      9,
+      "hold"
+    ],
+    [
+      "2025-11-04",
+      9,
+      "hold"
+    ],
+    [
+      "2025-12-09",
+      9,
+      "hold"
+    ],
+    [
+      "2026-02-03",
+      9,
+      "hike25"
+    ],
+    [
+      "2026-03-17",
+      5,
+      "hike25"
+    ],
+    [
+      "2026-05-05",
+      8,
+      "hike25"
+    ],
+    [
+      "2026-06-16",
+      9,
+      "hold"
+    ],
+    [
+      "2026-08-11",
+      9,
+      "hold"
+    ],
+    [
+      "2026-09-29",
+      9,
+      "hike25"
+    ]
+  ],
+  "void_probability": 0.005,
+  "void_stresses": [
+    0,
+    0.02
+  ],
+  "scenarios": {
+    "central": {
+      "paths": [
+        [
+          "hike25",
+          0.79,
+          [
+            0.08,
+            0.06,
+            0.12,
+            0.22,
+            0.52
+          ]
+        ],
+        [
+          "hold",
+          0.18,
+          [
+            0.12,
+            0.1,
+            0.18,
+            0.22,
+            0.38
+          ]
+        ],
+        [
+          "hike50",
+          0.02,
+          [
+            0.22,
+            0.24,
+            0.26,
+            0.18,
+            0.1
+          ]
+        ],
+        [
+          "cut25",
+          0.005,
+          [
+            0.3,
+            0.25,
+            0.2,
+            0.15,
+            0.1
+          ]
+        ],
+        [
+          "other_policy_move",
+          0.005,
+          [
+            0.3,
+            0.25,
+            0.2,
+            0.15,
+            0.1
+          ]
+        ]
+      ]
+    },
+    "high_dissent": {
+      "paths": [
+        [
+          "hike25",
+          0.65,
+          [
+            0.15,
+            0.15,
+            0.2,
+            0.25,
+            0.25
+          ]
+        ],
+        [
+          "hold",
+          0.3,
+          [
+            0.2,
+            0.15,
+            0.25,
+            0.25,
+            0.15
+          ]
+        ],
+        [
+          "hike50",
+          0.03,
+          [
+            0.25,
+            0.25,
+            0.25,
+            0.15,
+            0.1
+          ]
+        ],
+        [
+          "cut25",
+          0.01,
+          [
+            0.3,
+            0.25,
+            0.2,
+            0.15,
+            0.1
+          ]
+        ],
+        [
+          "other_policy_move",
+          0.01,
+          [
+            0.3,
+            0.25,
+            0.2,
+            0.15,
+            0.1
+          ]
+        ]
+      ]
+    },
+    "consensus_hike": {
+      "paths": [
+        [
+          "hike25",
+          0.9,
+          [
+            0.03,
+            0.03,
+            0.07,
+            0.17,
+            0.7
+          ]
+        ],
+        [
+          "hold",
+          0.08,
+          [
+            0.08,
+            0.08,
+            0.14,
+            0.25,
+            0.45
+          ]
+        ],
+        [
+          "hike50",
+          0.01,
+          [
+            0.15,
+            0.2,
+            0.25,
+            0.2,
+            0.2
+          ]
+        ],
+        [
+          "cut25",
+          0.005,
+          [
+            0.25,
+            0.25,
+            0.25,
+            0.15,
+            0.1
+          ]
+        ],
+        [
+          "other_policy_move",
+          0.005,
+          [
+            0.25,
+            0.25,
+            0.25,
+            0.15,
+            0.1
+          ]
+        ]
+      ]
+    }
+  },
+  "assumptions": [
+    "Support5..9 is the legal vote-count domain; every policy branch can contain votes for an exact alternative move and hence dissent.",
+    "Void probability0.5% is separate judgmental publication/governance risk; conditional numeric law sums to1, unconditional scored events must be multiplied by0.995.",
+    "Central conditional policy paths:79%+25bp,18%hold,2%+50bp,0.5%-25bp,0.5%other move (all other action sizes represented).",
+    "Eight of11published votes since July2025 unanimous; four2026hikes produced9,5,8,9votes. Sample is small and not exchangeable.",
+    "PostCPI pricing secondary reports82-85%hike; no directly acquired fresh primary futures snapshot, so central79%+25bp is judgment with policy-path stresses.",
+    "SepCPI4.3%YoY,trimmed3.6%YoY; quarterly trimmed1.0% and3.7% from NAB/market commentary, distinguish from monthly annual3.6.",
+    "Void return unknown: report refund versus total-loss sensitivity; do not merge void with miss."
+  ]
+}

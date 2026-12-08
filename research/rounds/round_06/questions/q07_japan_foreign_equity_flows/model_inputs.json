@@ -1,0 +1,744 @@
+{
+  "round": 6,
+  "question_id": "Q07",
+  "method": "I modelled signed equity-and-fund-share flows from recent and longer weekly windows. Source units of ¥100 million are divided by ten to obtain ¥ billions. The next release before lock is a predictor for an earlier week, not the target outcome.",
+  "versions": {
+    "nov11_2026_afternoon": {
+      "format": "registered_law",
+      "law": {
+        "kind": "reported_v1",
+        "latent": {
+          "kind": "student_mixture_v1",
+          "locations": [
+            363.85,
+            263.9
+          ],
+          "scales": [
+            1056.9455400000002,
+            779.47695
+          ],
+          "dfs": [
+            5.0,
+            5.0
+          ],
+          "weights": [
+            0.75,
+            0.25
+          ],
+          "support": [
+            null,
+            null
+          ],
+          "support_mode": "CONDITION",
+          "transform": "IDENTITY",
+          "recipe": {}
+        },
+        "quantum": "1",
+        "reporting_kind": "ROUND",
+        "tie_rule": "HALF_UP",
+        "negative_value_rule": "SYMMETRIC"
+      },
+      "payoff": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "60",
+        "partial_tolerance": "450",
+        "bullseye_payout_at_reference_stake": 3500,
+        "partial_payout_at_reference_stake": 2250,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": true,
+        "scaling_rule": "proportional",
+        "scaling_confirmation_source": "CONDITIONAL hypothetical planning copy; Round6 rule unverified",
+        "payout_semantics": "gross",
+        "semantics_confirmation_source": "CONDITIONAL gross planning; historical observed-case evidence only"
+      },
+      "answers": [
+        "-3000",
+        "-2975",
+        "-2950",
+        "-2925",
+        "-2900",
+        "-2875",
+        "-2850",
+        "-2825",
+        "-2800",
+        "-2775",
+        "-2750",
+        "-2725",
+        "-2700",
+        "-2675",
+        "-2650",
+        "-2625",
+        "-2600",
+        "-2575",
+        "-2550",
+        "-2525",
+        "-2500",
+        "-2475",
+        "-2450",
+        "-2425",
+        "-2400",
+        "-2375",
+        "-2350",
+        "-2325",
+        "-2300",
+        "-2275",
+        "-2250",
+        "-2225",
+        "-2200",
+        "-2175",
+        "-2150",
+        "-2125",
+        "-2100",
+        "-2075",
+        "-2050",
+        "-2025",
+        "-2000",
+        "-1975",
+        "-1950",
+        "-1925",
+        "-1900",
+        "-1875",
+        "-1850",
+        "-1825",
+        "-1800",
+        "-1775",
+        "-1750",
+        "-1725",
+        "-1700",
+        "-1675",
+        "-1650",
+        "-1625",
+        "-1600",
+        "-1575",
+        "-1550",
+        "-1525",
+        "-1500",
+        "-1475",
+        "-1450",
+        "-1425",
+        "-1400",
+        "-1375",
+        "-1350",
+        "-1325",
+        "-1300",
+        "-1275",
+        "-1250",
+        "-1225",
+        "-1200",
+        "-1175",
+        "-1150",
+        "-1125",
+        "-1100",
+        "-1075",
+        "-1050",
+        "-1025",
+        "-1000",
+        "-975",
+        "-950",
+        "-925",
+        "-900",
+        "-875",
+        "-850",
+        "-825",
+        "-800",
+        "-775",
+        "-750",
+        "-725",
+        "-700",
+        "-675",
+        "-650",
+        "-625",
+        "-600",
+        "-575",
+        "-550",
+        "-525",
+        "-500",
+        "-475",
+        "-450",
+        "-425",
+        "-400",
+        "-375",
+        "-350",
+        "-325",
+        "-300",
+        "-275",
+        "-250",
+        "-225",
+        "-200",
+        "-175",
+        "-150",
+        "-125",
+        "-100",
+        "-75",
+        "-50",
+        "-25",
+        "0",
+        "25",
+        "50",
+        "75",
+        "100",
+        "125",
+        "150",
+        "175",
+        "200",
+        "225",
+        "250",
+        "275",
+        "300",
+        "325",
+        "350",
+        "375",
+        "400",
+        "425",
+        "450",
+        "475",
+        "500",
+        "525",
+        "550",
+        "575",
+        "600",
+        "625",
+        "650",
+        "675",
+        "700",
+        "725",
+        "750",
+        "775",
+        "800",
+        "825",
+        "850",
+        "875",
+        "900",
+        "925",
+        "950",
+        "975",
+        "1000",
+        "1025",
+        "1050",
+        "1075",
+        "1100",
+        "1125",
+        "1150",
+        "1175",
+        "1200",
+        "1225",
+        "1250",
+        "1275",
+        "1300",
+        "1325",
+        "1350",
+        "1375",
+        "1400",
+        "1425",
+        "1450",
+        "1475",
+        "1500",
+        "1525",
+        "1550",
+        "1575",
+        "1600",
+        "1625",
+        "1650",
+        "1675",
+        "1700",
+        "1725",
+        "1750",
+        "1775",
+        "1800",
+        "1825",
+        "1850",
+        "1875",
+        "1900",
+        "1925",
+        "1950",
+        "1975",
+        "2000",
+        "2025",
+        "2050",
+        "2075",
+        "2100",
+        "2125",
+        "2150",
+        "2175",
+        "2200",
+        "2225",
+        "2250",
+        "2275",
+        "2300",
+        "2325",
+        "2350",
+        "2375",
+        "2400",
+        "2425",
+        "2450",
+        "2475",
+        "2500",
+        "2525",
+        "2550",
+        "2575",
+        "2600",
+        "2625",
+        "2650",
+        "2675",
+        "2700",
+        "2725",
+        "2750",
+        "2775",
+        "2800",
+        "2825",
+        "2850",
+        "2875",
+        "2900",
+        "2925",
+        "2950",
+        "2975",
+        "3000",
+        "3025",
+        "3050",
+        "3075",
+        "3100",
+        "3125",
+        "3150",
+        "3175",
+        "3200",
+        "3225",
+        "3250",
+        "3275",
+        "3300",
+        "3325",
+        "3350",
+        "3375",
+        "3400",
+        "3425",
+        "3450",
+        "3475",
+        "3500",
+        "3525",
+        "3550",
+        "3575",
+        "3600",
+        "3625",
+        "3650",
+        "3675",
+        "3700",
+        "3725",
+        "3750",
+        "3775",
+        "3800",
+        "3825",
+        "3850",
+        "3875",
+        "3900",
+        "3925",
+        "3950",
+        "3975",
+        "4000"
+      ],
+      "answer_domain": null,
+      "decimal_places": 0,
+      "dataset": {
+        "rows": []
+      },
+      "model_spec": {},
+      "parameter_basis": [
+        {
+          "parameter_id": "complete_predictive_parameters",
+          "scope_model_hash": "ebf296d993af8950ed1e078d2ed874e62c3b52e14bcca16500eb00846d7bad91",
+          "value_or_distribution_ref": {
+            "kind": "reported_v1",
+            "latent": {
+              "kind": "student_mixture_v1",
+              "locations": [
+                363.85,
+                263.9
+              ],
+              "scales": [
+                1056.9455400000002,
+                779.47695
+              ],
+              "dfs": [
+                5.0,
+                5.0
+              ],
+              "weights": [
+                0.75,
+                0.25
+              ],
+              "support": [
+                null,
+                null
+              ],
+              "support_mode": "CONDITION",
+              "transform": "IDENTITY",
+              "recipe": {}
+            },
+            "quantum": "1",
+            "reporting_kind": "ROUND",
+            "tie_rule": "HALF_UP",
+            "negative_value_rule": "SYMMETRIC"
+          },
+          "units": "jpy_billions",
+          "role": "predictive_prior",
+          "basis": "JUDGMENT",
+          "rationale": "Primary MOF weekly foreign equity ANDfund-share net acquisitions, source100million yen divided10. Unconditional future-week level law; targetNov8-14 is not latestOct25-31. Locations/scales=52week and156week medians/1.4826MAD. 75/25 window weights and df5 judgment. Current-vintage history cannot prove realtime skill; two-week information lag, quarter-end and policy tails remain.",
+          "uncertainty_method_or_absence": "COMPLETE_HEAVY_TAIL_LAW_AND_UNWEIGHTED_STRUCTURAL_SENSITIVITIES"
+        }
+      ],
+      "limitations": [
+        "Native independent scientific reviewer tool isolation unavailable; source research and deterministic recipes continue.",
+        "Gross/proportional payout, cash forfeiture and inclusive absolute bands require explicit conditional planning.",
+        "Primary MOF weekly foreign equity ANDfund-share net acquisitions, source100million yen divided10. Unconditional future-week level law; targetNov8-14 is not latestOct25-31. Locations/scales=52week and156week medians/1.4826MAD. 75/25 window weights and df5 judgment. Current-vintage history cannot prove realtime skill; two-week information lag, quarter-end and policy tails remain.",
+        "Reporting precision TRANSCRIBED from screenshot. HALF_UP/tie rule remains a conditional computational convention; no official rule verification claimed.",
+        "Independent fresh payout-blind review unavailable. Probabilities are conditional model outputs, not guaranteed accuracy."
+      ],
+      "answer": "325",
+      "data_cutoff": "2026-11-11T12:34:10.411103+00:00",
+      "source_urls": [
+        "https://www.mof.go.jp/policy/international_policy/reference/itn_transactions_in_securities/week.csv"
+      ],
+      "fit": {
+        "law": {
+          "kind": "reported_v1",
+          "latent": {
+            "kind": "student_mixture_v1",
+            "locations": [
+              363.85,
+              263.9
+            ],
+            "scales": [
+              1056.9455400000002,
+              779.47695
+            ],
+            "dfs": [
+              5.0,
+              5.0
+            ],
+            "weights": [
+              0.75,
+              0.25
+            ],
+            "support": [
+              null,
+              null
+            ],
+            "support_mode": "CONDITION",
+            "transform": "IDENTITY",
+            "recipe": {}
+          },
+          "quantum": "1",
+          "reporting_kind": "ROUND",
+          "tie_rule": "HALF_UP",
+          "negative_value_rule": "SYMMETRIC"
+        },
+        "recipe": {
+          "kind": "reported_v1",
+          "latent": {
+            "kind": "student_mixture_v1",
+            "locations": [
+              363.85,
+              263.9
+            ],
+            "scales": [
+              1056.9455400000002,
+              779.47695
+            ],
+            "dfs": [
+              5.0,
+              5.0
+            ],
+            "weights": [
+              0.75,
+              0.25
+            ],
+            "support": [
+              null,
+              null
+            ],
+            "support_mode": "CONDITION",
+            "transform": "IDENTITY",
+            "recipe": {}
+          },
+          "quantum": "1",
+          "reporting_kind": "ROUND",
+          "tie_rule": "HALF_UP",
+          "negative_value_rule": "SYMMETRIC"
+        },
+        "parameters": {
+          "complete_predictive_parameters": {
+            "kind": "reported_v1",
+            "latent": {
+              "kind": "student_mixture_v1",
+              "locations": [
+                363.85,
+                263.9
+              ],
+              "scales": [
+                1056.9455400000002,
+                779.47695
+              ],
+              "dfs": [
+                5.0,
+                5.0
+              ],
+              "weights": [
+                0.75,
+                0.25
+              ],
+              "support": [
+                null,
+                null
+              ],
+              "support_mode": "CONDITION",
+              "transform": "IDENTITY",
+              "recipe": {}
+            },
+            "quantum": "1",
+            "reporting_kind": "ROUND",
+            "tie_rule": "HALF_UP",
+            "negative_value_rule": "SYMMETRIC"
+          }
+        },
+        "parameter_basis": [
+          {
+            "parameter_id": "complete_predictive_parameters",
+            "scope_model_hash": "ebf296d993af8950ed1e078d2ed874e62c3b52e14bcca16500eb00846d7bad91",
+            "value_or_distribution_ref": {
+              "kind": "reported_v1",
+              "latent": {
+                "kind": "student_mixture_v1",
+                "locations": [
+                  363.85,
+                  263.9
+                ],
+                "scales": [
+                  1056.9455400000002,
+                  779.47695
+                ],
+                "dfs": [
+                  5.0,
+                  5.0
+                ],
+                "weights": [
+                  0.75,
+                  0.25
+                ],
+                "support": [
+                  null,
+                  null
+                ],
+                "support_mode": "CONDITION",
+                "transform": "IDENTITY",
+                "recipe": {}
+              },
+              "quantum": "1",
+              "reporting_kind": "ROUND",
+              "tie_rule": "HALF_UP",
+              "negative_value_rule": "SYMMETRIC"
+            },
+            "units": "jpy_billions",
+            "role": "predictive_prior",
+            "basis": "JUDGMENT",
+            "rationale": "Primary MOF weekly foreign equity ANDfund-share net acquisitions, source100million yen divided10. Unconditional future-week level law; targetNov8-14 is not latestOct25-31. Locations/scales=52week and156week medians/1.4826MAD. 75/25 window weights and df5 judgment. Current-vintage history cannot prove realtime skill; two-week information lag, quarter-end and policy tails remain.",
+            "uncertainty_method_or_absence": "COMPLETE_HEAVY_TAIL_LAW_AND_UNWEIGHTED_STRUCTURAL_SENSITIVITIES"
+          }
+        ],
+        "diagnostics": {
+          "judgmental": true
+        },
+        "evidence_class": "JUDGMENTAL",
+        "fit_hash": "ebf296d993af8950ed1e078d2ed874e62c3b52e14bcca16500eb00846d7bad91"
+      },
+      "publication": {
+        "void_probability": null,
+        "valid_resolution_probability": null,
+        "conditional_case": "GIVEN_VALID_RESOLUTION"
+      },
+      "sensitivity_cases": {
+        "stresses/Q07_recent26weeks": {
+          "law": {
+            "kind": "reported_v1",
+            "latent": {
+              "kind": "student_mixture_v1",
+              "locations": [
+                7.299999999999999
+              ],
+              "scales": [
+                1116.3978
+              ],
+              "dfs": [
+                5.0
+              ],
+              "weights": [
+                1.0
+              ],
+              "support": [
+                null,
+                null
+              ],
+              "support_mode": "CONDITION",
+              "transform": "IDENTITY",
+              "recipe": {}
+            },
+            "quantum": "1",
+            "reporting_kind": "ROUND",
+            "tie_rule": "HALF_UP",
+            "negative_value_rule": "SYMMETRIC"
+          },
+          "payoff": {
+            "reference_stake": 1000,
+            "bullseye_tolerance": "60",
+            "partial_tolerance": "450",
+            "bullseye_payout_at_reference_stake": 3500,
+            "partial_payout_at_reference_stake": 2250,
+            "miss_payout_at_reference_stake": 0,
+            "scaling_confirmed": true,
+            "scaling_rule": "proportional",
+            "scaling_confirmation_source": "CONDITIONAL hypothetical planning copy; Round6 rule unverified",
+            "payout_semantics": "gross",
+            "semantics_confirmation_source": "CONDITIONAL gross planning; historical observed-case evidence only"
+          },
+          "answer": "325",
+          "probabilities": {
+            "bullseye": "0.03918753711437423",
+            "partial_only": "0.24484008283893827",
+            "miss": "0.7159723800466875",
+            "void": "0"
+          },
+          "model_spec": {},
+          "parameter_basis": [
+            {
+              "parameter_id": "complete_predictive_parameters",
+              "scope_model_hash": "43971119af1186e2b6aedec7508b22e9073adc715d3d9697163027f34784c416",
+              "value_or_distribution_ref": {
+                "kind": "reported_v1",
+                "latent": {
+                  "kind": "student_mixture_v1",
+                  "locations": [
+                    7.299999999999999
+                  ],
+                  "scales": [
+                    1116.3978
+                  ],
+                  "dfs": [
+                    5.0
+                  ],
+                  "weights": [
+                    1.0
+                  ],
+                  "support": [
+                    null,
+                    null
+                  ],
+                  "support_mode": "CONDITION",
+                  "transform": "IDENTITY",
+                  "recipe": {}
+                },
+                "quantum": "1",
+                "reporting_kind": "ROUND",
+                "tie_rule": "HALF_UP",
+                "negative_value_rule": "SYMMETRIC"
+              },
+              "units": "jpy_billions",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "Unweighted structural stress: recent26weeks. Primary MOF weekly foreign equity ANDfund-share net acquisitions, source100million yen divided10. Unconditional future-week level law; targetNov8-14 is not latestOct25-31. Locations/scales=52week and156week medians/1.4826MAD. 75/25 window weights and df5 judgment. Current-vintage history cannot prove realtime skill; two-week information lag, quarter-end and policy tails remain.",
+              "uncertainty_method_or_absence": "COMPLETE_HEAVY_TAIL_LAW_AND_UNWEIGHTED_STRUCTURAL_SENSITIVITIES"
+            }
+          ]
+        },
+        "stresses/Q07_wider_tail": {
+          "law": {
+            "kind": "reported_v1",
+            "latent": {
+              "kind": "student_mixture_v1",
+              "locations": [
+                363.85
+              ],
+              "scales": [
+                1585.4183100000002
+              ],
+              "dfs": [
+                5.0
+              ],
+              "weights": [
+                1.0
+              ],
+              "support": [
+                null,
+                null
+              ],
+              "support_mode": "CONDITION",
+              "transform": "IDENTITY",
+              "recipe": {}
+            },
+            "quantum": "1",
+            "reporting_kind": "ROUND",
+            "tie_rule": "HALF_UP",
+            "negative_value_rule": "SYMMETRIC"
+          },
+          "payoff": {
+            "reference_stake": 1000,
+            "bullseye_tolerance": "60",
+            "partial_tolerance": "450",
+            "bullseye_payout_at_reference_stake": 3500,
+            "partial_payout_at_reference_stake": 2250,
+            "miss_payout_at_reference_stake": 0,
+            "scaling_confirmed": true,
+            "scaling_rule": "proportional",
+            "scaling_confirmation_source": "CONDITIONAL hypothetical planning copy; Round6 rule unverified",
+            "payout_semantics": "gross",
+            "semantics_confirmation_source": "CONDITIONAL gross planning; historical observed-case evidence only"
+          },
+          "answer": "325",
+          "probabilities": {
+            "bullseye": "0.028952933702928285",
+            "partial_only": "0.183288773535598085",
+            "miss": "0.78775829276147363",
+            "void": "0"
+          },
+          "model_spec": {},
+          "parameter_basis": [
+            {
+              "parameter_id": "complete_predictive_parameters",
+              "scope_model_hash": "b41e1f9de0dde16e9da08ae51903d98ab41f6531c8e5e750f7c5030641529a7e",
+              "value_or_distribution_ref": {
+                "kind": "reported_v1",
+                "latent": {
+                  "kind": "student_mixture_v1",
+                  "locations": [
+                    363.85
+                  ],
+                  "scales": [
+                    1585.4183100000002
+                  ],
+                  "dfs": [
+                    5.0
+                  ],
+                  "weights": [
+                    1.0
+                  ],
+                  "support": [
+                    null,
+                    null
+                  ],
+                  "support_mode": "CONDITION",
+                  "transform": "IDENTITY",
+                  "recipe": {}
+                },
+                "quantum": "1",
+                "reporting_kind": "ROUND",
+                "tie_rule": "HALF_UP",
+                "negative_value_rule": "SYMMETRIC"
+              },
+              "units": "jpy_billions",
+              "role": "predictive_prior",
+              "basis": "JUDGMENT",
+              "rationale": "Unweighted structural stress: wider_tail. Primary MOF weekly foreign equity ANDfund-share net acquisitions, source100million yen divided10. Unconditional future-week level law; targetNov8-14 is not latestOct25-31. Locations/scales=52week and156week medians/1.4826MAD. 75/25 window weights and df5 judgment. Current-vintage history cannot prove realtime skill; two-week information lag, quarter-end and policy tails remain.",
+              "uncertainty_method_or_absence": "COMPLETE_HEAVY_TAIL_LAW_AND_UNWEIGHTED_STRUCTURAL_SENSITIVITIES"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

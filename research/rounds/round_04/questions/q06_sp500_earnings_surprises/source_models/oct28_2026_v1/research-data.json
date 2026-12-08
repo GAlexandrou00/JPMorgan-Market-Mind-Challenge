@@ -1,0 +1,109 @@
+{
+  "cutoff": "2026-10-28T20:49:08+00:00",
+  "publication_only_proposal": true,
+  "official_decision": false,
+  "question_id": "Q06",
+  "unit": "percentage_points",
+  "precision": 1,
+  "known_pairs": [
+    [
+      118,
+      98,
+      0.2
+    ],
+    [
+      119,
+      99,
+      0.2
+    ],
+    [
+      120,
+      100,
+      0.2
+    ],
+    [
+      121,
+      100,
+      0.2
+    ],
+    [
+      122,
+      101,
+      0.2
+    ]
+  ],
+  "final_denominators": [
+    [
+      400,
+      0.2
+    ],
+    [
+      430,
+      0.35
+    ],
+    [
+      455,
+      0.45
+    ]
+  ],
+  "scenarios": {
+    "central": [
+      [
+        0.65,
+        0.8,
+        160
+      ],
+      [
+        0.2,
+        0.75,
+        120
+      ],
+      [
+        0.15,
+        0.85,
+        120
+      ]
+    ],
+    "weak_remaining_reporters": [
+      [
+        1,
+        0.755,
+        80
+      ]
+    ],
+    "strong_remaining_reporters": [
+      [
+        1,
+        0.835,
+        80
+      ]
+    ],
+    "wide_sector_common_risk": [
+      [
+        0.4,
+        0.8,
+        70
+      ],
+      [
+        0.3,
+        0.72,
+        60
+      ],
+      [
+        0.3,
+        0.87,
+        60
+      ]
+    ]
+  },
+  "assumptions": [
+    "Oct23primaryFactSet:24%companiesreported,83%positiveEPS,179companies expectednextweek; exactcounts notpublished in inspected top-line source.",
+    "Knownpairs118..122reported with98..101beats approximate displayed24%/83%rounding; uniformweights arejudgment, notmeasuredcounts.",
+    "Final reporter denominator400/430/455weights20/35/45%; known179upcomingreporters plushistorical firstFridayNovember81-91% support broad coverageaboveofficial background roughly75%.",
+    "Central future-reporter beat-rate mixture65%Beta(128,32),20%Beta(90,30),15%Beta(102,18); means80/75/85%,concentrations160/120/120judgmental.",
+    "Beta-binomial integrates common-beat-rate uncertainty and finitefuturebeats; alreadyreported120mostlyfixed rather than resampled as unknown.",
+    "Round100*(knownbeats+futurebeats)/finaldenominator to nearestwholepercentage; inspectedFactSet reports printintegerpercent, submittedanswer may stilluseone decimal.",
+    "2023early73to82,2024early75to75,2025early87to82 matchedtwo-weekpublished changes; only3years, availabilitydatesdiffer, noforecastcalibration.",
+    "No direct market-implied beat-share expectation identified; currentearningsgrowth or surprise magnitude is not the beat percentage."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "marketmind-orchestrator-ui",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "setup": "node scripts/setup_ui.mjs"
+  },
+  "dependencies": {
+    "marked": "18.1.0",
+    "dompurify": "3.4.16",
+    "katex": "0.19.0"
+  }
+}

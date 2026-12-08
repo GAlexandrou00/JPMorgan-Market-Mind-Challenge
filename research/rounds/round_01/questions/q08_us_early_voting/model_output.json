@@ -1,0 +1,154 @@
+{
+  "round": 1,
+  "question_id": "Q08",
+  "versions": {
+    "desktop_20261007_v1": {
+      "answer": "44.2",
+      "probabilities": {
+        "bullseye": "0.13890583333333334",
+        "partial_only": "0.6231920833333333",
+        "miss": "0.23790208333333332"
+      },
+      "law": {
+        "type": "continuous_mixture",
+        "components": [
+          {
+            "kind": "uniform_difference",
+            "participation_lower": "40",
+            "participation_upper": "44",
+            "lag_lower": "0",
+            "lag_upper": "1",
+            "weight": "0.028500"
+          },
+          {
+            "kind": "uniform_difference",
+            "participation_lower": "40",
+            "participation_upper": "44",
+            "lag_lower": "1",
+            "lag_upper": "3",
+            "weight": "0.071250"
+          },
+          {
+            "kind": "uniform_difference",
+            "participation_lower": "40",
+            "participation_upper": "44",
+            "lag_lower": "3",
+            "lag_upper": "6",
+            "weight": "0.035625"
+          },
+          {
+            "kind": "uniform_difference",
+            "participation_lower": "40",
+            "participation_upper": "44",
+            "lag_lower": "6",
+            "lag_upper": "10",
+            "weight": "0.007125"
+          },
+          {
+            "kind": "uniform_difference",
+            "participation_lower": "44",
+            "participation_upper": "48",
+            "lag_lower": "0",
+            "lag_upper": "1",
+            "weight": "0.076000"
+          },
+          {
+            "kind": "uniform_difference",
+            "participation_lower": "44",
+            "participation_upper": "48",
+            "lag_lower": "1",
+            "lag_upper": "3",
+            "weight": "0.190000"
+          },
+          {
+            "kind": "uniform_difference",
+            "participation_lower": "44",
+            "participation_upper": "48",
+            "lag_lower": "3",
+            "lag_upper": "6",
+            "weight": "0.095000"
+          },
+          {
+            "kind": "uniform_difference",
+            "participation_lower": "44",
+            "participation_upper": "48",
+            "lag_lower": "6",
+            "lag_upper": "10",
+            "weight": "0.019000"
+          },
+          {
+            "kind": "uniform_difference",
+            "participation_lower": "48",
+            "participation_upper": "52",
+            "lag_lower": "0",
+            "lag_upper": "1",
+            "weight": "0.057000"
+          },
+          {
+            "kind": "uniform_difference",
+            "participation_lower": "48",
+            "participation_upper": "52",
+            "lag_lower": "1",
+            "lag_upper": "3",
+            "weight": "0.142500"
+          },
+          {
+            "kind": "uniform_difference",
+            "participation_lower": "48",
+            "participation_upper": "52",
+            "lag_lower": "3",
+            "lag_upper": "6",
+            "weight": "0.071250"
+          },
+          {
+            "kind": "uniform_difference",
+            "participation_lower": "48",
+            "participation_upper": "52",
+            "lag_lower": "6",
+            "lag_upper": "10",
+            "weight": "0.014250"
+          },
+          {
+            "kind": "uniform_difference",
+            "participation_lower": "52",
+            "participation_upper": "58",
+            "lag_lower": "0",
+            "lag_upper": "1",
+            "weight": "0.028500"
+          },
+          {
+            "kind": "uniform_difference",
+            "participation_lower": "52",
+            "participation_upper": "58",
+            "lag_lower": "1",
+            "lag_upper": "3",
+            "weight": "0.071250"
+          },
+          {
+            "kind": "uniform_difference",
+            "participation_lower": "52",
+            "participation_upper": "58",
+            "lag_lower": "3",
+            "lag_upper": "6",
+            "weight": "0.035625"
+          },
+          {
+            "kind": "uniform_difference",
+            "participation_lower": "52",
+            "participation_upper": "58",
+            "lag_lower": "6",
+            "lag_upper": "10",
+            "weight": "0.007125"
+          },
+          {
+            "kind": "uniform",
+            "lower": "28",
+            "upper": "38",
+            "weight": "0.05",
+            "interpretation": "Last available stale national snapshot; replaces participation-minus-lag branch, not additional subtraction"
+          }
+        ]
+      }
+    }
+  }
+}

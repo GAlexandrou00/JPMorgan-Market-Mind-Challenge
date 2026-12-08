@@ -1,0 +1,505 @@
+{
+  "data_cutoff": "2026-10-28T17:08:00+00:00",
+  "cutoff_note": "Primary captures ~17:01\u201317:08 UTC; built20:49+; final fresh-information check delegated to parent. No future data used.",
+  "recipe_version": "oct28_2026_q01_q03_v1",
+  "official_status": "PROPOSAL_ONLY; no decision approval submission or result created",
+  "payout_at_1000": [
+    2500,
+    1750,
+    0
+  ],
+  "confidence_mapping": "P(bullseye)+P(partial-only), round half up to integer percent; official scoring effect UNKNOWN",
+  "question_id": "Q01",
+  "unit": "percentage_points",
+  "precision": 1,
+  "band_bullseye": ".11",
+  "band_partial": ".2",
+  "grid": {
+    "lower": 0,
+    "upper": 100,
+    "step": 0.1,
+    "physical_truncation": true
+  },
+  "candidates": {
+    "lower": 0,
+    "upper": 100,
+    "step": 0.1
+  },
+  "historical": [
+    {
+      "month": "January 2018",
+      "rate": 5.9
+    },
+    {
+      "month": "February 2018",
+      "rate": 6.0
+    },
+    {
+      "month": "March 2018",
+      "rate": 5.8
+    },
+    {
+      "month": "April 2018",
+      "rate": 5.8
+    },
+    {
+      "month": "May 2018",
+      "rate": 5.9
+    },
+    {
+      "month": "June 2018",
+      "rate": 6.0
+    },
+    {
+      "month": "July 2018",
+      "rate": 5.9
+    },
+    {
+      "month": "August 2018",
+      "rate": 6.0
+    },
+    {
+      "month": "September 2018",
+      "rate": 5.8
+    },
+    {
+      "month": "October 2018",
+      "rate": 5.6
+    },
+    {
+      "month": "November 2018",
+      "rate": 5.7
+    },
+    {
+      "month": "December 2018",
+      "rate": 5.6
+    },
+    {
+      "month": "January 2019",
+      "rate": 5.7
+    },
+    {
+      "month": "February 2019",
+      "rate": 5.8
+    },
+    {
+      "month": "March 2019",
+      "rate": 5.8
+    },
+    {
+      "month": "April 2019",
+      "rate": 5.7
+    },
+    {
+      "month": "May 2019",
+      "rate": 5.5
+    },
+    {
+      "month": "June 2019",
+      "rate": 5.6
+    },
+    {
+      "month": "July 2019",
+      "rate": 5.7
+    },
+    {
+      "month": "August 2019",
+      "rate": 5.7
+    },
+    {
+      "month": "September 2019",
+      "rate": 5.6
+    },
+    {
+      "month": "October 2019",
+      "rate": 5.6
+    },
+    {
+      "month": "November 2019",
+      "rate": 5.9
+    },
+    {
+      "month": "December 2019",
+      "rate": 5.6
+    },
+    {
+      "month": "January 2020",
+      "rate": 5.5
+    },
+    {
+      "month": "February 2020",
+      "rate": 5.8
+    },
+    {
+      "month": "March 2020",
+      "rate": 8.5
+    },
+    {
+      "month": "April 2020",
+      "rate": 13.7
+    },
+    {
+      "month": "May 2020",
+      "rate": 14.2
+    },
+    {
+      "month": "June 2020",
+      "rate": 12.6
+    },
+    {
+      "month": "July 2020",
+      "rate": 10.9
+    },
+    {
+      "month": "August 2020",
+      "rate": 10.1
+    },
+    {
+      "month": "September 2020",
+      "rate": 9.1
+    },
+    {
+      "month": "October 2020",
+      "rate": 9.0
+    },
+    {
+      "month": "November 2020",
+      "rate": 8.6
+    },
+    {
+      "month": "December 2020",
+      "rate": 8.9
+    },
+    {
+      "month": "January 2021",
+      "rate": 9.2
+    },
+    {
+      "month": "February 2021",
+      "rate": 8.5
+    },
+    {
+      "month": "March 2021",
+      "rate": 7.7
+    },
+    {
+      "month": "April 2021",
+      "rate": 8.2
+    },
+    {
+      "month": "May 2021",
+      "rate": 8.3
+    },
+    {
+      "month": "June 2021",
+      "rate": 7.9
+    },
+    {
+      "month": "July 2021",
+      "rate": 7.4
+    },
+    {
+      "month": "August 2021",
+      "rate": 7.1
+    },
+    {
+      "month": "September 2021",
+      "rate": 7.0
+    },
+    {
+      "month": "October 2021",
+      "rate": 6.5
+    },
+    {
+      "month": "November 2021",
+      "rate": 6.1
+    },
+    {
+      "month": "December 2021",
+      "rate": 5.9
+    },
+    {
+      "month": "January 2022",
+      "rate": 6.4
+    },
+    {
+      "month": "February 2022",
+      "rate": 5.5
+    },
+    {
+      "month": "March 2022",
+      "rate": 5.4
+    },
+    {
+      "month": "April 2022",
+      "rate": 5.4
+    },
+    {
+      "month": "May 2022",
+      "rate": 5.2
+    },
+    {
+      "month": "June 2022",
+      "rate": 4.9
+    },
+    {
+      "month": "July 2022",
+      "rate": 4.8
+    },
+    {
+      "month": "August 2022",
+      "rate": 5.2
+    },
+    {
+      "month": "September 2022",
+      "rate": 5.1
+    },
+    {
+      "month": "October 2022",
+      "rate": 5.1
+    },
+    {
+      "month": "November 2022",
+      "rate": 5.0
+    },
+    {
+      "month": "December 2022",
+      "rate": 5.0
+    },
+    {
+      "month": "January 2023",
+      "rate": 5.1
+    },
+    {
+      "month": "February 2023",
+      "rate": 5.2
+    },
+    {
+      "month": "March 2023",
+      "rate": 5.1
+    },
+    {
+      "month": "April 2023",
+      "rate": 5.1
+    },
+    {
+      "month": "May 2023",
+      "rate": 5.2
+    },
+    {
+      "month": "June 2023",
+      "rate": 5.4
+    },
+    {
+      "month": "July 2023",
+      "rate": 5.4
+    },
+    {
+      "month": "August 2023",
+      "rate": 5.4
+    },
+    {
+      "month": "September 2023",
+      "rate": 5.5
+    },
+    {
+      "month": "October 2023",
+      "rate": 5.7
+    },
+    {
+      "month": "November 2023",
+      "rate": 5.8
+    },
+    {
+      "month": "December 2023",
+      "rate": 5.8
+    },
+    {
+      "month": "January 2024",
+      "rate": 5.7
+    },
+    {
+      "month": "February 2024",
+      "rate": 5.9
+    },
+    {
+      "month": "March 2024",
+      "rate": 6.1
+    },
+    {
+      "month": "April 2024",
+      "rate": 6.2
+    },
+    {
+      "month": "May 2024",
+      "rate": 6.3
+    },
+    {
+      "month": "June 2024",
+      "rate": 6.4
+    },
+    {
+      "month": "July 2024",
+      "rate": 6.4
+    },
+    {
+      "month": "August 2024",
+      "rate": 6.6
+    },
+    {
+      "month": "September 2024",
+      "rate": 6.5
+    },
+    {
+      "month": "October 2024",
+      "rate": 6.6
+    },
+    {
+      "month": "November 2024",
+      "rate": 7.0
+    },
+    {
+      "month": "December 2024",
+      "rate": 6.7
+    },
+    {
+      "month": "January 2025",
+      "rate": 6.7
+    },
+    {
+      "month": "February 2025",
+      "rate": 6.6
+    },
+    {
+      "month": "March 2025",
+      "rate": 6.8
+    },
+    {
+      "month": "April 2025",
+      "rate": 6.9
+    },
+    {
+      "month": "May 2025",
+      "rate": 7.0
+    },
+    {
+      "month": "June 2025",
+      "rate": 6.9
+    },
+    {
+      "month": "July 2025",
+      "rate": 6.9
+    },
+    {
+      "month": "August 2025",
+      "rate": 7.1
+    },
+    {
+      "month": "September 2025",
+      "rate": 7.1
+    },
+    {
+      "month": "October 2025",
+      "rate": 6.9
+    },
+    {
+      "month": "November 2025",
+      "rate": 6.6
+    },
+    {
+      "month": "December 2025",
+      "rate": 6.8
+    },
+    {
+      "month": "January 2026",
+      "rate": 6.5
+    },
+    {
+      "month": "February 2026",
+      "rate": 6.7
+    },
+    {
+      "month": "March 2026",
+      "rate": 6.7
+    },
+    {
+      "month": "April 2026",
+      "rate": 6.9
+    },
+    {
+      "month": "May 2026",
+      "rate": 6.6
+    },
+    {
+      "month": "June 2026",
+      "rate": 6.5
+    },
+    {
+      "month": "July 2026",
+      "rate": 6.4
+    },
+    {
+      "month": "August 2026",
+      "rate": 6.4
+    },
+    {
+      "month": "September 2026",
+      "rate": 6.5
+    }
+  ],
+  "scenarios": [
+    {
+      "weight": 0.7,
+      "location": 6.53,
+      "scale": 0.145,
+      "df": 7,
+      "meaning": "stable labour market with modest weak-hiring tilt"
+    },
+    {
+      "weight": 0.2,
+      "location": 6.7,
+      "scale": 0.18,
+      "df": 5,
+      "meaning": "renewed employment weakness or participation rebound"
+    },
+    {
+      "weight": 0.1,
+      "location": 6.35,
+      "scale": 0.17,
+      "df": 5,
+      "meaning": "employment rebound or continued labour-force exits"
+    }
+  ],
+  "stress_specs": [
+    {
+      "name": "weaker_jobs",
+      "shift": 0.15,
+      "scale_multiplier": 1.3
+    },
+    {
+      "name": "participation_decline",
+      "shift": -0.15,
+      "scale_multiplier": 1.2
+    },
+    {
+      "name": "broad_model_risk",
+      "shift": 0,
+      "scale_multiplier": 1.6
+    }
+  ],
+  "assumptions": [
+    "Scenario centers/weights/scales are judgment, anchored to September6.5 and nonpandemic monthly change SD0.16\u20130.17; no matched-vintage forecast-error validation.",
+    "t laws preserve broad tails and rate is truncated to physical[0,100] then rounded once to reported tenths.",
+    "Thin prediction-market thresholds cross-check direction/dispersion only; inconsistent zero-volume tails and spreads prevent treating estimates as a clean physical CDF.",
+    "October survey median remains unverified; later November6 release excluded."
+  ],
+  "limitations": [
+    "Revised historical rate changes are scale anchors, not matched first-release forecast errors.",
+    "Participation/sectoral sampling noise can dominate weak hiring trend.",
+    "No official void rule for delayed publication verified; normal publication assumed, probability not separately estimated."
+  ],
+  "risk_warnings": [
+    "No empirical predictive calibration",
+    "Near-tied6.5/6.6 answers can switch under small center changes"
+  ]
+}

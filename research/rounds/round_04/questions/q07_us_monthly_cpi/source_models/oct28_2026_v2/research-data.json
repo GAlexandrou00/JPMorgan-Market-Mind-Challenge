@@ -1,0 +1,1890 @@
+{
+  "question_id": "Q07",
+  "data_cutoff": "2026-10-28T21:28:36.922310+00:00",
+  "nowcast": 0.242106165709167,
+  "matched_rows": [
+    {
+      "month": "2013-08",
+      "forecast_date": "2013-08-28",
+      "nowcast": 0.1248922461,
+      "actual_first_dot": 0.0891487155,
+      "reported_tenth_proxy": 0.1,
+      "error": -0.035743530600000004,
+      "actual_tooltext": "Actual CPI Inflation{br}09/17{br}0.0891487155{br}CPI Aug"
+    },
+    {
+      "month": "2013-09",
+      "forecast_date": "2013-09-27",
+      "nowcast": 0.2416745955,
+      "actual_first_dot": 0.1802797119,
+      "reported_tenth_proxy": 0.2,
+      "error": -0.061394883600000005,
+      "actual_tooltext": "Actual CPI Inflation{br}10/30{br}0.1802797119{br}CPI Sep"
+    },
+    {
+      "month": "2013-10",
+      "forecast_date": "2013-10-28",
+      "nowcast": -0.0095735358,
+      "actual_first_dot": -0.0594151667,
+      "reported_tenth_proxy": -0.1,
+      "error": -0.0498416309,
+      "actual_tooltext": "Actual CPI Inflation{br}11/20{br}-0.0594151667{br}CPI Oct"
+    },
+    {
+      "month": "2013-11",
+      "forecast_date": "2013-11-27",
+      "nowcast": 0.03474188,
+      "actual_first_dot": 0.0337884076,
+      "reported_tenth_proxy": 0.0,
+      "error": -0.0009534724000000022,
+      "actual_tooltext": "Actual CPI Inflation{br}12/17{br}0.0337884076{br}CPI Nov"
+    },
+    {
+      "month": "2013-12",
+      "forecast_date": "2013-12-27",
+      "nowcast": 0.2503802733,
+      "actual_first_dot": 0.2971520435,
+      "reported_tenth_proxy": 0.3,
+      "error": 0.04677177020000001,
+      "actual_tooltext": "Actual CPI Inflation{br}01/16{br}0.2971520435{br}CPI Dec"
+    },
+    {
+      "month": "2014-01",
+      "forecast_date": "2014-01-28",
+      "nowcast": 0.0175589132,
+      "actual_first_dot": 0.1445049746,
+      "reported_tenth_proxy": 0.1,
+      "error": 0.1269460614,
+      "actual_tooltext": "Actual CPI Inflation{br}02/20{br}0.1445049746{br}CPI Jan"
+    },
+    {
+      "month": "2014-02",
+      "forecast_date": "2014-02-28",
+      "nowcast": 0.0387041541,
+      "actual_first_dot": 0.100454172,
+      "reported_tenth_proxy": 0.1,
+      "error": 0.061750017899999995,
+      "actual_tooltext": "Actual CPI Inflation{br}03/18{br}0.100454172{br}CPI Feb"
+    },
+    {
+      "month": "2014-03",
+      "forecast_date": "2014-03-28",
+      "nowcast": 0.0478421405,
+      "actual_first_dot": 0.2002814997,
+      "reported_tenth_proxy": 0.2,
+      "error": 0.1524393592,
+      "actual_tooltext": "Actual CPI Inflation{br}04/15{br}0.2002814997{br}CPI Mar"
+    },
+    {
+      "month": "2014-04",
+      "forecast_date": "2014-04-28",
+      "nowcast": 0.2248590165,
+      "actual_first_dot": 0.2605669666,
+      "reported_tenth_proxy": 0.3,
+      "error": 0.0357079501,
+      "actual_tooltext": "Actual CPI Inflation{br}05/15{br}0.2605669666{br}CPI Apr"
+    },
+    {
+      "month": "2014-05",
+      "forecast_date": "2014-05-28",
+      "nowcast": 0.1480268838,
+      "actual_first_dot": 0.3508935298,
+      "reported_tenth_proxy": 0.4,
+      "error": 0.20286664599999998,
+      "actual_tooltext": "Actual CPI Inflation{br}06/17{br}0.3508935298{br}CPI May"
+    },
+    {
+      "month": "2014-06",
+      "forecast_date": "2014-06-27",
+      "nowcast": 0.3223892276,
+      "actual_first_dot": 0.2572938591,
+      "reported_tenth_proxy": 0.3,
+      "error": -0.06509536849999997,
+      "actual_tooltext": "Actual CPI Inflation{br}07/22{br}0.2572938591{br}CPI Jun"
+    },
+    {
+      "month": "2014-07",
+      "forecast_date": "2014-07-28",
+      "nowcast": 0.156790134,
+      "actual_first_dot": 0.0908735217,
+      "reported_tenth_proxy": 0.1,
+      "error": -0.0659166123,
+      "actual_tooltext": "Actual CPI Inflation{br}08/19{br}0.0908735217{br}CPI Jul"
+    },
+    {
+      "month": "2014-08",
+      "forecast_date": "2014-08-28",
+      "nowcast": -0.012453,
+      "actual_first_dot": -0.2021781437,
+      "reported_tenth_proxy": -0.2,
+      "error": -0.18972514370000002,
+      "actual_tooltext": "Actual CPI Inflation{br}09/17{br}-0.2021781437{br}CPI Aug"
+    },
+    {
+      "month": "2014-09",
+      "forecast_date": "2014-09-26",
+      "nowcast": 0.1492990513,
+      "actual_first_dot": 0.0863419647,
+      "reported_tenth_proxy": 0.1,
+      "error": -0.06295708660000002,
+      "actual_tooltext": "Actual CPI Inflation{br}10/22{br}0.0863419647{br}CPI Sep"
+    },
+    {
+      "month": "2014-10",
+      "forecast_date": "2014-10-28",
+      "nowcast": -0.0124043252,
+      "actual_first_dot": 0.003787,
+      "reported_tenth_proxy": 0.0,
+      "error": 0.0161913252,
+      "actual_tooltext": "Actual CPI Inflation{br}11/20{br}0.003787{br}CPI Oct"
+    },
+    {
+      "month": "2014-11",
+      "forecast_date": "2014-11-28",
+      "nowcast": -0.143693,
+      "actual_first_dot": -0.256689,
+      "reported_tenth_proxy": -0.3,
+      "error": -0.11299600000000001,
+      "actual_tooltext": "Actual CPI Inflation{br}12/17{br}-0.256689{br}CPI Nov"
+    },
+    {
+      "month": "2014-12",
+      "forecast_date": "2014-12-26",
+      "nowcast": -0.295725,
+      "actual_first_dot": -0.372524,
+      "reported_tenth_proxy": -0.4,
+      "error": -0.076799,
+      "actual_tooltext": "Actual CPI Inflation{br}01/16{br}-0.372524{br}CPI Dec"
+    },
+    {
+      "month": "2015-01",
+      "forecast_date": "2015-01-28",
+      "nowcast": -0.701326,
+      "actual_first_dot": -0.680114,
+      "reported_tenth_proxy": -0.7,
+      "error": 0.02121200000000001,
+      "actual_tooltext": "Actual CPI Inflation{br}02/26{br}-0.680114{br}CPI Jan"
+    },
+    {
+      "month": "2015-02",
+      "forecast_date": "2015-02-27",
+      "nowcast": 0.216519,
+      "actual_first_dot": 0.216894,
+      "reported_tenth_proxy": 0.2,
+      "error": 0.0003750000000000142,
+      "actual_tooltext": "Actual CPI Inflation{br}03/24{br}0.216894{br}CPI Feb"
+    },
+    {
+      "month": "2015-03",
+      "forecast_date": "2015-03-27",
+      "nowcast": 0.355386,
+      "actual_first_dot": 0.235558,
+      "reported_tenth_proxy": 0.2,
+      "error": -0.11982799999999999,
+      "actual_tooltext": "Actual CPI Inflation{br}04/17{br}0.235558{br}CPI Mar"
+    },
+    {
+      "month": "2015-04",
+      "forecast_date": "2015-04-28",
+      "nowcast": 0.068717,
+      "actual_first_dot": 0.102655,
+      "reported_tenth_proxy": 0.1,
+      "error": 0.033937999999999996,
+      "actual_tooltext": "Actual CPI Inflation{br}05/22{br}0.102655{br}CPI Apr"
+    },
+    {
+      "month": "2015-05",
+      "forecast_date": "2015-05-28",
+      "nowcast": 0.55617,
+      "actual_first_dot": 0.444525,
+      "reported_tenth_proxy": 0.4,
+      "error": -0.11164500000000005,
+      "actual_tooltext": "Actual CPI Inflation{br}06/18{br}0.444525{br}CPI May"
+    },
+    {
+      "month": "2015-06",
+      "forecast_date": "2015-06-26",
+      "nowcast": 0.286524,
+      "actual_first_dot": 0.318524,
+      "reported_tenth_proxy": 0.3,
+      "error": 0.03199999999999997,
+      "actual_tooltext": "Actual CPI Inflation{br}07/17{br}0.318524{br}CPI Jun"
+    },
+    {
+      "month": "2015-07",
+      "forecast_date": "2015-07-28",
+      "nowcast": 0.169922,
+      "actual_first_dot": 0.131631,
+      "reported_tenth_proxy": 0.1,
+      "error": -0.03829099999999999,
+      "actual_tooltext": "Actual CPI Inflation{br}08/19{br}0.131631{br}CPI Jul"
+    },
+    {
+      "month": "2015-08",
+      "forecast_date": "2015-08-28",
+      "nowcast": -0.030974,
+      "actual_first_dot": -0.070559,
+      "reported_tenth_proxy": -0.1,
+      "error": -0.039584999999999995,
+      "actual_tooltext": "Actual CPI Inflation{br}09/16{br}-0.070559{br}CPI Aug"
+    },
+    {
+      "month": "2015-09",
+      "forecast_date": "2015-09-28",
+      "nowcast": -0.192497,
+      "actual_first_dot": -0.153406,
+      "reported_tenth_proxy": -0.2,
+      "error": 0.039091000000000015,
+      "actual_tooltext": "Actual CPI Inflation{br}10/15{br}-0.153406{br}CPI Sep"
+    },
+    {
+      "month": "2015-10",
+      "forecast_date": "2015-10-28",
+      "nowcast": 0.170908,
+      "actual_first_dot": 0.200365,
+      "reported_tenth_proxy": 0.2,
+      "error": 0.029456999999999983,
+      "actual_tooltext": "Actual CPI Inflation{br}11/17{br}0.200365{br}CPI Oct"
+    },
+    {
+      "month": "2015-11",
+      "forecast_date": "2015-11-27",
+      "nowcast": -0.021508,
+      "actual_first_dot": 0.028986,
+      "reported_tenth_proxy": 0.0,
+      "error": 0.050494,
+      "actual_tooltext": "Actual CPI Inflation{br}12/15{br}0.028986{br}CPI Nov"
+    },
+    {
+      "month": "2015-12",
+      "forecast_date": "2015-12-28",
+      "nowcast": 0.004092,
+      "actual_first_dot": -0.110873,
+      "reported_tenth_proxy": -0.1,
+      "error": -0.114965,
+      "actual_tooltext": "Actual CPI Inflation{br}01/20{br}-0.110873{br}CPI Dec"
+    },
+    {
+      "month": "2016-01",
+      "forecast_date": "2016-01-28",
+      "nowcast": -0.127146,
+      "actual_first_dot": 0.027726,
+      "reported_tenth_proxy": 0.0,
+      "error": 0.154872,
+      "actual_tooltext": "Actual CPI Inflation{br}02/19{br}0.027726{br}CPI Jan"
+    },
+    {
+      "month": "2016-02",
+      "forecast_date": "2016-02-26",
+      "nowcast": -0.338187,
+      "actual_first_dot": -0.167992,
+      "reported_tenth_proxy": -0.2,
+      "error": 0.170195,
+      "actual_tooltext": "Actual CPI Inflation{br}03/16{br}-0.167992{br}CPI Feb"
+    },
+    {
+      "month": "2016-03",
+      "forecast_date": "2016-03-28",
+      "nowcast": 0.177366,
+      "actual_first_dot": 0.089606,
+      "reported_tenth_proxy": 0.1,
+      "error": -0.08775999999999999,
+      "actual_tooltext": "Actual CPI Inflation{br}04/14{br}0.089606{br}CPI Mar"
+    },
+    {
+      "month": "2016-04",
+      "forecast_date": "2016-04-28",
+      "nowcast": 0.335551,
+      "actual_first_dot": 0.4077,
+      "reported_tenth_proxy": 0.4,
+      "error": 0.07214900000000002,
+      "actual_tooltext": "Actual CPI Inflation{br}05/17{br}0.4077{br}CPI Apr"
+    },
+    {
+      "month": "2016-05",
+      "forecast_date": "2016-05-27",
+      "nowcast": 0.237982,
+      "actual_first_dot": 0.217673,
+      "reported_tenth_proxy": 0.2,
+      "error": -0.020308999999999994,
+      "actual_tooltext": "Actual CPI Inflation{br}06/16{br}0.217673{br}CPI May"
+    },
+    {
+      "month": "2016-06",
+      "forecast_date": "2016-06-28",
+      "nowcast": 0.259235,
+      "actual_first_dot": 0.215948,
+      "reported_tenth_proxy": 0.2,
+      "error": -0.04328699999999999,
+      "actual_tooltext": "Actual CPI Inflation{br}07/15{br}0.215948{br}CPI Jun"
+    },
+    {
+      "month": "2016-07",
+      "forecast_date": "2016-07-28",
+      "nowcast": -0.027776,
+      "actual_first_dot": -0.041263,
+      "reported_tenth_proxy": -0.0,
+      "error": -0.013487000000000002,
+      "actual_tooltext": "Actual CPI Inflation{br}08/16{br}-0.041263{br}CPI Jul"
+    },
+    {
+      "month": "2016-08",
+      "forecast_date": "2016-08-26",
+      "nowcast": 0.0470330148,
+      "actual_first_dot": 0.1988925397,
+      "reported_tenth_proxy": 0.2,
+      "error": 0.15185952490000001,
+      "actual_tooltext": "Actual CPI Inflation{br}09/16{br}0.1988925397{br}CPI Aug"
+    },
+    {
+      "month": "2016-09",
+      "forecast_date": "2016-09-28",
+      "nowcast": 0.2795943441,
+      "actual_first_dot": 0.291717471005115,
+      "reported_tenth_proxy": 0.3,
+      "error": 0.012123126905115023,
+      "actual_tooltext": "Actual CPI Inflation{br}10/18{br}0.291717471005115{br}CPI Sep"
+    },
+    {
+      "month": "2016-10",
+      "forecast_date": "2016-10-28",
+      "nowcast": 0.348281597473426,
+      "actual_first_dot": 0.357258445987996,
+      "reported_tenth_proxy": 0.4,
+      "error": 0.00897684851456998,
+      "actual_tooltext": "Actual CPI Inflation{br}11/17{br}0.357258445987996{br}CPI Oct"
+    },
+    {
+      "month": "2016-11",
+      "forecast_date": "2016-11-28",
+      "nowcast": 0.183122727433817,
+      "actual_first_dot": 0.200526744479324,
+      "reported_tenth_proxy": 0.2,
+      "error": 0.01740401704550701,
+      "actual_tooltext": "Actual CPI Inflation{br}12/15{br}0.200526744479324{br}CPI Nov"
+    },
+    {
+      "month": "2016-12",
+      "forecast_date": "2016-12-28",
+      "nowcast": 0.279233732519359,
+      "actual_first_dot": 0.282238764091303,
+      "reported_tenth_proxy": 0.3,
+      "error": 0.0030050315719439835,
+      "actual_tooltext": "Actual CPI Inflation{br}01/18{br}0.282238764091303{br}CPI Dec"
+    },
+    {
+      "month": "2017-01",
+      "forecast_date": "2017-01-27",
+      "nowcast": 0.268397165057468,
+      "actual_first_dot": 0.550611355689989,
+      "reported_tenth_proxy": 0.6,
+      "error": 0.28221419063252096,
+      "actual_tooltext": "Actual CPI Inflation{br}02/15{br}0.550611355689989{br}CPI Jan"
+    },
+    {
+      "month": "2017-02",
+      "forecast_date": "2017-02-28",
+      "nowcast": 0.0301942930898873,
+      "actual_first_dot": 0.122052113795168,
+      "reported_tenth_proxy": 0.1,
+      "error": 0.0918578207052807,
+      "actual_tooltext": "Actual CPI Inflation{br}03/15{br}0.122052113795168{br}CPI Feb"
+    },
+    {
+      "month": "2017-03",
+      "forecast_date": "2017-03-28",
+      "nowcast": -0.104711847742474,
+      "actual_first_dot": -0.287986386098105,
+      "reported_tenth_proxy": -0.3,
+      "error": -0.183274538355631,
+      "actual_tooltext": "Actual CPI Inflation{br}04/14{br}-0.287986386098105{br}CPI Mar"
+    },
+    {
+      "month": "2017-04",
+      "forecast_date": "2017-04-28",
+      "nowcast": 0.194150375129923,
+      "actual_first_dot": 0.166562735895481,
+      "reported_tenth_proxy": 0.2,
+      "error": -0.02758763923444199,
+      "actual_tooltext": "Actual CPI Inflation{br}05/12{br}0.166562735895481{br}CPI Apr"
+    },
+    {
+      "month": "2017-05",
+      "forecast_date": "2017-05-26",
+      "nowcast": -0.0480723298696449,
+      "actual_first_dot": -0.127786105718419,
+      "reported_tenth_proxy": -0.1,
+      "error": -0.0797137758487741,
+      "actual_tooltext": "Actual CPI Inflation{br}06/14{br}-0.127786105718419{br}CPI May"
+    },
+    {
+      "month": "2017-06",
+      "forecast_date": "2017-06-28",
+      "nowcast": 0.0311441613504239,
+      "actual_first_dot": -0.0229653141737063,
+      "reported_tenth_proxy": -0.0,
+      "error": -0.0541094755241302,
+      "actual_tooltext": "Actual CPI Inflation{br}07/14{br}-0.0229653141737063{br}CPI Jun"
+    },
+    {
+      "month": "2017-07",
+      "forecast_date": "2017-07-28",
+      "nowcast": 0.105419762289076,
+      "actual_first_dot": 0.105828787070839,
+      "reported_tenth_proxy": 0.1,
+      "error": 0.0004090247817629955,
+      "actual_tooltext": "Actual CPI Inflation{br}08/11{br}0.105828787070839{br}CPI Jul"
+    },
+    {
+      "month": "2017-08",
+      "forecast_date": "2017-08-28",
+      "nowcast": 0.284335885548029,
+      "actual_first_dot": 0.402379859699731,
+      "reported_tenth_proxy": 0.4,
+      "error": 0.11804397415170198,
+      "actual_tooltext": "Actual CPI Inflation{br}09/14{br}0.402379859699731{br}CPI Aug"
+    },
+    {
+      "month": "2017-09",
+      "forecast_date": "2017-09-28",
+      "nowcast": 0.572120000978359,
+      "actual_first_dot": 0.54809615149165,
+      "reported_tenth_proxy": 0.5,
+      "error": -0.024023849486708992,
+      "actual_tooltext": "Actual CPI Inflation{br}10/13{br}0.54809615149165{br}CPI Sep"
+    },
+    {
+      "month": "2017-10",
+      "forecast_date": "2017-10-27",
+      "nowcast": 0.0872974804128524,
+      "actual_first_dot": 0.107966376185709,
+      "reported_tenth_proxy": 0.1,
+      "error": 0.020668895772856605,
+      "actual_tooltext": "Actual CPI Inflation{br}11/15{br}0.107966376185709{br}CPI Oct"
+    },
+    {
+      "month": "2017-11",
+      "forecast_date": "2017-11-28",
+      "nowcast": 0.371565837928206,
+      "actual_first_dot": 0.386394690215264,
+      "reported_tenth_proxy": 0.4,
+      "error": 0.014828852287057992,
+      "actual_tooltext": "Actual CPI Inflation{br}12/13{br}0.386394690215264{br}CPI Nov"
+    },
+    {
+      "month": "2017-12",
+      "forecast_date": "2017-12-28",
+      "nowcast": 0.0457859953298964,
+      "actual_first_dot": 0.149843290574814,
+      "reported_tenth_proxy": 0.1,
+      "error": 0.1040572952449176,
+      "actual_tooltext": "Actual CPI Inflation{br}01/12{br}0.149843290574814{br}CPI Dec"
+    },
+    {
+      "month": "2018-01",
+      "forecast_date": "2018-01-26",
+      "nowcast": 0.307684810295461,
+      "actual_first_dot": 0.538501875680697,
+      "reported_tenth_proxy": 0.5,
+      "error": 0.23081706538523594,
+      "actual_tooltext": "Actual CPI Inflation{br}02/14{br}0.538501875680697{br}CPI Jan"
+    },
+    {
+      "month": "2018-02",
+      "forecast_date": "2018-02-28",
+      "nowcast": 0.112194245996914,
+      "actual_first_dot": 0.150053160544839,
+      "reported_tenth_proxy": 0.2,
+      "error": 0.037858914547925004,
+      "actual_tooltext": "Actual CPI Inflation{br}03/13{br}0.150053160544839{br}CPI Feb"
+    },
+    {
+      "month": "2018-03",
+      "forecast_date": "2018-03-28",
+      "nowcast": -0.0292644906895854,
+      "actual_first_dot": -0.0628958532804091,
+      "reported_tenth_proxy": -0.1,
+      "error": -0.0336313625908237,
+      "actual_tooltext": "Actual CPI Inflation{br}04/11{br}-0.0628958532804091{br}CPI Mar"
+    },
+    {
+      "month": "2018-04",
+      "forecast_date": "2018-04-27",
+      "nowcast": 0.283083452087535,
+      "actual_first_dot": 0.220875323696612,
+      "reported_tenth_proxy": 0.2,
+      "error": -0.06220812839092299,
+      "actual_tooltext": "Actual CPI Inflation{br}05/10{br}0.220875323696612{br}CPI Apr"
+    },
+    {
+      "month": "2018-05",
+      "forecast_date": "2018-05-25",
+      "nowcast": 0.157237012264166,
+      "actual_first_dot": 0.208789142964561,
+      "reported_tenth_proxy": 0.2,
+      "error": 0.051552130700394994,
+      "actual_tooltext": "Actual CPI Inflation{br}06/12{br}0.208789142964561{br}CPI May"
+    },
+    {
+      "month": "2018-06",
+      "forecast_date": "2018-06-28",
+      "nowcast": 0.160813690590632,
+      "actual_first_dot": 0.128524956592901,
+      "reported_tenth_proxy": 0.1,
+      "error": -0.032288733997730995,
+      "actual_tooltext": "Actual CPI Inflation{br}07/12{br}0.128524956592901{br}CPI Jun"
+    },
+    {
+      "month": "2018-07",
+      "forecast_date": "2018-07-26",
+      "nowcast": 0.146485581271588,
+      "actual_first_dot": 0.17101376481421,
+      "reported_tenth_proxy": 0.2,
+      "error": 0.024528183542621984,
+      "actual_tooltext": "Actual CPI Inflation{br}08/10{br}0.17101376481421{br}CPI Jul"
+    },
+    {
+      "month": "2018-08",
+      "forecast_date": "2018-08-28",
+      "nowcast": 0.280006198560035,
+      "actual_first_dot": 0.222853640871357,
+      "reported_tenth_proxy": 0.2,
+      "error": -0.057152557688677996,
+      "actual_tooltext": "Actual CPI Inflation{br}09/13{br}0.222853640871357{br}CPI Aug"
+    },
+    {
+      "month": "2018-09",
+      "forecast_date": "2018-09-28",
+      "nowcast": 0.159953987495026,
+      "actual_first_dot": 0.0587660713293081,
+      "reported_tenth_proxy": 0.1,
+      "error": -0.10118791616571791,
+      "actual_tooltext": "Actual CPI Inflation{br}10/11{br}0.0587660713293081{br}CPI Sep"
+    },
+    {
+      "month": "2018-10",
+      "forecast_date": "2018-10-26",
+      "nowcast": 0.305613556750996,
+      "actual_first_dot": 0.330563426113328,
+      "reported_tenth_proxy": 0.3,
+      "error": 0.02494986936233201,
+      "actual_tooltext": "Actual CPI Inflation{br}11/14{br}0.330563426113328{br}CPI Oct"
+    },
+    {
+      "month": "2018-11",
+      "forecast_date": "2018-11-28",
+      "nowcast": 0.0674398578585887,
+      "actual_first_dot": 0.0193808414449492,
+      "reported_tenth_proxy": 0.0,
+      "error": -0.04805901641363951,
+      "actual_tooltext": "Actual CPI Inflation{br}12/12{br}0.0193808414449492{br}CPI Nov"
+    },
+    {
+      "month": "2018-12",
+      "forecast_date": "2018-12-28",
+      "nowcast": -0.115132321157736,
+      "actual_first_dot": -0.0565494550688883,
+      "reported_tenth_proxy": -0.1,
+      "error": 0.0585828660888477,
+      "actual_tooltext": "Actual CPI Inflation{br}01/11{br}-0.0565494550688883{br}CPI Dec"
+    },
+    {
+      "month": "2019-01",
+      "forecast_date": "2019-01-28",
+      "nowcast": 0.0969497251328732,
+      "actual_first_dot": -0.0197845071481462,
+      "reported_tenth_proxy": -0.0,
+      "error": -0.1167342322810194,
+      "actual_tooltext": "Actual CPI Inflation{br}02/13{br}-0.0197845071481462{br}CPI Jan"
+    },
+    {
+      "month": "2019-02",
+      "forecast_date": "2019-02-28",
+      "nowcast": 0.188269224351583,
+      "actual_first_dot": 0.174138115271516,
+      "reported_tenth_proxy": 0.2,
+      "error": -0.014131109080067011,
+      "actual_tooltext": "Actual CPI Inflation{br}03/12{br}0.174138115271516{br}CPI Feb"
+    },
+    {
+      "month": "2019-03",
+      "forecast_date": "2019-03-28",
+      "nowcast": 0.331851345618556,
+      "actual_first_dot": 0.408908274170039,
+      "reported_tenth_proxy": 0.4,
+      "error": 0.077056928551483,
+      "actual_tooltext": "Actual CPI Inflation{br}04/10{br}0.408908274170039{br}CPI Mar"
+    },
+    {
+      "month": "2019-04",
+      "forecast_date": "2019-04-26",
+      "nowcast": 0.409246874559005,
+      "actual_first_dot": 0.3187119316304,
+      "reported_tenth_proxy": 0.3,
+      "error": -0.09053494292860498,
+      "actual_tooltext": "Actual CPI Inflation{br}05/10{br}0.3187119316304{br}CPI Apr"
+    },
+    {
+      "month": "2019-05",
+      "forecast_date": "2019-05-28",
+      "nowcast": 0.154517070670934,
+      "actual_first_dot": 0.0772676283937068,
+      "reported_tenth_proxy": 0.1,
+      "error": -0.07724944227722721,
+      "actual_tooltext": "Actual CPI Inflation{br}06/12{br}0.0772676283937068{br}CPI May"
+    },
+    {
+      "month": "2019-06",
+      "forecast_date": "2019-06-28",
+      "nowcast": 0.0400696323937111,
+      "actual_first_dot": 0.0587877956536254,
+      "reported_tenth_proxy": 0.1,
+      "error": 0.0187181632599143,
+      "actual_tooltext": "Actual CPI Inflation{br}07/11{br}0.0587877956536254{br}CPI Jun"
+    },
+    {
+      "month": "2019-07",
+      "forecast_date": "2019-07-26",
+      "nowcast": 0.232751648000643,
+      "actual_first_dot": 0.335285247057437,
+      "reported_tenth_proxy": 0.3,
+      "error": 0.10253359905679402,
+      "actual_tooltext": "Actual CPI Inflation{br}08/13{br}0.335285247057437{br}CPI Jul"
+    },
+    {
+      "month": "2019-08",
+      "forecast_date": "2019-08-28",
+      "nowcast": 0.0773710674975021,
+      "actual_first_dot": 0.0542627488181235,
+      "reported_tenth_proxy": 0.1,
+      "error": -0.023108318679378598,
+      "actual_tooltext": "Actual CPI Inflation{br}09/12{br}0.0542627488181235{br}CPI Aug"
+    },
+    {
+      "month": "2019-09",
+      "forecast_date": "2019-09-27",
+      "nowcast": 0.0846246467194628,
+      "actual_first_dot": 0.0226297307842405,
+      "reported_tenth_proxy": 0.0,
+      "error": -0.06199491593522231,
+      "actual_tooltext": "Actual CPI Inflation{br}10/10{br}0.0226297307842405{br}CPI Sep"
+    },
+    {
+      "month": "2019-10",
+      "forecast_date": "2019-10-28",
+      "nowcast": 0.337066625873372,
+      "actual_first_dot": 0.356142581858188,
+      "reported_tenth_proxy": 0.4,
+      "error": 0.019075955984815984,
+      "actual_tooltext": "Actual CPI Inflation{br}11/13{br}0.356142581858188{br}CPI Oct"
+    },
+    {
+      "month": "2019-11",
+      "forecast_date": "2019-11-27",
+      "nowcast": 0.232231202626817,
+      "actual_first_dot": 0.258482300764551,
+      "reported_tenth_proxy": 0.3,
+      "error": 0.026251098137733964,
+      "actual_tooltext": "Actual CPI Inflation{br}12/11{br}0.258482300764551{br}CPI Nov"
+    },
+    {
+      "month": "2019-12",
+      "forecast_date": "2019-12-27",
+      "nowcast": 0.241470328865473,
+      "actual_first_dot": 0.219046585199423,
+      "reported_tenth_proxy": 0.2,
+      "error": -0.022423743666050017,
+      "actual_tooltext": "Actual CPI Inflation{br}01/14{br}0.219046585199423{br}CPI Dec"
+    },
+    {
+      "month": "2020-01",
+      "forecast_date": "2020-01-28",
+      "nowcast": 0.165508029185494,
+      "actual_first_dot": 0.145486062744715,
+      "reported_tenth_proxy": 0.1,
+      "error": -0.020021966440779,
+      "actual_tooltext": "Actual CPI Inflation{br}02/13{br}0.145486062744715{br}CPI Jan"
+    },
+    {
+      "month": "2020-02",
+      "forecast_date": "2020-02-28",
+      "nowcast": 0.0576386531396749,
+      "actual_first_dot": 0.088864848157022,
+      "reported_tenth_proxy": 0.1,
+      "error": 0.0312261950173471,
+      "actual_tooltext": "Actual CPI Inflation{br}03/11{br}0.088864848157022{br}CPI Feb"
+    },
+    {
+      "month": "2020-03",
+      "forecast_date": "2020-03-27",
+      "nowcast": -0.132026121216639,
+      "actual_first_dot": -0.423470372514978,
+      "reported_tenth_proxy": -0.4,
+      "error": -0.29144425129833895,
+      "actual_tooltext": "Actual CPI Inflation{br}04/10{br}-0.423470372514978{br}CPI Mar"
+    },
+    {
+      "month": "2020-04",
+      "forecast_date": "2020-04-28",
+      "nowcast": -0.593041283981971,
+      "actual_first_dot": -0.795106085217068,
+      "reported_tenth_proxy": -0.8,
+      "error": -0.20206480123509707,
+      "actual_tooltext": "Actual CPI Inflation{br}05/12{br}-0.795106085217068{br}CPI Apr"
+    },
+    {
+      "month": "2020-05",
+      "forecast_date": "2020-05-28",
+      "nowcast": 0.0768016039938002,
+      "actual_first_dot": -0.0523637955154643,
+      "reported_tenth_proxy": -0.1,
+      "error": -0.1291653995092645,
+      "actual_tooltext": "Actual CPI Inflation{br}06/10{br}-0.0523637955154643{br}CPI May"
+    },
+    {
+      "month": "2020-06",
+      "forecast_date": "2020-06-26",
+      "nowcast": 0.539263575336344,
+      "actual_first_dot": 0.565356103969217,
+      "reported_tenth_proxy": 0.6,
+      "error": 0.026092528632873035,
+      "actual_tooltext": "Actual CPI Inflation{br}07/14{br}0.565356103969217{br}CPI Jun"
+    },
+    {
+      "month": "2020-07",
+      "forecast_date": "2020-07-28",
+      "nowcast": 0.288619323366245,
+      "actual_first_dot": 0.586671021017526,
+      "reported_tenth_proxy": 0.6,
+      "error": 0.298051697651281,
+      "actual_tooltext": "Actual CPI Inflation{br}08/12{br}0.586671021017526{br}CPI Jul"
+    },
+    {
+      "month": "2020-08",
+      "forecast_date": "2020-08-28",
+      "nowcast": 0.200663152077128,
+      "actual_first_dot": 0.370280183825944,
+      "reported_tenth_proxy": 0.4,
+      "error": 0.169617031748816,
+      "actual_tooltext": "Actual CPI Inflation{br}09/11{br}0.370280183825944{br}CPI Aug"
+    },
+    {
+      "month": "2020-09",
+      "forecast_date": "2020-09-28",
+      "nowcast": 0.132336437879734,
+      "actual_first_dot": 0.203326388915648,
+      "reported_tenth_proxy": 0.2,
+      "error": 0.07098995103591399,
+      "actual_tooltext": "Actual CPI Inflation{br}10/13{br}0.203326388915648{br}CPI Sep"
+    },
+    {
+      "month": "2020-10",
+      "forecast_date": "2020-10-28",
+      "nowcast": 0.138662368968245,
+      "actual_first_dot": 0.0445795495159551,
+      "reported_tenth_proxy": 0.0,
+      "error": -0.09408281945228988,
+      "actual_tooltext": "Actual CPI Inflation{br}11/12{br}0.0445795495159551{br}CPI Oct"
+    },
+    {
+      "month": "2020-11",
+      "forecast_date": "2020-11-27",
+      "nowcast": 0.144587734666325,
+      "actual_first_dot": 0.188994526073194,
+      "reported_tenth_proxy": 0.2,
+      "error": 0.04440679140686901,
+      "actual_tooltext": "Actual CPI Inflation{br}12/10{br}0.188994526073194{br}CPI Nov"
+    },
+    {
+      "month": "2020-12",
+      "forecast_date": "2020-12-28",
+      "nowcast": 0.369813970256094,
+      "actual_first_dot": 0.36730734576349,
+      "reported_tenth_proxy": 0.4,
+      "error": -0.002506624492604026,
+      "actual_tooltext": "Actual CPI Inflation{br}01/13{br}0.36730734576349{br}CPI Dec"
+    },
+    {
+      "month": "2021-01",
+      "forecast_date": "2021-01-28",
+      "nowcast": 0.305410106009382,
+      "actual_first_dot": 0.256537696895554,
+      "reported_tenth_proxy": 0.3,
+      "error": -0.04887240911382801,
+      "actual_tooltext": "Actual CPI Inflation{br}02/10{br}0.256537696895554{br}CPI Jan"
+    },
+    {
+      "month": "2021-02",
+      "forecast_date": "2021-02-26",
+      "nowcast": 0.348049032167968,
+      "actual_first_dot": 0.354649145219299,
+      "reported_tenth_proxy": 0.4,
+      "error": 0.0066001130513310136,
+      "actual_tooltext": "Actual CPI Inflation{br}03/10{br}0.354649145219299{br}CPI Feb"
+    },
+    {
+      "month": "2021-03",
+      "forecast_date": "2021-03-26",
+      "nowcast": 0.433453500088704,
+      "actual_first_dot": 0.620152682198349,
+      "reported_tenth_proxy": 0.6,
+      "error": 0.18669918210964498,
+      "actual_tooltext": "Actual CPI Inflation{br}04/13{br}0.620152682198349{br}CPI Mar"
+    },
+    {
+      "month": "2021-04",
+      "forecast_date": "2021-04-28",
+      "nowcast": 0.0860630292083403,
+      "actual_first_dot": 0.770035461662499,
+      "reported_tenth_proxy": 0.8,
+      "error": 0.6839724324541587,
+      "actual_tooltext": "Actual CPI Inflation{br}05/12{br}0.770035461662499{br}CPI Apr"
+    },
+    {
+      "month": "2021-05",
+      "forecast_date": "2021-05-28",
+      "nowcast": 0.197317228014512,
+      "actual_first_dot": 0.644225580140301,
+      "reported_tenth_proxy": 0.6,
+      "error": 0.44690835212578894,
+      "actual_tooltext": "Actual CPI Inflation{br}06/10{br}0.644225580140301{br}CPI May"
+    },
+    {
+      "month": "2021-06",
+      "forecast_date": "2021-06-28",
+      "nowcast": 0.352721384042475,
+      "actual_first_dot": 0.904856060859949,
+      "reported_tenth_proxy": 0.9,
+      "error": 0.552134676817474,
+      "actual_tooltext": "Actual CPI Inflation{br}07/13{br}0.904856060859949{br}CPI Jun"
+    },
+    {
+      "month": "2021-07",
+      "forecast_date": "2021-07-28",
+      "nowcast": 0.391912231584567,
+      "actual_first_dot": 0.473833958838443,
+      "reported_tenth_proxy": 0.5,
+      "error": 0.08192172725387598,
+      "actual_tooltext": "Actual CPI Inflation{br}08/11{br}0.473833958838443{br}CPI Jul"
+    },
+    {
+      "month": "2021-08",
+      "forecast_date": "2021-08-27",
+      "nowcast": 0.409483326954909,
+      "actual_first_dot": 0.274365048757641,
+      "reported_tenth_proxy": 0.3,
+      "error": -0.13511827819726802,
+      "actual_tooltext": "Actual CPI Inflation{br}09/14{br}0.274365048757641{br}CPI Aug"
+    },
+    {
+      "month": "2021-09",
+      "forecast_date": "2021-09-28",
+      "nowcast": 0.361783214592945,
+      "actual_first_dot": 0.412436083395584,
+      "reported_tenth_proxy": 0.4,
+      "error": 0.05065286880263903,
+      "actual_tooltext": "Actual CPI Inflation{br}10/13{br}0.412436083395584{br}CPI Sep"
+    },
+    {
+      "month": "2021-10",
+      "forecast_date": "2021-10-28",
+      "nowcast": 0.493613050012219,
+      "actual_first_dot": 0.943320517403645,
+      "reported_tenth_proxy": 0.9,
+      "error": 0.449707467391426,
+      "actual_tooltext": "Actual CPI Inflation{br}11/10{br}0.943320517403645{br}CPI Oct"
+    },
+    {
+      "month": "2021-11",
+      "forecast_date": "2021-11-26",
+      "nowcast": 0.570957188098509,
+      "actual_first_dot": 0.779115653141771,
+      "reported_tenth_proxy": 0.8,
+      "error": 0.20815846504326196,
+      "actual_tooltext": "Actual CPI Inflation{br}12/10{br}0.779115653141771{br}CPI Nov"
+    },
+    {
+      "month": "2021-12",
+      "forecast_date": "2021-12-28",
+      "nowcast": 0.388985413110369,
+      "actual_first_dot": 0.470453241537583,
+      "reported_tenth_proxy": 0.5,
+      "error": 0.081467828427214,
+      "actual_tooltext": "Actual CPI Inflation{br}01/12{br}0.470453241537583{br}CPI Dec"
+    },
+    {
+      "month": "2022-01",
+      "forecast_date": "2022-01-28",
+      "nowcast": 0.457094663829285,
+      "actual_first_dot": 0.645066862768906,
+      "reported_tenth_proxy": 0.6,
+      "error": 0.18797219893962103,
+      "actual_tooltext": "Actual CPI Inflation{br}02/10{br}0.645066862768906{br}CPI Jan"
+    },
+    {
+      "month": "2022-02",
+      "forecast_date": "2022-02-28",
+      "nowcast": 0.692284868928155,
+      "actual_first_dot": 0.797707256688662,
+      "reported_tenth_proxy": 0.8,
+      "error": 0.10542238776050705,
+      "actual_tooltext": "Actual CPI Inflation{br}03/10{br}0.797707256688662{br}CPI Feb"
+    },
+    {
+      "month": "2022-03",
+      "forecast_date": "2022-03-28",
+      "nowcast": 1.10882024342075,
+      "actual_first_dot": 1.24075416458467,
+      "reported_tenth_proxy": 1.2,
+      "error": 0.1319339211639201,
+      "actual_tooltext": "Actual CPI Inflation{br}04/12{br}1.24075416458467{br}CPI Mar"
+    },
+    {
+      "month": "2022-04",
+      "forecast_date": "2022-04-28",
+      "nowcast": 0.284773145385296,
+      "actual_first_dot": 0.331933766179593,
+      "reported_tenth_proxy": 0.3,
+      "error": 0.047160620794297003,
+      "actual_tooltext": "Actual CPI Inflation{br}05/11{br}0.331933766179593{br}CPI Apr"
+    },
+    {
+      "month": "2022-05",
+      "forecast_date": "2022-05-27",
+      "nowcast": 0.632060542133579,
+      "actual_first_dot": 0.973799898151118,
+      "reported_tenth_proxy": 1.0,
+      "error": 0.341739356017539,
+      "actual_tooltext": "Actual CPI Inflation{br}06/10{br}0.973799898151118{br}CPI May"
+    },
+    {
+      "month": "2022-06",
+      "forecast_date": "2022-06-28",
+      "nowcast": 0.97903555709468,
+      "actual_first_dot": 1.32224486575132,
+      "reported_tenth_proxy": 1.3,
+      "error": 0.3432093086566399,
+      "actual_tooltext": "Actual CPI Inflation{br}07/13{br}1.32224486575132{br}CPI Jun"
+    },
+    {
+      "month": "2022-07",
+      "forecast_date": "2022-07-28",
+      "nowcast": 0.26795765016111,
+      "actual_first_dot": -0.019300574276726,
+      "reported_tenth_proxy": -0.0,
+      "error": -0.287258224437836,
+      "actual_tooltext": "Actual CPI Inflation{br}08/10{br}-0.019300574276726{br}CPI Jul"
+    },
+    {
+      "month": "2022-08",
+      "forecast_date": "2022-08-26",
+      "nowcast": 0.0921386985625802,
+      "actual_first_dot": 0.118196504228307,
+      "reported_tenth_proxy": 0.1,
+      "error": 0.02605780566572681,
+      "actual_tooltext": "Actual CPI Inflation{br}09/13{br}0.118196504228307{br}CPI Aug"
+    },
+    {
+      "month": "2022-09",
+      "forecast_date": "2022-09-28",
+      "nowcast": 0.315373806202104,
+      "actual_first_dot": 0.385968473039711,
+      "reported_tenth_proxy": 0.4,
+      "error": 0.07059466683760701,
+      "actual_tooltext": "Actual CPI Inflation{br}10/13{br}0.385968473039711{br}CPI Sep"
+    },
+    {
+      "month": "2022-10",
+      "forecast_date": "2022-10-28",
+      "nowcast": 0.782370889873974,
+      "actual_first_dot": 0.438399924518373,
+      "reported_tenth_proxy": 0.4,
+      "error": -0.34397096535560095,
+      "actual_tooltext": "Actual CPI Inflation{br}11/10{br}0.438399924518373{br}CPI Oct"
+    },
+    {
+      "month": "2022-11",
+      "forecast_date": "2022-11-28",
+      "nowcast": 0.523851358209351,
+      "actual_first_dot": 0.0962886916144878,
+      "reported_tenth_proxy": 0.1,
+      "error": -0.4275626665948632,
+      "actual_tooltext": "Actual CPI Inflation{br}12/13{br}0.0962886916144878{br}CPI Nov"
+    },
+    {
+      "month": "2022-12",
+      "forecast_date": "2022-12-28",
+      "nowcast": 0.121098241931858,
+      "actual_first_dot": -0.0794371692212748,
+      "reported_tenth_proxy": -0.1,
+      "error": -0.2005354111531328,
+      "actual_tooltext": "Actual CPI Inflation{br}01/12{br}-0.0794371692212748{br}CPI Dec"
+    },
+    {
+      "month": "2023-01",
+      "forecast_date": "2023-01-27",
+      "nowcast": 0.577126065748126,
+      "actual_first_dot": 0.517074149637109,
+      "reported_tenth_proxy": 0.5,
+      "error": -0.06005191611101701,
+      "actual_tooltext": "Actual CPI Inflation{br}02/14{br}0.517074149637109{br}CPI Jan"
+    },
+    {
+      "month": "2023-02",
+      "forecast_date": "2023-02-28",
+      "nowcast": 0.536749865743129,
+      "actual_first_dot": 0.370005590012523,
+      "reported_tenth_proxy": 0.4,
+      "error": -0.16674427573060602,
+      "actual_tooltext": "Actual CPI Inflation{br}03/14{br}0.370005590012523{br}CPI Feb"
+    },
+    {
+      "month": "2023-03",
+      "forecast_date": "2023-03-28",
+      "nowcast": 0.300586166573628,
+      "actual_first_dot": 0.0530419561873385,
+      "reported_tenth_proxy": 0.1,
+      "error": -0.24754421038628951,
+      "actual_tooltext": "Actual CPI Inflation{br}04/12{br}0.0530419561873385{br}CPI Mar"
+    },
+    {
+      "month": "2023-04",
+      "forecast_date": "2023-04-28",
+      "nowcast": 0.608716511827863,
+      "actual_first_dot": 0.367783491491291,
+      "reported_tenth_proxy": 0.4,
+      "error": -0.240933020336572,
+      "actual_tooltext": "Actual CPI Inflation{br}05/10{br}0.367783491491291{br}CPI Apr"
+    },
+    {
+      "month": "2023-05",
+      "forecast_date": "2023-05-26",
+      "nowcast": 0.186044676943572,
+      "actual_first_dot": 0.124126001095992,
+      "reported_tenth_proxy": 0.1,
+      "error": -0.061918675847579985,
+      "actual_tooltext": "Actual CPI Inflation{br}06/13{br}0.124126001095992{br}CPI May"
+    },
+    {
+      "month": "2023-06",
+      "forecast_date": "2023-06-28",
+      "nowcast": 0.423795902201497,
+      "actual_first_dot": 0.18035305677,
+      "reported_tenth_proxy": 0.2,
+      "error": -0.243442845431497,
+      "actual_tooltext": "Actual CPI Inflation{br}07/12{br}0.18035305677{br}CPI Jun"
+    },
+    {
+      "month": "2023-07",
+      "forecast_date": "2023-07-28",
+      "nowcast": 0.361167928715229,
+      "actual_first_dot": 0.166863589838107,
+      "reported_tenth_proxy": 0.2,
+      "error": -0.194304338877122,
+      "actual_tooltext": "Actual CPI Inflation{br}08/10{br}0.166863589838107{br}CPI Jul"
+    },
+    {
+      "month": "2023-08",
+      "forecast_date": "2023-08-28",
+      "nowcast": 0.798216457681776,
+      "actual_first_dot": 0.631185353608377,
+      "reported_tenth_proxy": 0.6,
+      "error": -0.16703110407339894,
+      "actual_tooltext": "Actual CPI Inflation{br}09/13{br}0.631185353608377{br}CPI Aug"
+    },
+    {
+      "month": "2023-09",
+      "forecast_date": "2023-09-28",
+      "nowcast": 0.39052951098285,
+      "actual_first_dot": 0.395730550594409,
+      "reported_tenth_proxy": 0.4,
+      "error": 0.0052010396115589885,
+      "actual_tooltext": "Actual CPI Inflation{br}10/12{br}0.395730550594409{br}CPI Sep"
+    },
+    {
+      "month": "2023-10",
+      "forecast_date": "2023-10-27",
+      "nowcast": 0.1086498487834,
+      "actual_first_dot": 0.0448808219044583,
+      "reported_tenth_proxy": 0.0,
+      "error": -0.0637690268789417,
+      "actual_tooltext": "Actual CPI Inflation{br}11/14{br}0.0448808219044583{br}CPI Oct"
+    },
+    {
+      "month": "2023-11",
+      "forecast_date": "2023-11-28",
+      "nowcast": -0.00913471914003272,
+      "actual_first_dot": 0.0968730800112949,
+      "reported_tenth_proxy": 0.1,
+      "error": 0.10600779915132762,
+      "actual_tooltext": "Actual CPI Inflation{br}12/12{br}0.0968730800112949{br}CPI Nov"
+    },
+    {
+      "month": "2023-12",
+      "forecast_date": "2023-12-28",
+      "nowcast": 0.30120238809612,
+      "actual_first_dot": 0.303003731525076,
+      "reported_tenth_proxy": 0.3,
+      "error": 0.0018013434289559926,
+      "actual_tooltext": "Actual CPI Inflation{br}01/11{br}0.303003731525076{br}CPI Dec"
+    },
+    {
+      "month": "2024-01",
+      "forecast_date": "2024-01-26",
+      "nowcast": 0.178725301369295,
+      "actual_first_dot": 0.305433015268397,
+      "reported_tenth_proxy": 0.3,
+      "error": 0.12670771389910201,
+      "actual_tooltext": "Actual CPI Inflation{br}02/13{br}0.305433015268397{br}CPI Jan"
+    },
+    {
+      "month": "2024-02",
+      "forecast_date": "2024-02-28",
+      "nowcast": 0.43350625888289,
+      "actual_first_dot": 0.442062095354956,
+      "reported_tenth_proxy": 0.4,
+      "error": 0.00855583647206598,
+      "actual_tooltext": "Actual CPI Inflation{br}03/12{br}0.442062095354956{br}CPI Feb"
+    },
+    {
+      "month": "2024-03",
+      "forecast_date": "2024-03-28",
+      "nowcast": 0.3414123189937,
+      "actual_first_dot": 0.378069402740366,
+      "reported_tenth_proxy": 0.4,
+      "error": 0.036657083746665986,
+      "actual_tooltext": "Actual CPI Inflation{br}04/10{br}0.378069402740366{br}CPI Mar"
+    },
+    {
+      "month": "2024-04",
+      "forecast_date": "2024-04-26",
+      "nowcast": 0.399478083563528,
+      "actual_first_dot": 0.312910354546325,
+      "reported_tenth_proxy": 0.3,
+      "error": -0.086567729017203,
+      "actual_tooltext": "Actual CPI Inflation{br}05/15{br}0.312910354546325{br}CPI Apr"
+    },
+    {
+      "month": "2024-05",
+      "forecast_date": "2024-05-28",
+      "nowcast": 0.095314159099501,
+      "actual_first_dot": 0.00574699799176237,
+      "reported_tenth_proxy": 0.0,
+      "error": -0.08956716110773863,
+      "actual_tooltext": "Actual CPI Inflation{br}06/12{br}0.00574699799176237{br}CPI May"
+    },
+    {
+      "month": "2024-06",
+      "forecast_date": "2024-06-28",
+      "nowcast": 0.0681915069361153,
+      "actual_first_dot": -0.0561896400351314,
+      "reported_tenth_proxy": -0.1,
+      "error": -0.12438114697124669,
+      "actual_tooltext": "Actual CPI Inflation{br}07/11{br}-0.0561896400351314{br}CPI Jun"
+    },
+    {
+      "month": "2024-07",
+      "forecast_date": "2024-07-26",
+      "nowcast": 0.23780728818098,
+      "actual_first_dot": 0.15492782280091,
+      "reported_tenth_proxy": 0.2,
+      "error": -0.08287946538006999,
+      "actual_tooltext": "Actual CPI Inflation{br}08/14{br}0.15492782280091{br}CPI Jul"
+    },
+    {
+      "month": "2024-08",
+      "forecast_date": "2024-08-28",
+      "nowcast": 0.204545921378092,
+      "actual_first_dot": 0.187220524727771,
+      "reported_tenth_proxy": 0.2,
+      "error": -0.017325396650320984,
+      "actual_tooltext": "Actual CPI Inflation{br}09/11{br}0.187220524727771{br}CPI Aug"
+    },
+    {
+      "month": "2024-09",
+      "forecast_date": "2024-09-27",
+      "nowcast": 0.114973649434684,
+      "actual_first_dot": 0.17986699392909,
+      "reported_tenth_proxy": 0.2,
+      "error": 0.06489334449440601,
+      "actual_tooltext": "Actual CPI Inflation{br}10/10{br}0.17986699392909{br}CPI Sep"
+    },
+    {
+      "month": "2024-10",
+      "forecast_date": "2024-10-28",
+      "nowcast": 0.196047566058309,
+      "actual_first_dot": 0.244052801840566,
+      "reported_tenth_proxy": 0.2,
+      "error": 0.04800523578225699,
+      "actual_tooltext": "Actual CPI Inflation{br}11/13{br}0.244052801840566{br}CPI Oct"
+    },
+    {
+      "month": "2024-11",
+      "forecast_date": "2024-11-27",
+      "nowcast": 0.262867727953183,
+      "actual_first_dot": 0.312882385387403,
+      "reported_tenth_proxy": 0.3,
+      "error": 0.05001465743422001,
+      "actual_tooltext": "Actual CPI Inflation{br}12/11{br}0.312882385387403{br}CPI Nov"
+    },
+    {
+      "month": "2024-12",
+      "forecast_date": "2024-12-27",
+      "nowcast": 0.379863442681754,
+      "actual_first_dot": 0.3931222565976,
+      "reported_tenth_proxy": 0.4,
+      "error": 0.01325881391584599,
+      "actual_tooltext": "Actual CPI Inflation{br}01/15{br}0.3931222565976{br}CPI Dec"
+    },
+    {
+      "month": "2025-01",
+      "forecast_date": "2025-01-28",
+      "nowcast": 0.242424629147151,
+      "actual_first_dot": 0.466935136003133,
+      "reported_tenth_proxy": 0.5,
+      "error": 0.22451050685598203,
+      "actual_tooltext": "Actual CPI Inflation{br}02/12{br}0.466935136003133{br}CPI Jan"
+    },
+    {
+      "month": "2025-02",
+      "forecast_date": "2025-02-28",
+      "nowcast": 0.230486984684081,
+      "actual_first_dot": 0.215929247914337,
+      "reported_tenth_proxy": 0.2,
+      "error": -0.014557736769743979,
+      "actual_tooltext": "Actual CPI Inflation{br}03/12{br}0.215929247914337{br}CPI Feb"
+    },
+    {
+      "month": "2025-03",
+      "forecast_date": "2025-03-28",
+      "nowcast": 0.0108362399145829,
+      "actual_first_dot": -0.0500351809866184,
+      "reported_tenth_proxy": -0.1,
+      "error": -0.0608714209012013,
+      "actual_tooltext": "Actual CPI Inflation{br}04/10{br}-0.0500351809866184{br}CPI Mar"
+    },
+    {
+      "month": "2025-04",
+      "forecast_date": "2025-04-28",
+      "nowcast": 0.230437879367778,
+      "actual_first_dot": 0.22089075919467,
+      "reported_tenth_proxy": 0.2,
+      "error": -0.009547120173107992,
+      "actual_tooltext": "Actual CPI Inflation{br}05/13{br}0.22089075919467{br}CPI Apr"
+    },
+    {
+      "month": "2025-05",
+      "forecast_date": "2025-05-28",
+      "nowcast": 0.125107011900039,
+      "actual_first_dot": 0.0808563909328264,
+      "reported_tenth_proxy": 0.1,
+      "error": -0.044250620967212606,
+      "actual_tooltext": "Actual CPI Inflation{br}06/11{br}0.0808563909328264{br}CPI May"
+    },
+    {
+      "month": "2025-06",
+      "forecast_date": "2025-06-27",
+      "nowcast": 0.25079060055543,
+      "actual_first_dot": 0.286979849023639,
+      "reported_tenth_proxy": 0.3,
+      "error": 0.03618924846820898,
+      "actual_tooltext": "Actual CPI Inflation{br}07/15{br}0.286979849023639{br}CPI Jun"
+    },
+    {
+      "month": "2025-07",
+      "forecast_date": "2025-07-28",
+      "nowcast": 0.160948400890685,
+      "actual_first_dot": 0.196578538102643,
+      "reported_tenth_proxy": 0.2,
+      "error": 0.03563013721195801,
+      "actual_tooltext": "Actual CPI Inflation{br}08/12{br}0.196578538102643{br}CPI Jul"
+    },
+    {
+      "month": "2025-08",
+      "forecast_date": "2025-08-28",
+      "nowcast": 0.304575877139972,
+      "actual_first_dot": 0.382451914122162,
+      "reported_tenth_proxy": 0.4,
+      "error": 0.07787603698219003,
+      "actual_tooltext": "Actual CPI Inflation{br}09/11{br}0.382451914122162{br}CPI Aug"
+    },
+    {
+      "month": "2025-09",
+      "forecast_date": "2025-09-26",
+      "nowcast": 0.386629172069366,
+      "actual_first_dot": 0.310486015759337,
+      "reported_tenth_proxy": 0.3,
+      "error": -0.07614315631002899,
+      "actual_tooltext": "Actual CPI Inflation{br}10/24{br}0.310486015759337{br}CPI Sep"
+    },
+    {
+      "month": "2025-12",
+      "forecast_date": "2025-12-26",
+      "nowcast": 0.223858816160059,
+      "actual_first_dot": 0.307355298417678,
+      "reported_tenth_proxy": 0.3,
+      "error": 0.08349648225761899,
+      "actual_tooltext": "Actual CPI Inflation{br}01/13{br}0.307355298417678{br}CPI Dec"
+    },
+    {
+      "month": "2026-01",
+      "forecast_date": "2026-01-28",
+      "nowcast": 0.134978853983875,
+      "actual_first_dot": 0.170842649932057,
+      "reported_tenth_proxy": 0.2,
+      "error": 0.03586379594818201,
+      "actual_tooltext": "Actual CPI Inflation{br}02/13{br}0.170842649932057{br}CPI Jan"
+    },
+    {
+      "month": "2026-02",
+      "forecast_date": "2026-02-27",
+      "nowcast": 0.248613384458881,
+      "actual_first_dot": 0.267003074209704,
+      "reported_tenth_proxy": 0.3,
+      "error": 0.018389689750822974,
+      "actual_tooltext": "Actual CPI Inflation{br}03/11{br}0.267003074209704{br}CPI Feb"
+    },
+    {
+      "month": "2026-03",
+      "forecast_date": "2026-03-27",
+      "nowcast": 0.756078465370949,
+      "actual_first_dot": 0.865143834361448,
+      "reported_tenth_proxy": 0.9,
+      "error": 0.10906536899049901,
+      "actual_tooltext": "Actual CPI Inflation{br}04/10{br}0.865143834361448{br}CPI Mar"
+    },
+    {
+      "month": "2026-04",
+      "forecast_date": "2026-04-28",
+      "nowcast": 0.442030593694038,
+      "actual_first_dot": 0.64003778463364,
+      "reported_tenth_proxy": 0.6,
+      "error": 0.198007190939602,
+      "actual_tooltext": "Actual CPI Inflation{br}05/12{br}0.64003778463364{br}CPI Apr"
+    },
+    {
+      "month": "2026-05",
+      "forecast_date": "2026-05-28",
+      "nowcast": 0.459027462852829,
+      "actual_first_dot": 0.472914228641397,
+      "reported_tenth_proxy": 0.5,
+      "error": 0.013886765788567956,
+      "actual_tooltext": "Actual CPI Inflation{br}06/10{br}0.472914228641397{br}CPI May"
+    },
+    {
+      "month": "2026-06",
+      "forecast_date": "2026-06-26",
+      "nowcast": -0.0217280543797617,
+      "actual_first_dot": -0.422481653038065,
+      "reported_tenth_proxy": -0.4,
+      "error": -0.4007535986583033,
+      "actual_tooltext": "Actual CPI Inflation{br}07/14{br}-0.422481653038065{br}CPI Jun"
+    },
+    {
+      "month": "2026-07",
+      "forecast_date": "2026-07-28",
+      "nowcast": 0.0409189882264712,
+      "actual_first_dot": 0.0736691443554482,
+      "reported_tenth_proxy": 0.1,
+      "error": 0.032750156128977005,
+      "actual_tooltext": "Actual CPI Inflation{br}08/12{br}0.0736691443554482{br}CPI Jul"
+    },
+    {
+      "month": "2026-08",
+      "forecast_date": "2026-08-28",
+      "nowcast": 0.355918452318224,
+      "actual_first_dot": 0.396018184385816,
+      "reported_tenth_proxy": 0.4,
+      "error": 0.04009973206759199,
+      "actual_tooltext": "Actual CPI Inflation{br}09/11{br}0.396018184385816{br}CPI Aug"
+    },
+    {
+      "month": "2026-09",
+      "forecast_date": "2026-09-28",
+      "nowcast": 0.499733447951985,
+      "actual_first_dot": 0.648548024577189,
+      "reported_tenth_proxy": 0.6,
+      "error": 0.14881457662520398,
+      "actual_tooltext": "Actual CPI Inflation{br}10/14{br}0.648548024577189{br}CPI Sep"
+    }
+  ],
+  "previous_law": [
+    {
+      "value": "-5.0",
+      "probability": "7.44234387944635E-89"
+    },
+    {
+      "value": "-4.9",
+      "probability": "1.9285406801024896E-85"
+    },
+    {
+      "value": "-4.8",
+      "probability": "4.261682691400997E-82"
+    },
+    {
+      "value": "-4.7",
+      "probability": "8.028431059651765E-79"
+    },
+    {
+      "value": "-4.6",
+      "probability": "1.289391340858684E-75"
+    },
+    {
+      "value": "-4.5",
+      "probability": "1.765431693096495E-72"
+    },
+    {
+      "value": "-4.4",
+      "probability": "2.0608064106516475E-69"
+    },
+    {
+      "value": "-4.3",
+      "probability": "2.0509355279168555E-66"
+    },
+    {
+      "value": "-4.2",
+      "probability": "1.7402202618741028E-63"
+    },
+    {
+      "value": "-4.1",
+      "probability": "1.2589345893950665E-60"
+    },
+    {
+      "value": "-4.0",
+      "probability": "7.765307576123985E-58"
+    },
+    {
+      "value": "-3.9",
+      "probability": "4.083955862662228E-55"
+    },
+    {
+      "value": "-3.8",
+      "probability": "1.8313913658793426E-52"
+    },
+    {
+      "value": "-3.7",
+      "probability": "7.002779503816475E-50"
+    },
+    {
+      "value": "-3.6",
+      "probability": "2.283289141612476E-47"
+    },
+    {
+      "value": "-3.5",
+      "probability": "6.348412624774804E-45"
+    },
+    {
+      "value": "-3.4",
+      "probability": "1.5052075522450355E-42"
+    },
+    {
+      "value": "-3.3",
+      "probability": "3.0434664110951263E-40"
+    },
+    {
+      "value": "-3.2",
+      "probability": "5.248026968445264E-38"
+    },
+    {
+      "value": "-3.1",
+      "probability": "7.717812804043412E-36"
+    },
+    {
+      "value": "-3.0",
+      "probability": "9.680080476528192E-34"
+    },
+    {
+      "value": "-2.9",
+      "probability": "1.0355399244034268E-31"
+    },
+    {
+      "value": "-2.8",
+      "probability": "9.448768101406385E-30"
+    },
+    {
+      "value": "-2.7",
+      "probability": "7.353972657757291E-28"
+    },
+    {
+      "value": "-2.6",
+      "probability": "4.882317504915125E-26"
+    },
+    {
+      "value": "-2.5",
+      "probability": "2.7650730300754566E-24"
+    },
+    {
+      "value": "-2.4",
+      "probability": "1.3359303741161607E-22"
+    },
+    {
+      "value": "-2.3",
+      "probability": "5.506534351201855E-21"
+    },
+    {
+      "value": "-2.2",
+      "probability": "1.9364730611263559E-19"
+    },
+    {
+      "value": "-2.1",
+      "probability": "5.8103855232254144E-18"
+    },
+    {
+      "value": "-2.0",
+      "probability": "1.4875826282656553E-16"
+    },
+    {
+      "value": "-1.9",
+      "probability": "3.249844506712076E-15"
+    },
+    {
+      "value": "-1.8",
+      "probability": "6.058601474898234E-14"
+    },
+    {
+      "value": "-1.7",
+      "probability": "9.639038275055878E-13"
+    },
+    {
+      "value": "-1.6",
+      "probability": "1.3087895730534915E-11"
+    },
+    {
+      "value": "-1.5",
+      "probability": "1.5167150873331815E-10"
+    },
+    {
+      "value": "-1.4",
+      "probability": "1.500235125566229E-9"
+    },
+    {
+      "value": "-1.3",
+      "probability": "1.2666556185314349E-8"
+    },
+    {
+      "value": "-1.2",
+      "probability": "9.129015743426906E-8"
+    },
+    {
+      "value": "-1.1",
+      "probability": "5.616647564284227E-7"
+    },
+    {
+      "value": "-1.0",
+      "probability": "0.0000029501161822421747"
+    },
+    {
+      "value": "-0.9",
+      "probability": "0.00001322910065699741"
+    },
+    {
+      "value": "-0.8",
+      "probability": "0.00005064929025933366"
+    },
+    {
+      "value": "-0.7",
+      "probability": "0.0001655788935937351"
+    },
+    {
+      "value": "-0.6",
+      "probability": "0.00046230737605559033"
+    },
+    {
+      "value": "-0.5",
+      "probability": "0.001103582220503139"
+    },
+    {
+      "value": "-0.4",
+      "probability": "0.002265948506097195"
+    },
+    {
+      "value": "-0.3",
+      "probability": "0.004157726723486948"
+    },
+    {
+      "value": "-0.2",
+      "probability": "0.008088841217087141"
+    },
+    {
+      "value": "-0.1",
+      "probability": "0.02153996450866909"
+    },
+    {
+      "value": "0.0",
+      "probability": "0.06464930531035243"
+    },
+    {
+      "value": "0.1",
+      "probability": "0.15003534848569372"
+    },
+    {
+      "value": "0.2",
+      "probability": "0.2312103571300297089253451412515235616472980028383214249296340905838323757146954102913583063839025131530"
+    },
+    {
+      "value": "0.3",
+      "probability": "0.23046136123368918"
+    },
+    {
+      "value": "0.4",
+      "probability": "0.15363153082944594"
+    },
+    {
+      "value": "0.5",
+      "probability": "0.07608658490130807"
+    },
+    {
+      "value": "0.6",
+      "probability": "0.033434089301854514"
+    },
+    {
+      "value": "0.7",
+      "probability": "0.014459540607572274"
+    },
+    {
+      "value": "0.8",
+      "probability": "0.005713754543165086"
+    },
+    {
+      "value": "0.9",
+      "probability": "0.0018669643024245397"
+    },
+    {
+      "value": "1.0",
+      "probability": "0.0004836431107698211"
+    },
+    {
+      "value": "1.1",
+      "probability": "0.00009828589371554178"
+    },
+    {
+      "value": "1.2",
+      "probability": "0.000015637071958392695"
+    },
+    {
+      "value": "1.3",
+      "probability": "0.000001946955265128317"
+    },
+    {
+      "value": "1.4",
+      "probability": "1.8970696343536738E-7"
+    },
+    {
+      "value": "1.5",
+      "probability": "1.4469158052981073E-8"
+    },
+    {
+      "value": "1.6",
+      "probability": "8.644771180095296E-10"
+    },
+    {
+      "value": "1.7",
+      "probability": "4.053072077628346E-11"
+    },
+    {
+      "value": "1.8",
+      "probability": "1.4973604071791016E-12"
+    },
+    {
+      "value": "1.9",
+      "probability": "4.4008082192998347E-14"
+    },
+    {
+      "value": "2.0",
+      "probability": "1.0518442973529997E-15"
+    },
+    {
+      "value": "2.1",
+      "probability": "2.143648540500053E-17"
+    },
+    {
+      "value": "2.2",
+      "probability": "4.0475512690386255E-19"
+    },
+    {
+      "value": "2.3",
+      "probability": "7.733014242417556E-21"
+    },
+    {
+      "value": "2.4",
+      "probability": "1.5192152092334746E-22"
+    },
+    {
+      "value": "2.5",
+      "probability": "2.8828239520471483E-24"
+    },
+    {
+      "value": "2.6",
+      "probability": "4.941347530413297E-26"
+    },
+    {
+      "value": "2.7",
+      "probability": "7.377061245280745E-28"
+    },
+    {
+      "value": "2.8",
+      "probability": "9.45581318660603E-30"
+    },
+    {
+      "value": "2.9",
+      "probability": "1.0357076085794417E-31"
+    },
+    {
+      "value": "3.0",
+      "probability": "9.6803917705827E-34"
+    },
+    {
+      "value": "3.1",
+      "probability": "7.71785787344068E-36"
+    },
+    {
+      "value": "3.2",
+      "probability": "5.248032056915084E-38"
+    },
+    {
+      "value": "3.3",
+      "probability": "3.0434668590687083E-40"
+    },
+    {
+      "value": "3.4",
+      "probability": "1.505207582995043E-42"
+    },
+    {
+      "value": "3.5",
+      "probability": "6.348412641231248E-45"
+    },
+    {
+      "value": "3.6",
+      "probability": "2.2832891422990655E-47"
+    },
+    {
+      "value": "3.7",
+      "probability": "7.002779504039783E-50"
+    },
+    {
+      "value": "3.8",
+      "probability": "1.831391365885004E-52"
+    },
+    {
+      "value": "3.9",
+      "probability": "4.083955862663347E-55"
+    },
+    {
+      "value": "4.0",
+      "probability": "7.765307576124157E-58"
+    },
+    {
+      "value": "4.1",
+      "probability": "1.2589345893950685E-60"
+    },
+    {
+      "value": "4.2",
+      "probability": "1.740220261874103E-63"
+    },
+    {
+      "value": "4.3",
+      "probability": "2.0509355279168555E-66"
+    },
+    {
+      "value": "4.4",
+      "probability": "2.0608064106516475E-69"
+    },
+    {
+      "value": "4.5",
+      "probability": "1.765431693096495E-72"
+    },
+    {
+      "value": "4.6",
+      "probability": "1.289391340858684E-75"
+    },
+    {
+      "value": "4.7",
+      "probability": "8.028431059651765E-79"
+    },
+    {
+      "value": "4.8",
+      "probability": "4.261682691400997E-82"
+    },
+    {
+      "value": "4.9",
+      "probability": "1.9285406801024896E-85"
+    },
+    {
+      "value": "5.0",
+      "probability": "7.44234387944635E-89"
+    }
+  ],
+  "candidate_answers": [
+    "-3.0",
+    "-2.9",
+    "-2.8",
+    "-2.7",
+    "-2.6",
+    "-2.5",
+    "-2.4",
+    "-2.3",
+    "-2.2",
+    "-2.1",
+    "-2.0",
+    "-1.9",
+    "-1.8",
+    "-1.7",
+    "-1.6",
+    "-1.5",
+    "-1.4",
+    "-1.3",
+    "-1.2",
+    "-1.1",
+    "-1.0",
+    "-0.9",
+    "-0.8",
+    "-0.7",
+    "-0.6",
+    "-0.5",
+    "-0.4",
+    "-0.3",
+    "-0.2",
+    "-0.1",
+    "0.0",
+    "0.1",
+    "0.2",
+    "0.3",
+    "0.4",
+    "0.5",
+    "0.6",
+    "0.7",
+    "0.8",
+    "0.9",
+    "1.0",
+    "1.1",
+    "1.2",
+    "1.3",
+    "1.4",
+    "1.5",
+    "1.6",
+    "1.7",
+    "1.8",
+    "1.9",
+    "2.0",
+    "2.1",
+    "2.2",
+    "2.3",
+    "2.4",
+    "2.5",
+    "2.6",
+    "2.7",
+    "2.8",
+    "2.9",
+    "3.0"
+  ],
+  "assumptions": {
+    "target": "First-published headline all-items CPI-U seasonally adjusted October2026m/m rounded to one decimal. No annual-rate distribution reused.",
+    "source": "Official Cleveland Fed monthly chart nowcast_month.json:latest nowcast on/before day28 for each month and first-release actual dots, Aug2013-Sep2026;156usable months.2025Oct/Novshutdown months excluded.",
+    "kernel": "Normal smoothing of unrounded matched monthly forecast residuals. Silverman1.06*sampleSD*n^-0.2, floor0.05pp; bandwidth does not depend on contest bands.",
+    "weights": "70%latest60available monthly errors,20%latest120,10%t4 zero-error branch scale0.25pp. Five/ten-year windows and10%tail allowance are prior judgmental robustness choices; overlapping windows are reweighting, not independent sources.",
+    "physical": "Add error law to exact Oct28nowcast0.242106165709167, then integrate reported-tenth cell probabilities. Heavy tails retain negative and positive surprises. More central probability than old law need not mean lower variance.",
+    "tails": "Full rounded support-20..20 plus all tails in scoring-only buckets-100/+100, uniformly miss for candidates-3..3. Bucket representatives do not identify moments.",
+    "limitations": "Source website claims first-release actual dots;9recent2026rounded dots match independently read BLS originals. Full historical vintages were not independently reconciled. Nowcast archive availability and model revisions outside publicchart are not separately audited. Windows/weights not tuned to validation or rewards.",
+    "why_changed": "Matched-horizon forecast errors replace unsupported conditional scale guesses and unconditional CPI-change proxy. No round-outcome calibration multiplier or narrowing to boost payouts."
+  }
+}

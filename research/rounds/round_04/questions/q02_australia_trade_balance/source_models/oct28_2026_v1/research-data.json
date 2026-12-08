@@ -1,0 +1,417 @@
+{
+  "data_cutoff": "2026-10-28T17:08:00+00:00",
+  "cutoff_note": "Primary captures ~17:01\u201317:08 UTC; built20:49+; final fresh-information check delegated to parent. No future data used.",
+  "recipe_version": "oct28_2026_q01_q03_v1",
+  "official_status": "PROPOSAL_ONLY; no decision approval submission or result created",
+  "payout_at_1000": [
+    2500,
+    1750,
+    0
+  ],
+  "confidence_mapping": "P(bullseye)+P(partial-only), round half up to integer percent; official scoring effect UNKNOWN",
+  "question_id": "Q02",
+  "unit": "aud_billions",
+  "precision": 1,
+  "band_bullseye": ".9",
+  "band_partial": "1.5",
+  "grid": {
+    "lower": -150,
+    "upper": 150,
+    "step": 0.1,
+    "tail_buckets": [
+      -1000,
+      1000
+    ],
+    "exact_scoring_domain": [
+      -100,
+      100
+    ]
+  },
+  "candidates": {
+    "lower": -30,
+    "upper": 30,
+    "step": 0.1
+  },
+  "historical": [
+    {
+      "month": "Aug-22",
+      "balance": 12.711,
+      "exports": 50.816,
+      "imports": 38.105
+    },
+    {
+      "month": "Sep-22",
+      "balance": 15.823,
+      "exports": 53.932,
+      "imports": 38.109
+    },
+    {
+      "month": "Oct-22",
+      "balance": 15.099,
+      "exports": 52.489,
+      "imports": 37.391
+    },
+    {
+      "month": "Nov-22",
+      "balance": 13.751,
+      "exports": 50.137,
+      "imports": 36.386
+    },
+    {
+      "month": "Dec-22",
+      "balance": 12.345,
+      "exports": 48.974,
+      "imports": 36.629
+    },
+    {
+      "month": "Jan-23",
+      "balance": 11.411,
+      "exports": 49.59,
+      "imports": 38.179
+    },
+    {
+      "month": "Feb-23",
+      "balance": 15.08,
+      "exports": 48.596,
+      "imports": 33.516
+    },
+    {
+      "month": "Mar-23",
+      "balance": 14.459,
+      "exports": 49.949,
+      "imports": 35.49
+    },
+    {
+      "month": "Apr-23",
+      "balance": 10.149,
+      "exports": 45.906,
+      "imports": 35.756
+    },
+    {
+      "month": "May-23",
+      "balance": 10.598,
+      "exports": 47.179,
+      "imports": 36.58
+    },
+    {
+      "month": "Jun-23",
+      "balance": 9.925,
+      "exports": 44.955,
+      "imports": 35.03
+    },
+    {
+      "month": "Jul-23",
+      "balance": 8.109,
+      "exports": 44.341,
+      "imports": 36.232
+    },
+    {
+      "month": "Aug-23",
+      "balance": 10.835,
+      "exports": 46.79,
+      "imports": 35.954
+    },
+    {
+      "month": "Sep-23",
+      "balance": 6.636,
+      "exports": 45.408,
+      "imports": 38.772
+    },
+    {
+      "month": "Oct-23",
+      "balance": 8.459,
+      "exports": 46.197,
+      "imports": 37.738
+    },
+    {
+      "month": "Nov-23",
+      "balance": 11.066,
+      "exports": 45.693,
+      "imports": 34.627
+    },
+    {
+      "month": "Dec-23",
+      "balance": 9.179,
+      "exports": 44.675,
+      "imports": 35.496
+    },
+    {
+      "month": "Jan-24",
+      "balance": 9.531,
+      "exports": 45.506,
+      "imports": 35.975
+    },
+    {
+      "month": "Feb-24",
+      "balance": 8.248,
+      "exports": 45.641,
+      "imports": 37.393
+    },
+    {
+      "month": "Mar-24",
+      "balance": 4.483,
+      "exports": 43.578,
+      "imports": 39.095
+    },
+    {
+      "month": "Apr-24",
+      "balance": 5.941,
+      "exports": 42.634,
+      "imports": 36.693
+    },
+    {
+      "month": "May-24",
+      "balance": 5.353,
+      "exports": 43.052,
+      "imports": 37.698
+    },
+    {
+      "month": "Jun-24",
+      "balance": 5.565,
+      "exports": 42.949,
+      "imports": 37.384
+    },
+    {
+      "month": "Jul-24",
+      "balance": 5.27,
+      "exports": 42.804,
+      "imports": 37.534
+    },
+    {
+      "month": "Aug-24",
+      "balance": 5.73,
+      "exports": 42.751,
+      "imports": 37.021
+    },
+    {
+      "month": "Sep-24",
+      "balance": 3.884,
+      "exports": 40.392,
+      "imports": 36.509
+    },
+    {
+      "month": "Oct-24",
+      "balance": 4.816,
+      "exports": 41.299,
+      "imports": 36.483
+    },
+    {
+      "month": "Nov-24",
+      "balance": 6.012,
+      "exports": 42.756,
+      "imports": 36.744
+    },
+    {
+      "month": "Dec-24",
+      "balance": 3.979,
+      "exports": 42.684,
+      "imports": 38.705
+    },
+    {
+      "month": "Jan-25",
+      "balance": 4.391,
+      "exports": 43.566,
+      "imports": 39.175
+    },
+    {
+      "month": "Feb-25",
+      "balance": 3.337,
+      "exports": 42.019,
+      "imports": 38.681
+    },
+    {
+      "month": "Mar-25",
+      "balance": 6.907,
+      "exports": 44.893,
+      "imports": 37.986
+    },
+    {
+      "month": "Apr-25",
+      "balance": 4.536,
+      "exports": 43.047,
+      "imports": 38.511
+    },
+    {
+      "month": "May-25",
+      "balance": 2.067,
+      "exports": 41.921,
+      "imports": 39.854
+    },
+    {
+      "month": "Jun-25",
+      "balance": 4.458,
+      "exports": 43.999,
+      "imports": 39.541
+    },
+    {
+      "month": "Jul-25",
+      "balance": 6.32,
+      "exports": 45.207,
+      "imports": 38.888
+    },
+    {
+      "month": "Aug-25",
+      "balance": 0.872,
+      "exports": 41.12,
+      "imports": 40.248
+    },
+    {
+      "month": "Sep-25",
+      "balance": 3.499,
+      "exports": 44.128,
+      "imports": 40.629
+    },
+    {
+      "month": "Oct-25",
+      "balance": 4.28,
+      "exports": 45.828,
+      "imports": 41.548
+    },
+    {
+      "month": "Nov-25",
+      "balance": 2.329,
+      "exports": 44.106,
+      "imports": 41.777
+    },
+    {
+      "month": "Dec-25",
+      "balance": 3.198,
+      "exports": 44.23,
+      "imports": 41.032
+    },
+    {
+      "month": "Jan-26",
+      "balance": 2.546,
+      "exports": 43.659,
+      "imports": 41.114
+    },
+    {
+      "month": "Feb-26",
+      "balance": 5.184,
+      "exports": 45.299,
+      "imports": 40.115
+    },
+    {
+      "month": "Mar-26",
+      "balance": -2.117,
+      "exports": 43.358,
+      "imports": 45.475
+    },
+    {
+      "month": "Apr-26",
+      "balance": 1.306,
+      "exports": 47.037,
+      "imports": 45.731
+    },
+    {
+      "month": "May-26",
+      "balance": -2.819,
+      "exports": 43.206,
+      "imports": 46.025
+    },
+    {
+      "month": "Jun-26",
+      "balance": 1.962,
+      "exports": 47.411,
+      "imports": 45.449
+    },
+    {
+      "month": "Jul-26",
+      "balance": 1.351,
+      "exports": 45.726,
+      "imports": 44.375
+    },
+    {
+      "month": "Aug-26",
+      "balance": 0.495,
+      "exports": 47.433,
+      "imports": 46.938
+    }
+  ],
+  "component_model": {
+    "exports_august": 47.433,
+    "imports_august": 46.938,
+    "export_price_pass_through_fraction": 0.8,
+    "commodity_aud_monthly_change": 0.01,
+    "adp_import_shock": 1.907,
+    "gold_import_shock": 1.504,
+    "reversal_fraction": 0.5,
+    "consumption_vehicle_drop": 0.927,
+    "rebound_fraction": 0.25,
+    "expected_export_change": 0.379464,
+    "import_reversal": 1.7055,
+    "consumption_rebound": 0.23175,
+    "base_balance_center": 2.348214,
+    "paired_increment_covariance": [
+      [
+        5.12414920948617,
+        -0.8892672865612644
+      ],
+      [
+        -0.8892672865612644,
+        2.0056529841897226
+      ]
+    ],
+    "net_change_sd": 2.9846836962730943,
+    "variance_sample_months": 24,
+    "innovation_df": 5
+  },
+  "scenarios": [
+    {
+      "weight": 0.65,
+      "location": 2.348214,
+      "scale": 2.3119260498724983,
+      "df": 5,
+      "meaning": "partial ADP/gold import normalization"
+    },
+    {
+      "weight": 0.2,
+      "location": 0.9,
+      "scale": 2.3119260498724983,
+      "df": 5,
+      "meaning": "persistent lumpy imports"
+    },
+    {
+      "weight": 0.15,
+      "location": 3.8,
+      "scale": 2.3119260498724983,
+      "df": 5,
+      "meaning": "stronger import reversal or resource receipts"
+    }
+  ],
+  "stress_specs": [
+    {
+      "name": "imports_persist",
+      "shift": -1.5,
+      "scale_multiplier": 1.15
+    },
+    {
+      "name": "larger_surplus",
+      "shift": 1.8,
+      "scale_multiplier": 1.15
+    },
+    {
+      "name": "wider_commodity_shipments",
+      "shift": 0,
+      "scale_multiplier": 1.45
+    }
+  ],
+  "assumptions": [
+    "Gross export/import expectations constructed separately; difference uncertainty retains measured covariance of paired24-month monthly changes.",
+    "September RBA AUD commodity index+1.0% passed through to80%of August goods exports; this exposure fraction is judgment, not a fitted export-price identity.",
+    "Half of August ADP+gold import spikes reverts; one quarter of vehicle-import drop rebounds. Both are judgment and stressed.",
+    "Student-t5 innovation scale matches historical paired net-change SD2.985bn; changes are not vintage forecast errors and may overstate optimal-model residual uncertainty.",
+    "Mixture weights are judgment; no September survey median verified."
+  ],
+  "limitations": [
+    "Shipment timing, gold prices/volumes and AI equipment imports lack verified September direct leading quantities.",
+    "Revised history, no first-release matched-vintage survey-error sample.",
+    "Candidate domain[-30,30] examined on0.1grid; tail buckets exactly miss for every candidate and domain[-100,100].",
+    "Tail bucket representative values do not identify exact moments; analytical underlying-mixture moments supplied separately.",
+    "Normal November5 publication assumed; no separately estimated delay/void branch."
+  ],
+  "risk_warnings": [
+    "Broad law and potentially negative standalone expected coin profit",
+    "Monthly prior surprises several billions; promotional badge not a multiplier"
+  ]
+}

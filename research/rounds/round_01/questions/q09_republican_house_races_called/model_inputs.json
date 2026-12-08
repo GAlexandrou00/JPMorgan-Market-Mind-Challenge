@@ -1,0 +1,396 @@
+{
+  "round": 1,
+  "question_id": "Q09",
+  "method": "I modelled seats called by the specified cutoff, rather than eventual seats won. The discrete law retains uncertainty in election outcomes and call timing. The complete source recipe and sensitivity cases are linked below.",
+  "versions": {
+    "desktop_20261007_v1": {
+      "format": "frozen_law",
+      "input": {
+        "schema_version": 1,
+        "question_id": "Q09",
+        "answer": "186",
+        "unit": "seats",
+        "forecast_decimal_places": 0,
+        "data_cutoff": "2026-10-07T18:42:58.168528+00:00",
+        "data_cutoff_basis": "Publication receipt upper bound; exact source-specific timestamps remain in original research",
+        "method": "Deterministic frozen research probability-law scoring; no refit, live data update or calibration claim",
+        "source_proposal_sha256": "11a0b3647ce34e14c4206c7479ecbe410ebc1131d38f10e85f64093c3f6ea39d",
+        "law": {
+          "type": "discrete",
+          "nodes": [
+            {
+              "value": "158",
+              "weight": "0.001153846153846153846153846154"
+            },
+            {
+              "value": "159",
+              "weight": "0.001153846153846153846153846154"
+            },
+            {
+              "value": "160",
+              "weight": "0.001153846153846153846153846154"
+            },
+            {
+              "value": "161",
+              "weight": "0.002307692307692307692307692308"
+            },
+            {
+              "value": "162",
+              "weight": "0.001153846153846153846153846154"
+            },
+            {
+              "value": "163",
+              "weight": "0.003461538461538461538461538462"
+            },
+            {
+              "value": "164",
+              "weight": "0.004615384615384615384615384615"
+            },
+            {
+              "value": "165",
+              "weight": "0.003461538461538461538461538462"
+            },
+            {
+              "value": "166",
+              "weight": "0.005769230769230769230769230769"
+            },
+            {
+              "value": "167",
+              "weight": "0.006923076923076923076923076923"
+            },
+            {
+              "value": "168",
+              "weight": "0.009230769230769230769230769231"
+            },
+            {
+              "value": "169",
+              "weight": "0.01153846153846153846153846154"
+            },
+            {
+              "value": "170",
+              "weight": "0.01153846153846153846153846154"
+            },
+            {
+              "value": "171",
+              "weight": "0.01384615384615384615384615385"
+            },
+            {
+              "value": "172",
+              "weight": "0.01615384615384615384615384615"
+            },
+            {
+              "value": "173",
+              "weight": "0.01615384615384615384615384615"
+            },
+            {
+              "value": "174",
+              "weight": "0.01846153846153846153846153846"
+            },
+            {
+              "value": "175",
+              "weight": "0.02115384615384615384615384615"
+            },
+            {
+              "value": "176",
+              "weight": "0.02384615384615384615384615385"
+            },
+            {
+              "value": "177",
+              "weight": "0.02807692307692307692307692308"
+            },
+            {
+              "value": "178",
+              "weight": "0.02461538461538461538461538462"
+            },
+            {
+              "value": "179",
+              "weight": "0.025"
+            },
+            {
+              "value": "180",
+              "weight": "0.03461538461538461538461538462"
+            },
+            {
+              "value": "181",
+              "weight": "0.03653846153846153846153846154"
+            },
+            {
+              "value": "182",
+              "weight": "0.03038461538461538461538461538"
+            },
+            {
+              "value": "183",
+              "weight": "0.03230769230769230769230769231"
+            },
+            {
+              "value": "184",
+              "weight": "0.03076923076923076923076923077"
+            },
+            {
+              "value": "185",
+              "weight": "0.03807692307692307692307692308"
+            },
+            {
+              "value": "186",
+              "weight": "0.05230769230769230769230769231"
+            },
+            {
+              "value": "187",
+              "weight": "0.03192307692307692307692307692"
+            },
+            {
+              "value": "188",
+              "weight": "0.03"
+            },
+            {
+              "value": "189",
+              "weight": "0.03730769230769230769230769231"
+            },
+            {
+              "value": "190",
+              "weight": "0.03115384615384615384615384615"
+            },
+            {
+              "value": "191",
+              "weight": "0.03769230769230769230769230769"
+            },
+            {
+              "value": "192",
+              "weight": "0.03269230769230769230769230769"
+            },
+            {
+              "value": "193",
+              "weight": "0.02653846153846153846153846154"
+            },
+            {
+              "value": "194",
+              "weight": "0.03076923076923076923076923077"
+            },
+            {
+              "value": "195",
+              "weight": "0.02192307692307692307692307692"
+            },
+            {
+              "value": "196",
+              "weight": "0.025"
+            },
+            {
+              "value": "197",
+              "weight": "0.02115384615384615384615384615"
+            },
+            {
+              "value": "198",
+              "weight": "0.02"
+            },
+            {
+              "value": "199",
+              "weight": "0.01807692307692307692307692308"
+            },
+            {
+              "value": "200",
+              "weight": "0.01269230769230769230769230769"
+            },
+            {
+              "value": "201",
+              "weight": "0.01538461538461538461538461538"
+            },
+            {
+              "value": "202",
+              "weight": "0.01423076923076923076923076923"
+            },
+            {
+              "value": "203",
+              "weight": "0.01346153846153846153846153846"
+            },
+            {
+              "value": "204",
+              "weight": "0.007307692307692307692307692308"
+            },
+            {
+              "value": "205",
+              "weight": "0.006538461538461538461538461538"
+            },
+            {
+              "value": "206",
+              "weight": "0.008076923076923076923076923077"
+            },
+            {
+              "value": "207",
+              "weight": "0.007307692307692307692307692308"
+            },
+            {
+              "value": "208",
+              "weight": "0.007692307692307692307692307692"
+            },
+            {
+              "value": "209",
+              "weight": "0.003461538461538461538461538462"
+            },
+            {
+              "value": "210",
+              "weight": "0.005"
+            },
+            {
+              "value": "211",
+              "weight": "0.004615384615384615384615384615"
+            },
+            {
+              "value": "212",
+              "weight": "0.004230769230769230769230769231"
+            },
+            {
+              "value": "213",
+              "weight": "0.005"
+            },
+            {
+              "value": "214",
+              "weight": "0.002307692307692307692307692308"
+            },
+            {
+              "value": "215",
+              "weight": "0.003076923076923076923076923077"
+            },
+            {
+              "value": "216",
+              "weight": "0.001153846153846153846153846154"
+            },
+            {
+              "value": "217",
+              "weight": "0.001538461538461538461538461538"
+            },
+            {
+              "value": "218",
+              "weight": "0.001923076923076923076923076923"
+            },
+            {
+              "value": "219",
+              "weight": "0.001153846153846153846153846154"
+            },
+            {
+              "value": "220",
+              "weight": "0.001538461538461538461538461538"
+            },
+            {
+              "value": "221",
+              "weight": "0.0003846153846153846153846153846"
+            },
+            {
+              "value": "222",
+              "weight": "0.0003846153846153846153846153846"
+            },
+            {
+              "value": "223",
+              "weight": "0.0007692307692307692307692307692"
+            },
+            {
+              "value": "224",
+              "weight": "0.0003846153846153846153846153846"
+            },
+            {
+              "value": "225",
+              "weight": "0.0003846153846153846153846154"
+            }
+          ]
+        },
+        "expected_probabilities": {
+          "bullseye": "0.1223076923076923076923076923",
+          "partial_only": "0.6200000000000000000000000000",
+          "miss": "0.2576923076923076923076923078"
+        },
+        "stress_cases": [
+          {
+            "name": "base",
+            "scored_answer": "186",
+            "method": "IMPORTED_SAVED_RESEARCH_SENSITIVITY_AT_FIXED_ANSWER",
+            "probabilities": {
+              "bullseye": "0.12230769230769231",
+              "partial_only": "0.62",
+              "miss": "0.25769230769230766"
+            }
+          },
+          {
+            "name": "primary",
+            "scored_answer": "186",
+            "method": "IMPORTED_SAVED_RESEARCH_SENSITIVITY_AT_FIXED_ANSWER",
+            "probabilities": {
+              "bullseye": "0.12230769230769231",
+              "partial_only": "0.62",
+              "miss": "0.25769230769230766"
+            }
+          },
+          {
+            "name": "faster_calls",
+            "scored_answer": "186",
+            "method": "IMPORTED_SAVED_RESEARCH_SENSITIVITY_AT_FIXED_ANSWER",
+            "probabilities": {
+              "bullseye": "0.10038461538461538",
+              "partial_only": "0.5923076923076923",
+              "miss": "0.3073076923076923"
+            }
+          },
+          {
+            "name": "slower_calls",
+            "scored_answer": "186",
+            "method": "IMPORTED_SAVED_RESEARCH_SENSITIVITY_AT_FIXED_ANSWER",
+            "probabilities": {
+              "bullseye": "0.10153846153846154",
+              "partial_only": "0.5984615384615385",
+              "miss": "0.3"
+            }
+          },
+          {
+            "name": "lower_gop_outcome",
+            "scored_answer": "186",
+            "method": "IMPORTED_SAVED_RESEARCH_SENSITIVITY_AT_FIXED_ANSWER",
+            "probabilities": {
+              "bullseye": "0.10076923076923076",
+              "partial_only": "0.6207692307692307",
+              "miss": "0.2784615384615385"
+            }
+          },
+          {
+            "name": "higher_gop_outcome",
+            "scored_answer": "186",
+            "method": "IMPORTED_SAVED_RESEARCH_SENSITIVITY_AT_FIXED_ANSWER",
+            "probabilities": {
+              "bullseye": "0.09461538461538462",
+              "partial_only": "0.6196153846153846",
+              "miss": "0.2857692307692308"
+            }
+          },
+          {
+            "name": "wider_timing",
+            "scored_answer": "186",
+            "method": "IMPORTED_SAVED_RESEARCH_SENSITIVITY_AT_FIXED_ANSWER",
+            "probabilities": {
+              "bullseye": "0.12115384615384615",
+              "partial_only": "0.5507692307692308",
+              "miss": "0.3280769230769231"
+            }
+          }
+        ],
+        "risk_warnings": [
+          "Very high: Subjective seat and AP-call timing law; one historical timing anchor with source conflict.",
+          "Sensitivity ranges are not confidence intervals",
+          "Confidence slider is not an event probability",
+          "Payout accounting remains unconfirmed; observed scaling evidence is separate"
+        ],
+        "limitations": "See pinned research dossier"
+      },
+      "original_input_sha256": "86258e727002c563c512841459f10857712f8d801ed02a0efe95e466475f73e7"
+    }
+  },
+  "source_calculations": {
+    "desktop_20261007_v1": {
+      "script": "source_models/desktop_20261007_v1/calculate.py",
+      "inputs": [
+        "ap2024-metadata-before.json",
+        "ap2024-metadata-after.json",
+        "ap2024-metadata-final.json",
+        "ap2024-progress-before.json",
+        "ap2024-progress-after.json",
+        "ap2024-progress-final.json"
+      ]
+    }
+  }
+}

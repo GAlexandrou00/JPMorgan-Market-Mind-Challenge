@@ -1,0 +1,2597 @@
+{
+  "round": 5,
+  "question_id": "Q10",
+  "method": "I examined a sparse seasonal bridge and retained multiplicative and same-quarter alternatives. The recommendation was later withdrawn. My observed final entry and its partial payout remain separate from that withdrawn analytical recommendation.",
+  "versions": {
+    "nov04_2026_v1": {
+      "format": "registered_law",
+      "law": {
+        "kind": "reported_v1",
+        "latent": {
+          "kind": "student_mixture_v1",
+          "locations": [
+            "2.6",
+            "2.5",
+            "3.2",
+            "3.0",
+            "3.1"
+          ],
+          "scales": [
+            "0.07413000000000006",
+            "0.07413000000000006",
+            "0.07413000000000006",
+            "0.07413000000000006",
+            "0.07413000000000006"
+          ],
+          "dfs": [
+            "5.0",
+            "5.0",
+            "5.0",
+            "5.0",
+            "5.0"
+          ],
+          "weights": [
+            "0.2",
+            "0.2",
+            "0.2",
+            "0.2",
+            "0.2"
+          ],
+          "support": [
+            "0.0",
+            null
+          ],
+          "support_mode": "CONDITION",
+          "transform": "IDENTITY",
+          "recipe": {}
+        },
+        "quantum": "0.1",
+        "reporting_kind": "ROUND",
+        "tie_rule": "HALF_UP",
+        "negative_value_rule": "SYMMETRIC"
+      },
+      "payoff": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "0.29",
+        "partial_tolerance": "0.5",
+        "bullseye_payout_at_reference_stake": 2500,
+        "partial_payout_at_reference_stake": 1750,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": true,
+        "scaling_rule": "proportional",
+        "scaling_confirmation_source": "CONDITIONAL planning: observed historical gross proportional case, not universal Round5 evidence",
+        "payout_semantics": "gross",
+        "semantics_confirmation_source": "CONDITIONAL historical-case planning only"
+      },
+      "answers": [
+        "0.1",
+        "0.2",
+        "0.3",
+        "0.4",
+        "0.5",
+        "0.6",
+        "0.7",
+        "0.8",
+        "0.9",
+        "1.0",
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4",
+        "1.5",
+        "1.6",
+        "1.7",
+        "1.8",
+        "1.9",
+        "2.0",
+        "2.1",
+        "2.2",
+        "2.3",
+        "2.4",
+        "2.5",
+        "2.6",
+        "2.7",
+        "2.8",
+        "2.9",
+        "3.0",
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "3.5",
+        "3.6",
+        "3.7",
+        "3.8",
+        "3.9",
+        "4.0",
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4",
+        "4.5",
+        "4.6",
+        "4.7",
+        "4.8",
+        "4.9",
+        "5.0",
+        "5.1",
+        "5.2",
+        "5.3",
+        "5.4",
+        "5.5",
+        "5.6",
+        "5.7",
+        "5.8",
+        "5.9",
+        "6.0",
+        "6.1",
+        "6.2",
+        "6.3",
+        "6.4",
+        "6.5",
+        "6.6",
+        "6.7",
+        "6.8",
+        "6.9",
+        "7.0",
+        "7.1",
+        "7.2",
+        "7.3",
+        "7.4",
+        "7.5",
+        "7.6",
+        "7.7",
+        "7.8",
+        "7.9",
+        "8.0"
+      ],
+      "answer_domain": {
+        "minimum": "0.1",
+        "maximum": "8",
+        "quantum": "0.1"
+      },
+      "decimal_places": 1,
+      "dataset": {
+        "rows": [
+          {
+            "row_id": "0",
+            "value": "1.0",
+            "observed_at": "2021-09-30T00:00:00Z",
+            "availability_status": "UNKNOWN_HISTORICAL",
+            "vintage_evidence": "CURRENT_VINTAGE_PROXY",
+            "source_match_status": "PROXY_CURRENT_VINTAGE",
+            "source_ref": "sources/sony/web_primary_responses.json"
+          },
+          {
+            "row_id": "1",
+            "value": "0.9",
+            "observed_at": "2022-09-30T00:00:00Z",
+            "availability_status": "UNKNOWN_HISTORICAL",
+            "vintage_evidence": "CURRENT_VINTAGE_PROXY",
+            "source_match_status": "PROXY_CURRENT_VINTAGE",
+            "source_ref": "sources/sony/web_primary_responses.json"
+          },
+          {
+            "row_id": "2",
+            "value": "1.6",
+            "observed_at": "2023-09-30T00:00:00Z",
+            "availability_status": "UNKNOWN_HISTORICAL",
+            "vintage_evidence": "CURRENT_VINTAGE_PROXY",
+            "source_match_status": "PROXY_CURRENT_VINTAGE",
+            "source_ref": "sources/sony/web_primary_responses.json"
+          },
+          {
+            "row_id": "3",
+            "value": "1.4",
+            "observed_at": "2024-09-30T00:00:00Z",
+            "availability_status": "UNKNOWN_HISTORICAL",
+            "vintage_evidence": "CURRENT_VINTAGE_PROXY",
+            "source_match_status": "PROXY_CURRENT_VINTAGE",
+            "source_ref": "sources/sony/web_primary_responses.json"
+          },
+          {
+            "row_id": "4",
+            "value": "1.5",
+            "observed_at": "2025-09-30T00:00:00Z",
+            "availability_status": "UNKNOWN_HISTORICAL",
+            "vintage_evidence": "CURRENT_VINTAGE_PROXY",
+            "source_match_status": "PROXY_CURRENT_VINTAGE",
+            "source_ref": "sources/sony/web_primary_responses.json"
+          }
+        ]
+      },
+      "model_spec": {
+        "engine": "E",
+        "family": "F2",
+        "frequency": "quarterly",
+        "model_id": "Q10_baseline_v1",
+        "inputs": {
+          "responses": [
+            "1.0",
+            "0.9",
+            "1.6",
+            "1.4",
+            "1.5"
+          ],
+          "baseline": "1.6",
+          "reporting_quantum": "0.1",
+          "support": [
+            0,
+            null
+          ]
+        },
+        "metadata": {
+          "exact_definition": true,
+          "same_perimeter": true,
+          "matched_horizon": true,
+          "same_categories": true,
+          "same_denominator": true,
+          "matched_resolution": true,
+          "matched_calendar": true,
+          "same_universe": true,
+          "same_reporting_stage": true,
+          "same_definition": true,
+          "matched_forecaster": true,
+          "matched_vintage": true
+        },
+        "evidence_class": "CURRENT_VINTAGE_PROXY"
+      },
+      "parameter_basis": [],
+      "limitations": [
+        "Native independent scientific reviewer tool isolation unavailable; source research and deterministic recipes continue.",
+        "Gross/proportional payout, cash forfeiture and inclusive absolute bands require explicit conditional planning.",
+        "Five Q2-minus-Q1 seasonal changes; corrected current-vintage FY25Q2=4.0 versus first3.9. Additive seasonal model is sparse provisional, not calibrated. Multiplicative seasonality and same-quarter-level alternatives retained."
+      ],
+      "answer": "2.9",
+      "data_cutoff": "2026-11-04T17:21:39.861101+00:00",
+      "publication": {
+        "void_probability": null,
+        "valid_resolution_probability": null,
+        "conditional_case": "GIVEN_VALID_RESOLUTION"
+      },
+      "fit": {
+        "law": {
+          "kind": "reported_v1",
+          "latent": {
+            "kind": "student_mixture_v1",
+            "locations": [
+              "2.6",
+              "2.5",
+              "3.2",
+              "3.0",
+              "3.1"
+            ],
+            "scales": [
+              "0.07413000000000006",
+              "0.07413000000000006",
+              "0.07413000000000006",
+              "0.07413000000000006",
+              "0.07413000000000006"
+            ],
+            "dfs": [
+              "5.0",
+              "5.0",
+              "5.0",
+              "5.0",
+              "5.0"
+            ],
+            "weights": [
+              "0.2",
+              "0.2",
+              "0.2",
+              "0.2",
+              "0.2"
+            ],
+            "support": [
+              "0.0",
+              null
+            ],
+            "support_mode": "CONDITION",
+            "transform": "IDENTITY",
+            "recipe": {}
+          },
+          "quantum": "0.1",
+          "reporting_kind": "ROUND",
+          "tie_rule": "HALF_UP",
+          "negative_value_rule": "SYMMETRIC"
+        },
+        "recipe": {
+          "type": "registered_recipe",
+          "engine": "E",
+          "version": 1,
+          "inputs": {
+            "responses": [
+              "1.0",
+              "0.9",
+              "1.6",
+              "1.4",
+              "1.5"
+            ],
+            "reporting_quantum": "0.1",
+            "inner_origins": 0,
+            "baseline": "1.6",
+            "support": [
+              0,
+              null
+            ]
+          }
+        },
+        "parameters": {
+          "baseline": "1.6",
+          "s_ref": "0.29652000000000023",
+          "bandwidth_factor": "0.25",
+          "bandwidth": "0.07413000000000006",
+          "gamma": 0,
+          "window": 5,
+          "df": 5,
+          "s_floor": "1e-06",
+          "centers": [
+            "2.6",
+            "2.5",
+            "3.2",
+            "3.0",
+            "3.1"
+          ],
+          "weights": [
+            "0.2",
+            "0.2",
+            "0.2",
+            "0.2",
+            "0.2"
+          ],
+          "support": [
+            0,
+            null
+          ],
+          "support_conditioning": "WHOLE_MIXTURE"
+        },
+        "parameter_basis": [
+          {
+            "parameter_id": "baseline",
+            "scope_model_hash": "11587728e6600b7fd983b7272c14aea366f6c65a3c8abf0ce79b88043ed40009",
+            "value_or_distribution_ref": "1.6",
+            "units": "model_units",
+            "role": "model_parameter",
+            "basis": "JUDGMENT",
+            "data_manifest_and_rows": [],
+            "uncertainty_method_or_absence": "REFERENCE_CLASS_SENSITIVITY",
+            "rationale": "Current scientific anchor supplied in input; no historical estimator or calibrated value claimed",
+            "alternatives_refs": []
+          },
+          {
+            "parameter_id": "s_ref",
+            "scope_model_hash": "11587728e6600b7fd983b7272c14aea366f6c65a3c8abf0ce79b88043ed40009",
+            "value_or_distribution_ref": "0.29652000000000023",
+            "units": "model_units",
+            "role": "model_parameter",
+            "basis": "ESTIMATED",
+            "data_manifest_and_rows": [
+              "6834781a970b0af628921b21ef5480da84bb7dfc0dfa8272aca4a6c773875998",
+              "0",
+              "1",
+              "2",
+              "3",
+              "4"
+            ],
+            "estimator_or_prior_version": "E_v1",
+            "fit_origin": "2026-11-04T17:21:39.861101+00:00",
+            "uncertainty_method_or_absence": "REFERENCE_CLASS_SENSITIVITY",
+            "rationale": "Computed by the named estimator from admitted eligible scientific rows",
+            "alternatives_refs": []
+          },
+          {
+            "parameter_id": "bandwidth_factor",
+            "scope_model_hash": "11587728e6600b7fd983b7272c14aea366f6c65a3c8abf0ce79b88043ed40009",
+            "value_or_distribution_ref": "0.25",
+            "units": "model_units",
+            "role": "model_parameter",
+            "basis": "DESIGN_DEFAULT",
+            "data_manifest_and_rows": [],
+            "estimator_or_prior_version": "MODEL_LIBRARY_v3",
+            "uncertainty_method_or_absence": "REFERENCE_CLASS_SENSITIVITY",
+            "rationale": "Versioned predeclared recipe convention/prior",
+            "alternatives_refs": []
+          },
+          {
+            "parameter_id": "bandwidth",
+            "scope_model_hash": "11587728e6600b7fd983b7272c14aea366f6c65a3c8abf0ce79b88043ed40009",
+            "value_or_distribution_ref": "0.07413000000000006",
+            "units": "model_units",
+            "role": "model_parameter",
+            "basis": "ESTIMATED",
+            "data_manifest_and_rows": [
+              "6834781a970b0af628921b21ef5480da84bb7dfc0dfa8272aca4a6c773875998",
+              "0",
+              "1",
+              "2",
+              "3",
+              "4"
+            ],
+            "estimator_or_prior_version": "E_v1",
+            "fit_origin": "2026-11-04T17:21:39.861101+00:00",
+            "uncertainty_method_or_absence": "REFERENCE_CLASS_SENSITIVITY",
+            "rationale": "Computed by the named estimator from admitted eligible scientific rows",
+            "alternatives_refs": []
+          },
+          {
+            "parameter_id": "gamma",
+            "scope_model_hash": "11587728e6600b7fd983b7272c14aea366f6c65a3c8abf0ce79b88043ed40009",
+            "value_or_distribution_ref": 0,
+            "units": "model_units",
+            "role": "model_parameter",
+            "basis": "DESIGN_DEFAULT",
+            "data_manifest_and_rows": [],
+            "estimator_or_prior_version": "MODEL_LIBRARY_v3",
+            "uncertainty_method_or_absence": "REFERENCE_CLASS_SENSITIVITY",
+            "rationale": "Versioned predeclared recipe convention/prior",
+            "alternatives_refs": []
+          },
+          {
+            "parameter_id": "window",
+            "scope_model_hash": "11587728e6600b7fd983b7272c14aea366f6c65a3c8abf0ce79b88043ed40009",
+            "value_or_distribution_ref": 5,
+            "units": "model_units",
+            "role": "model_parameter",
+            "basis": "DESIGN_DEFAULT",
+            "data_manifest_and_rows": [],
+            "estimator_or_prior_version": "MODEL_LIBRARY_v3",
+            "uncertainty_method_or_absence": "REFERENCE_CLASS_SENSITIVITY",
+            "rationale": "Versioned predeclared recipe convention/prior",
+            "alternatives_refs": []
+          },
+          {
+            "parameter_id": "df",
+            "scope_model_hash": "11587728e6600b7fd983b7272c14aea366f6c65a3c8abf0ce79b88043ed40009",
+            "value_or_distribution_ref": 5,
+            "units": "model_units",
+            "role": "model_parameter",
+            "basis": "DESIGN_DEFAULT",
+            "data_manifest_and_rows": [],
+            "estimator_or_prior_version": "MODEL_LIBRARY_v3",
+            "uncertainty_method_or_absence": "REFERENCE_CLASS_SENSITIVITY",
+            "rationale": "Versioned predeclared recipe convention/prior",
+            "alternatives_refs": []
+          },
+          {
+            "parameter_id": "s_floor",
+            "scope_model_hash": "11587728e6600b7fd983b7272c14aea366f6c65a3c8abf0ce79b88043ed40009",
+            "value_or_distribution_ref": "1e-06",
+            "units": "model_units",
+            "role": "model_parameter",
+            "basis": "DESIGN_DEFAULT",
+            "data_manifest_and_rows": [],
+            "estimator_or_prior_version": "MODEL_LIBRARY_v3",
+            "uncertainty_method_or_absence": "REFERENCE_CLASS_SENSITIVITY",
+            "rationale": "Versioned predeclared recipe convention/prior",
+            "alternatives_refs": []
+          },
+          {
+            "parameter_id": "centers",
+            "scope_model_hash": "11587728e6600b7fd983b7272c14aea366f6c65a3c8abf0ce79b88043ed40009",
+            "value_or_distribution_ref": [
+              "2.6",
+              "2.5",
+              "3.2",
+              "3.0",
+              "3.1"
+            ],
+            "units": "model_units",
+            "role": "model_parameter",
+            "basis": "ESTIMATED",
+            "data_manifest_and_rows": [
+              "6834781a970b0af628921b21ef5480da84bb7dfc0dfa8272aca4a6c773875998",
+              "0",
+              "1",
+              "2",
+              "3",
+              "4"
+            ],
+            "estimator_or_prior_version": "E_v1",
+            "fit_origin": "2026-11-04T17:21:39.861101+00:00",
+            "uncertainty_method_or_absence": "REFERENCE_CLASS_SENSITIVITY",
+            "rationale": "Computed by the named estimator from admitted eligible scientific rows",
+            "alternatives_refs": []
+          },
+          {
+            "parameter_id": "weights",
+            "scope_model_hash": "11587728e6600b7fd983b7272c14aea366f6c65a3c8abf0ce79b88043ed40009",
+            "value_or_distribution_ref": [
+              "0.2",
+              "0.2",
+              "0.2",
+              "0.2",
+              "0.2"
+            ],
+            "units": "model_units",
+            "role": "model_parameter",
+            "basis": "DESIGN_DEFAULT",
+            "data_manifest_and_rows": [],
+            "estimator_or_prior_version": "MODEL_LIBRARY_v3",
+            "uncertainty_method_or_absence": "REFERENCE_CLASS_SENSITIVITY",
+            "rationale": "Versioned predeclared recipe convention/prior",
+            "alternatives_refs": []
+          },
+          {
+            "parameter_id": "support",
+            "scope_model_hash": "11587728e6600b7fd983b7272c14aea366f6c65a3c8abf0ce79b88043ed40009",
+            "value_or_distribution_ref": [
+              0,
+              null
+            ],
+            "units": "model_units",
+            "role": "model_parameter",
+            "basis": "DESIGN_DEFAULT",
+            "data_manifest_and_rows": [],
+            "estimator_or_prior_version": "MODEL_LIBRARY_v3",
+            "uncertainty_method_or_absence": "REFERENCE_CLASS_SENSITIVITY",
+            "rationale": "Versioned predeclared recipe convention/prior",
+            "alternatives_refs": []
+          },
+          {
+            "parameter_id": "support_conditioning",
+            "scope_model_hash": "11587728e6600b7fd983b7272c14aea366f6c65a3c8abf0ce79b88043ed40009",
+            "value_or_distribution_ref": "WHOLE_MIXTURE",
+            "units": "model_units",
+            "role": "model_parameter",
+            "basis": "DESIGN_DEFAULT",
+            "data_manifest_and_rows": [],
+            "estimator_or_prior_version": "MODEL_LIBRARY_v3",
+            "uncertainty_method_or_absence": "REFERENCE_CLASS_SENSITIVITY",
+            "rationale": "Versioned predeclared recipe convention/prior",
+            "alternatives_refs": []
+          }
+        ],
+        "diagnostics": {
+          "raw_n": 5,
+          "usable_n": 5,
+          "effective_n": 5,
+          "removed_support_mass": "1.2326458276312735e-07",
+          "support_review_required": false,
+          "degenerate_history": false,
+          "window_excluded_row_ids": [],
+          "eligibility": {
+            "eligible": true,
+            "central_eligible": true,
+            "reasons": [],
+            "evidence_class": "CURRENT_VINTAGE_PROXY",
+            "raw_n": 5,
+            "prior_sensitive": true
+          },
+          "card_hash": "11587728e6600b7fd983b7272c14aea366f6c65a3c8abf0ce79b88043ed40009",
+          "manifest_hash": "6834781a970b0af628921b21ef5480da84bb7dfc0dfa8272aca4a6c773875998",
+          "fit_is_not_evaluation": true
+        },
+        "evidence_class": "CURRENT_VINTAGE_PROXY",
+        "fit_hash": "cdb2e380125932947d48f31bfdea2578089b3d4e403d92b391c8903fd455ffe5",
+        "card": {
+          "model_id": "Q10_baseline_v1",
+          "family": "F2",
+          "engine": "E",
+          "target_hash": "d0f3315a5b7ac138e30509398fbaf45852345d004fa6a235d43c573bb10b1b76",
+          "frequency": "quarterly",
+          "baseline_definition": "FROZEN_EXACT_ADAPTER",
+          "response_definition": "SIGNED_EXACT_HORIZON_CHANGE",
+          "reporting_quantum": "0.1",
+          "physical_support": [
+            0,
+            null
+          ],
+          "features": [],
+          "setting": {},
+          "primary_loss": "LOG_DENSITY",
+          "baseline": true,
+          "evidence_class": "CURRENT_VINTAGE_PROXY",
+          "uncertainty_channels": [],
+          "version": "model_card_v1"
+        }
+      },
+      "sensitivity_cases": {
+        "stresses/Q10_ratio_seasonality": {
+          "law": {
+            "kind": "reported_v1",
+            "latent": {
+              "kind": "student_mixture_v1",
+              "locations": [
+                "2.2956521739130435",
+                "2.2",
+                "2.375757575757576",
+                "2.5333333333333337",
+                "2.56"
+              ],
+              "scales": [
+                "0.05840545454545459",
+                "0.05840545454545459",
+                "0.05840545454545459",
+                "0.05840545454545459",
+                "0.05840545454545459"
+              ],
+              "dfs": [
+                "5.0",
+                "5.0",
+                "5.0",
+                "5.0",
+                "5.0"
+              ],
+              "weights": [
+                "0.2",
+                "0.2",
+                "0.2",
+                "0.2",
+                "0.2"
+              ],
+              "support": [
+                "0.0",
+                null
+              ],
+              "support_mode": "CONDITION",
+              "transform": "IDENTITY",
+              "recipe": {}
+            },
+            "quantum": "0.1",
+            "reporting_kind": "ROUND",
+            "tie_rule": "HALF_UP",
+            "negative_value_rule": "SYMMETRIC"
+          },
+          "payoff": {
+            "reference_stake": 1000,
+            "bullseye_tolerance": "0.29",
+            "partial_tolerance": "0.5",
+            "bullseye_payout_at_reference_stake": 2500,
+            "partial_payout_at_reference_stake": 1750,
+            "miss_payout_at_reference_stake": 0,
+            "scaling_confirmed": true,
+            "scaling_rule": "proportional",
+            "scaling_confirmation_source": "CONDITIONAL planning: observed historical gross proportional case, not universal Round5 evidence",
+            "payout_semantics": "gross",
+            "semantics_confirmation_source": "CONDITIONAL historical-case planning only"
+          },
+          "answer": "2.9",
+          "probabilities": {
+            "bullseye": "0.029354421229119618",
+            "partial_only": "0.543241436185694782",
+            "miss": "0.4274041425851856",
+            "void": "0"
+          },
+          "model_spec": {
+            "engine": "E",
+            "family": "F2",
+            "frequency": "quarterly",
+            "model_id": "Q10_baseline_v1",
+            "inputs": {
+              "responses": [
+                "2.2956521739130435",
+                "2.2",
+                "2.375757575757576",
+                "2.5333333333333337",
+                "2.56"
+              ],
+              "baseline": "0",
+              "reporting_quantum": "0.1",
+              "support": [
+                0,
+                null
+              ]
+            },
+            "metadata": {
+              "exact_definition": true,
+              "same_perimeter": true,
+              "matched_horizon": true,
+              "same_categories": true,
+              "same_denominator": true,
+              "matched_resolution": true,
+              "matched_calendar": true,
+              "same_universe": true,
+              "same_reporting_stage": true,
+              "same_definition": true,
+              "matched_forecaster": true,
+              "matched_vintage": true
+            },
+            "evidence_class": "CURRENT_VINTAGE_PROXY"
+          },
+          "parameter_basis": []
+        },
+        "stresses/Q10_same_quarter_level": {
+          "law": {
+            "kind": "reported_v1",
+            "latent": {
+              "kind": "student_mixture_v1",
+              "locations": [
+                "3.3",
+                "3.3",
+                "4.9",
+                "3.8",
+                "4.0"
+              ],
+              "scales": [
+                "0.185325",
+                "0.185325",
+                "0.185325",
+                "0.185325",
+                "0.185325"
+              ],
+              "dfs": [
+                "5.0",
+                "5.0",
+                "5.0",
+                "5.0",
+                "5.0"
+              ],
+              "weights": [
+                "0.2",
+                "0.2",
+                "0.2",
+                "0.2",
+                "0.2"
+              ],
+              "support": [
+                "0.0",
+                null
+              ],
+              "support_mode": "CONDITION",
+              "transform": "IDENTITY",
+              "recipe": {}
+            },
+            "quantum": "0.1",
+            "reporting_kind": "ROUND",
+            "tie_rule": "HALF_UP",
+            "negative_value_rule": "SYMMETRIC"
+          },
+          "payoff": {
+            "reference_stake": 1000,
+            "bullseye_tolerance": "0.29",
+            "partial_tolerance": "0.5",
+            "bullseye_payout_at_reference_stake": 2500,
+            "partial_payout_at_reference_stake": 1750,
+            "miss_payout_at_reference_stake": 0,
+            "scaling_confirmed": true,
+            "scaling_rule": "proportional",
+            "scaling_confirmation_source": "CONDITIONAL planning: observed historical gross proportional case, not universal Round5 evidence",
+            "payout_semantics": "gross",
+            "semantics_confirmation_source": "CONDITIONAL historical-case planning only"
+          },
+          "answer": "2.9",
+          "probabilities": {
+            "bullseye": "0.08967085635125795",
+            "partial_only": "0.23342693937347805",
+            "miss": "0.676902204275264",
+            "void": "0"
+          },
+          "model_spec": {
+            "engine": "E",
+            "family": "F2",
+            "frequency": "quarterly",
+            "model_id": "Q10_baseline_v1",
+            "inputs": {
+              "responses": [
+                "3.3",
+                "3.3",
+                "4.9",
+                "3.8",
+                "4.0"
+              ],
+              "baseline": "0",
+              "reporting_quantum": "0.1",
+              "support": [
+                0,
+                null
+              ]
+            },
+            "metadata": {
+              "exact_definition": true,
+              "same_perimeter": true,
+              "matched_horizon": true,
+              "same_categories": true,
+              "same_denominator": true,
+              "matched_resolution": true,
+              "matched_calendar": true,
+              "same_universe": true,
+              "same_reporting_stage": true,
+              "same_definition": true,
+              "matched_forecaster": true,
+              "matched_vintage": true
+            },
+            "evidence_class": "CURRENT_VINTAGE_PROXY"
+          },
+          "parameter_basis": []
+        }
+      }
+    },
+    "nov04_2026_v2": {
+      "format": "registered_law",
+      "law": {
+        "kind": "reported_v1",
+        "latent": {
+          "kind": "student_mixture_v1",
+          "locations": [
+            "2.6",
+            "2.5",
+            "3.2",
+            "3.0",
+            "3.1"
+          ],
+          "scales": [
+            "0.07413000000000006",
+            "0.07413000000000006",
+            "0.07413000000000006",
+            "0.07413000000000006",
+            "0.07413000000000006"
+          ],
+          "dfs": [
+            "5.0",
+            "5.0",
+            "5.0",
+            "5.0",
+            "5.0"
+          ],
+          "weights": [
+            "0.2",
+            "0.2",
+            "0.2",
+            "0.2",
+            "0.2"
+          ],
+          "support": [
+            "0.0",
+            null
+          ],
+          "support_mode": "CONDITION",
+          "transform": "IDENTITY",
+          "recipe": {}
+        },
+        "quantum": "0.1",
+        "reporting_kind": "ROUND",
+        "tie_rule": "HALF_UP",
+        "negative_value_rule": "SYMMETRIC"
+      },
+      "payoff": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "0.29",
+        "partial_tolerance": "0.5",
+        "bullseye_payout_at_reference_stake": 2500,
+        "partial_payout_at_reference_stake": 1750,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": true,
+        "scaling_rule": "proportional",
+        "scaling_confirmation_source": "CONDITIONAL planning: observed historical gross proportional case, not universal Round5 evidence",
+        "payout_semantics": "gross",
+        "semantics_confirmation_source": "CONDITIONAL historical-case planning only"
+      },
+      "answers": [
+        "0.1",
+        "0.2",
+        "0.3",
+        "0.4",
+        "0.5",
+        "0.6",
+        "0.7",
+        "0.8",
+        "0.9",
+        "1.0",
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4",
+        "1.5",
+        "1.6",
+        "1.7",
+        "1.8",
+        "1.9",
+        "2.0",
+        "2.1",
+        "2.2",
+        "2.3",
+        "2.4",
+        "2.5",
+        "2.6",
+        "2.7",
+        "2.8",
+        "2.9",
+        "3.0",
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "3.5",
+        "3.6",
+        "3.7",
+        "3.8",
+        "3.9",
+        "4.0",
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4",
+        "4.5",
+        "4.6",
+        "4.7",
+        "4.8",
+        "4.9",
+        "5.0",
+        "5.1",
+        "5.2",
+        "5.3",
+        "5.4",
+        "5.5",
+        "5.6",
+        "5.7",
+        "5.8",
+        "5.9",
+        "6.0",
+        "6.1",
+        "6.2",
+        "6.3",
+        "6.4",
+        "6.5",
+        "6.6",
+        "6.7",
+        "6.8",
+        "6.9",
+        "7.0",
+        "7.1",
+        "7.2",
+        "7.3",
+        "7.4",
+        "7.5",
+        "7.6",
+        "7.7",
+        "7.8",
+        "7.9",
+        "8.0"
+      ],
+      "answer_domain": {
+        "minimum": "0.1",
+        "maximum": "8",
+        "quantum": "0.1"
+      },
+      "decimal_places": 1,
+      "dataset": {
+        "rows": [
+          {
+            "row_id": "0",
+            "value": "1.0",
+            "observed_at": "2021-09-30T00:00:00Z",
+            "availability_status": "UNKNOWN_HISTORICAL",
+            "vintage_evidence": "CURRENT_VINTAGE_PROXY",
+            "source_match_status": "PROXY_CURRENT_VINTAGE",
+            "source_ref": "sources/sony/web_primary_responses.json"
+          },
+          {
+            "row_id": "1",
+            "value": "0.9",
+            "observed_at": "2022-09-30T00:00:00Z",
+            "availability_status": "UNKNOWN_HISTORICAL",
+            "vintage_evidence": "CURRENT_VINTAGE_PROXY",
+            "source_match_status": "PROXY_CURRENT_VINTAGE",
+            "source_ref": "sources/sony/web_primary_responses.json"
+          },
+          {
+            "row_id": "2",
+            "value": "1.6",
+            "observed_at": "2023-09-30T00:00:00Z",
+            "availability_status": "UNKNOWN_HISTORICAL",
+            "vintage_evidence": "CURRENT_VINTAGE_PROXY",
+            "source_match_status": "PROXY_CURRENT_VINTAGE",
+            "source_ref": "sources/sony/web_primary_responses.json"
+          },
+          {
+            "row_id": "3",
+            "value": "1.4",
+            "observed_at": "2024-09-30T00:00:00Z",
+            "availability_status": "UNKNOWN_HISTORICAL",
+            "vintage_evidence": "CURRENT_VINTAGE_PROXY",
+            "source_match_status": "PROXY_CURRENT_VINTAGE",
+            "source_ref": "sources/sony/web_primary_responses.json"
+          },
+          {
+            "row_id": "4",
+            "value": "1.5",
+            "observed_at": "2025-09-30T00:00:00Z",
+            "availability_status": "UNKNOWN_HISTORICAL",
+            "vintage_evidence": "CURRENT_VINTAGE_PROXY",
+            "source_match_status": "PROXY_CURRENT_VINTAGE",
+            "source_ref": "sources/sony/web_primary_responses.json"
+          }
+        ]
+      },
+      "model_spec": {
+        "engine": "E",
+        "family": "F2",
+        "frequency": "quarterly",
+        "model_id": "Q10_baseline_v1",
+        "inputs": {
+          "responses": [
+            "1.0",
+            "0.9",
+            "1.6",
+            "1.4",
+            "1.5"
+          ],
+          "baseline": "1.6",
+          "reporting_quantum": "0.1",
+          "support": [
+            0,
+            null
+          ]
+        },
+        "metadata": {
+          "exact_definition": true,
+          "same_perimeter": true,
+          "matched_horizon": true,
+          "same_categories": true,
+          "same_denominator": true,
+          "matched_resolution": true,
+          "matched_calendar": true,
+          "same_universe": true,
+          "same_reporting_stage": true,
+          "same_definition": true,
+          "matched_forecaster": true,
+          "matched_vintage": false
+        },
+        "evidence_class": "CURRENT_VINTAGE_PROXY"
+      },
+      "parameter_basis": [],
+      "limitations": [
+        "Native independent scientific reviewer tool isolation unavailable; source research and deterministic recipes continue.",
+        "Gross/proportional payout, cash forfeiture and inclusive absolute bands require explicit conditional planning.",
+        "Five Q2-minus-Q1 seasonal changes; corrected current-vintage FY25Q2=4.0 versus first3.9. Additive seasonal model is sparse provisional, not calibrated. Multiplicative seasonality and same-quarter-level alternatives retained.",
+        "HALF_UP is a conditional reporting convention, not newly verified publisher tie policy. Latent continuous laws have zero exact tie mass, so HALF_UP/HALF_EVEN/HALF_DOWN induce the identical reported law. Truncation is a separate structural stress. Reporting-rule VERIFIED inside this planning branch means the convention is fixed for the conditional calculation; original intake remains unconfirmed."
+      ],
+      "answer": "2.9",
+      "data_cutoff": "2026-11-04T17:21:39.861101+00:00",
+      "publication": {
+        "void_probability": null,
+        "valid_resolution_probability": null,
+        "conditional_case": "GIVEN_VALID_RESOLUTION"
+      },
+      "fit": {
+        "law": {
+          "kind": "reported_v1",
+          "latent": {
+            "kind": "student_mixture_v1",
+            "locations": [
+              "2.6",
+              "2.5",
+              "3.2",
+              "3.0",
+              "3.1"
+            ],
+            "scales": [
+              "0.07413000000000006",
+              "0.07413000000000006",
+              "0.07413000000000006",
+              "0.07413000000000006",
+              "0.07413000000000006"
+            ],
+            "dfs": [
+              "5.0",
+              "5.0",
+              "5.0",
+              "5.0",
+              "5.0"
+            ],
+            "weights": [
+              "0.2",
+              "0.2",
+              "0.2",
+              "0.2",
+              "0.2"
+            ],
+            "support": [
+              "0.0",
+              null
+            ],
+            "support_mode": "CONDITION",
+            "transform": "IDENTITY",
+            "recipe": {}
+          },
+          "quantum": "0.1",
+          "reporting_kind": "ROUND",
+          "tie_rule": "HALF_UP",
+          "negative_value_rule": "SYMMETRIC"
+        },
+        "recipe": {
+          "type": "registered_recipe",
+          "engine": "E",
+          "version": 1,
+          "inputs": {
+            "responses": [
+              "1.0",
+              "0.9",
+              "1.6",
+              "1.4",
+              "1.5"
+            ],
+            "reporting_quantum": "0.1",
+            "inner_origins": 0,
+            "baseline": "1.6",
+            "support": [
+              0,
+              null
+            ]
+          }
+        },
+        "parameters": {
+          "baseline": "1.6",
+          "s_ref": "0.29652000000000023",
+          "bandwidth_factor": "0.25",
+          "bandwidth": "0.07413000000000006",
+          "gamma": 0,
+          "window": 5,
+          "df": 5,
+          "s_floor": "1e-06",
+          "centers": [
+            "2.6",
+            "2.5",
+            "3.2",
+            "3.0",
+            "3.1"
+          ],
+          "weights": [
+            "0.2",
+            "0.2",
+            "0.2",
+            "0.2",
+            "0.2"
+          ],
+          "support": [
+            0,
+            null
+          ],
+          "support_conditioning": "WHOLE_MIXTURE"
+        },
+        "parameter_basis": [
+          {
+            "parameter_id": "baseline",
+            "scope_model_hash": "11587728e6600b7fd983b7272c14aea366f6c65a3c8abf0ce79b88043ed40009",
+            "value_or_distribution_ref": "1.6",
+            "units": "model_units",
+            "role": "model_parameter",
+            "basis": "JUDGMENT",
+            "data_manifest_and_rows": [],
+            "uncertainty_method_or_absence": "REFERENCE_CLASS_SENSITIVITY",
+            "rationale": "Current scientific anchor supplied in input; no historical estimator or calibrated value claimed",
+            "alternatives_refs": []
+          },
+          {
+            "parameter_id": "s_ref",
+            "scope_model_hash": "11587728e6600b7fd983b7272c14aea366f6c65a3c8abf0ce79b88043ed40009",
+            "value_or_distribution_ref": "0.29652000000000023",
+            "units": "model_units",
+            "role": "model_parameter",
+            "basis": "ESTIMATED",
+            "data_manifest_and_rows": [
+              "6834781a970b0af628921b21ef5480da84bb7dfc0dfa8272aca4a6c773875998",
+              "0",
+              "1",
+              "2",
+              "3",
+              "4"
+            ],
+            "estimator_or_prior_version": "E_v1",
+            "fit_origin": "2026-11-04T17:21:39.861101+00:00",
+            "uncertainty_method_or_absence": "REFERENCE_CLASS_SENSITIVITY",
+            "rationale": "Computed by the named estimator from admitted eligible scientific rows",
+            "alternatives_refs": []
+          },
+          {
+            "parameter_id": "bandwidth_factor",
+            "scope_model_hash": "11587728e6600b7fd983b7272c14aea366f6c65a3c8abf0ce79b88043ed40009",
+            "value_or_distribution_ref": "0.25",
+            "units": "model_units",
+            "role": "model_parameter",
+            "basis": "DESIGN_DEFAULT",
+            "data_manifest_and_rows": [],
+            "estimator_or_prior_version": "MODEL_LIBRARY_v3",
+            "uncertainty_method_or_absence": "REFERENCE_CLASS_SENSITIVITY",
+            "rationale": "Versioned predeclared recipe convention/prior",
+            "alternatives_refs": []
+          },
+          {
+            "parameter_id": "bandwidth",
+            "scope_model_hash": "11587728e6600b7fd983b7272c14aea366f6c65a3c8abf0ce79b88043ed40009",
+            "value_or_distribution_ref": "0.07413000000000006",
+            "units": "model_units",
+            "role": "model_parameter",
+            "basis": "ESTIMATED",
+            "data_manifest_and_rows": [
+              "6834781a970b0af628921b21ef5480da84bb7dfc0dfa8272aca4a6c773875998",
+              "0",
+              "1",
+              "2",
+              "3",
+              "4"
+            ],
+            "estimator_or_prior_version": "E_v1",
+            "fit_origin": "2026-11-04T17:21:39.861101+00:00",
+            "uncertainty_method_or_absence": "REFERENCE_CLASS_SENSITIVITY",
+            "rationale": "Computed by the named estimator from admitted eligible scientific rows",
+            "alternatives_refs": []
+          },
+          {
+            "parameter_id": "gamma",
+            "scope_model_hash": "11587728e6600b7fd983b7272c14aea366f6c65a3c8abf0ce79b88043ed40009",
+            "value_or_distribution_ref": 0,
+            "units": "model_units",
+            "role": "model_parameter",
+            "basis": "DESIGN_DEFAULT",
+            "data_manifest_and_rows": [],
+            "estimator_or_prior_version": "MODEL_LIBRARY_v3",
+            "uncertainty_method_or_absence": "REFERENCE_CLASS_SENSITIVITY",
+            "rationale": "Versioned predeclared recipe convention/prior",
+            "alternatives_refs": []
+          },
+          {
+            "parameter_id": "window",
+            "scope_model_hash": "11587728e6600b7fd983b7272c14aea366f6c65a3c8abf0ce79b88043ed40009",
+            "value_or_distribution_ref": 5,
+            "units": "model_units",
+            "role": "model_parameter",
+            "basis": "DESIGN_DEFAULT",
+            "data_manifest_and_rows": [],
+            "estimator_or_prior_version": "MODEL_LIBRARY_v3",
+            "uncertainty_method_or_absence": "REFERENCE_CLASS_SENSITIVITY",
+            "rationale": "Versioned predeclared recipe convention/prior",
+            "alternatives_refs": []
+          },
+          {
+            "parameter_id": "df",
+            "scope_model_hash": "11587728e6600b7fd983b7272c14aea366f6c65a3c8abf0ce79b88043ed40009",
+            "value_or_distribution_ref": 5,
+            "units": "model_units",
+            "role": "model_parameter",
+            "basis": "DESIGN_DEFAULT",
+            "data_manifest_and_rows": [],
+            "estimator_or_prior_version": "MODEL_LIBRARY_v3",
+            "uncertainty_method_or_absence": "REFERENCE_CLASS_SENSITIVITY",
+            "rationale": "Versioned predeclared recipe convention/prior",
+            "alternatives_refs": []
+          },
+          {
+            "parameter_id": "s_floor",
+            "scope_model_hash": "11587728e6600b7fd983b7272c14aea366f6c65a3c8abf0ce79b88043ed40009",
+            "value_or_distribution_ref": "1e-06",
+            "units": "model_units",
+            "role": "model_parameter",
+            "basis": "DESIGN_DEFAULT",
+            "data_manifest_and_rows": [],
+            "estimator_or_prior_version": "MODEL_LIBRARY_v3",
+            "uncertainty_method_or_absence": "REFERENCE_CLASS_SENSITIVITY",
+            "rationale": "Versioned predeclared recipe convention/prior",
+            "alternatives_refs": []
+          },
+          {
+            "parameter_id": "centers",
+            "scope_model_hash": "11587728e6600b7fd983b7272c14aea366f6c65a3c8abf0ce79b88043ed40009",
+            "value_or_distribution_ref": [
+              "2.6",
+              "2.5",
+              "3.2",
+              "3.0",
+              "3.1"
+            ],
+            "units": "model_units",
+            "role": "model_parameter",
+            "basis": "ESTIMATED",
+            "data_manifest_and_rows": [
+              "6834781a970b0af628921b21ef5480da84bb7dfc0dfa8272aca4a6c773875998",
+              "0",
+              "1",
+              "2",
+              "3",
+              "4"
+            ],
+            "estimator_or_prior_version": "E_v1",
+            "fit_origin": "2026-11-04T17:21:39.861101+00:00",
+            "uncertainty_method_or_absence": "REFERENCE_CLASS_SENSITIVITY",
+            "rationale": "Computed by the named estimator from admitted eligible scientific rows",
+            "alternatives_refs": []
+          },
+          {
+            "parameter_id": "weights",
+            "scope_model_hash": "11587728e6600b7fd983b7272c14aea366f6c65a3c8abf0ce79b88043ed40009",
+            "value_or_distribution_ref": [
+              "0.2",
+              "0.2",
+              "0.2",
+              "0.2",
+              "0.2"
+            ],
+            "units": "model_units",
+            "role": "model_parameter",
+            "basis": "DESIGN_DEFAULT",
+            "data_manifest_and_rows": [],
+            "estimator_or_prior_version": "MODEL_LIBRARY_v3",
+            "uncertainty_method_or_absence": "REFERENCE_CLASS_SENSITIVITY",
+            "rationale": "Versioned predeclared recipe convention/prior",
+            "alternatives_refs": []
+          },
+          {
+            "parameter_id": "support",
+            "scope_model_hash": "11587728e6600b7fd983b7272c14aea366f6c65a3c8abf0ce79b88043ed40009",
+            "value_or_distribution_ref": [
+              0,
+              null
+            ],
+            "units": "model_units",
+            "role": "model_parameter",
+            "basis": "DESIGN_DEFAULT",
+            "data_manifest_and_rows": [],
+            "estimator_or_prior_version": "MODEL_LIBRARY_v3",
+            "uncertainty_method_or_absence": "REFERENCE_CLASS_SENSITIVITY",
+            "rationale": "Versioned predeclared recipe convention/prior",
+            "alternatives_refs": []
+          },
+          {
+            "parameter_id": "support_conditioning",
+            "scope_model_hash": "11587728e6600b7fd983b7272c14aea366f6c65a3c8abf0ce79b88043ed40009",
+            "value_or_distribution_ref": "WHOLE_MIXTURE",
+            "units": "model_units",
+            "role": "model_parameter",
+            "basis": "DESIGN_DEFAULT",
+            "data_manifest_and_rows": [],
+            "estimator_or_prior_version": "MODEL_LIBRARY_v3",
+            "uncertainty_method_or_absence": "REFERENCE_CLASS_SENSITIVITY",
+            "rationale": "Versioned predeclared recipe convention/prior",
+            "alternatives_refs": []
+          }
+        ],
+        "diagnostics": {
+          "raw_n": 5,
+          "usable_n": 5,
+          "effective_n": 5,
+          "removed_support_mass": "1.2326458276312735e-07",
+          "support_review_required": false,
+          "degenerate_history": false,
+          "window_excluded_row_ids": [],
+          "eligibility": {
+            "eligible": true,
+            "central_eligible": true,
+            "reasons": [],
+            "evidence_class": "CURRENT_VINTAGE_PROXY",
+            "raw_n": 5,
+            "prior_sensitive": true
+          },
+          "card_hash": "11587728e6600b7fd983b7272c14aea366f6c65a3c8abf0ce79b88043ed40009",
+          "manifest_hash": "6834781a970b0af628921b21ef5480da84bb7dfc0dfa8272aca4a6c773875998",
+          "fit_is_not_evaluation": true
+        },
+        "evidence_class": "CURRENT_VINTAGE_PROXY",
+        "fit_hash": "cdb2e380125932947d48f31bfdea2578089b3d4e403d92b391c8903fd455ffe5",
+        "card": {
+          "model_id": "Q10_baseline_v1",
+          "family": "F2",
+          "engine": "E",
+          "target_hash": "d0f3315a5b7ac138e30509398fbaf45852345d004fa6a235d43c573bb10b1b76",
+          "frequency": "quarterly",
+          "baseline_definition": "FROZEN_EXACT_ADAPTER",
+          "response_definition": "SIGNED_EXACT_HORIZON_CHANGE",
+          "reporting_quantum": "0.1",
+          "physical_support": [
+            0,
+            null
+          ],
+          "features": [],
+          "setting": {},
+          "primary_loss": "LOG_DENSITY",
+          "baseline": true,
+          "evidence_class": "CURRENT_VINTAGE_PROXY",
+          "uncertainty_channels": [],
+          "version": "model_card_v1"
+        }
+      },
+      "sensitivity_cases": {
+        "stresses/Q10_ratio_seasonality": {
+          "law": {
+            "kind": "reported_v1",
+            "latent": {
+              "kind": "student_mixture_v1",
+              "locations": [
+                "2.2956521739130435",
+                "2.2",
+                "2.375757575757576",
+                "2.5333333333333337",
+                "2.56"
+              ],
+              "scales": [
+                "0.05840545454545459",
+                "0.05840545454545459",
+                "0.05840545454545459",
+                "0.05840545454545459",
+                "0.05840545454545459"
+              ],
+              "dfs": [
+                "5.0",
+                "5.0",
+                "5.0",
+                "5.0",
+                "5.0"
+              ],
+              "weights": [
+                "0.2",
+                "0.2",
+                "0.2",
+                "0.2",
+                "0.2"
+              ],
+              "support": [
+                "0.0",
+                null
+              ],
+              "support_mode": "CONDITION",
+              "transform": "IDENTITY",
+              "recipe": {}
+            },
+            "quantum": "0.1",
+            "reporting_kind": "ROUND",
+            "tie_rule": "HALF_UP",
+            "negative_value_rule": "SYMMETRIC"
+          },
+          "payoff": {
+            "reference_stake": 1000,
+            "bullseye_tolerance": "0.29",
+            "partial_tolerance": "0.5",
+            "bullseye_payout_at_reference_stake": 2500,
+            "partial_payout_at_reference_stake": 1750,
+            "miss_payout_at_reference_stake": 0,
+            "scaling_confirmed": true,
+            "scaling_rule": "proportional",
+            "scaling_confirmation_source": "CONDITIONAL planning: observed historical gross proportional case, not universal Round5 evidence",
+            "payout_semantics": "gross",
+            "semantics_confirmation_source": "CONDITIONAL historical-case planning only"
+          },
+          "answer": "2.9",
+          "probabilities": {
+            "bullseye": "0.029354421229119618",
+            "partial_only": "0.543241436185694782",
+            "miss": "0.4274041425851856",
+            "void": "0"
+          },
+          "model_spec": {
+            "engine": "E",
+            "family": "F2",
+            "frequency": "quarterly",
+            "model_id": "Q10_baseline_v1",
+            "inputs": {
+              "responses": [
+                "2.2956521739130435",
+                "2.2",
+                "2.375757575757576",
+                "2.5333333333333337",
+                "2.56"
+              ],
+              "baseline": "0",
+              "reporting_quantum": "0.1",
+              "support": [
+                0,
+                null
+              ]
+            },
+            "metadata": {
+              "exact_definition": true,
+              "same_perimeter": true,
+              "matched_horizon": true,
+              "same_categories": true,
+              "same_denominator": true,
+              "matched_resolution": true,
+              "matched_calendar": true,
+              "same_universe": true,
+              "same_reporting_stage": true,
+              "same_definition": true,
+              "matched_forecaster": true,
+              "matched_vintage": false
+            },
+            "evidence_class": "CURRENT_VINTAGE_PROXY"
+          },
+          "parameter_basis": []
+        },
+        "stresses/Q10_reporting_truncate": {
+          "law": {
+            "kind": "reported_v1",
+            "latent": {
+              "kind": "student_mixture_v1",
+              "locations": [
+                "2.6",
+                "2.5",
+                "3.2",
+                "3.0",
+                "3.1"
+              ],
+              "scales": [
+                "0.07413000000000006",
+                "0.07413000000000006",
+                "0.07413000000000006",
+                "0.07413000000000006",
+                "0.07413000000000006"
+              ],
+              "dfs": [
+                "5.0",
+                "5.0",
+                "5.0",
+                "5.0",
+                "5.0"
+              ],
+              "weights": [
+                "0.2",
+                "0.2",
+                "0.2",
+                "0.2",
+                "0.2"
+              ],
+              "support": [
+                "0.0",
+                null
+              ],
+              "support_mode": "CONDITION",
+              "transform": "IDENTITY",
+              "recipe": {}
+            },
+            "quantum": "0.1",
+            "reporting_kind": "TRUNCATE",
+            "tie_rule": "HALF_UP",
+            "negative_value_rule": "SYMMETRIC"
+          },
+          "payoff": {
+            "reference_stake": 1000,
+            "bullseye_tolerance": "0.29",
+            "partial_tolerance": "0.5",
+            "bullseye_payout_at_reference_stake": 2500,
+            "partial_payout_at_reference_stake": 1750,
+            "miss_payout_at_reference_stake": 0,
+            "scaling_confirmed": true,
+            "scaling_rule": "proportional",
+            "scaling_confirmation_source": "CONDITIONAL planning: observed historical gross proportional case, not universal Round5 evidence",
+            "payout_semantics": "gross",
+            "semantics_confirmation_source": "CONDITIONAL historical-case planning only"
+          },
+          "answer": "2.9",
+          "probabilities": {
+            "bullseye": "0.49854151106611305",
+            "partial_only": "0.47216733334159215",
+            "miss": "0.0292911555922948",
+            "void": "0"
+          },
+          "model_spec": {
+            "engine": "E",
+            "family": "F2",
+            "frequency": "quarterly",
+            "model_id": "Q10_baseline_v1",
+            "inputs": {
+              "responses": [
+                "1.0",
+                "0.9",
+                "1.6",
+                "1.4",
+                "1.5"
+              ],
+              "baseline": "1.6",
+              "reporting_quantum": "0.1",
+              "support": [
+                0,
+                null
+              ]
+            },
+            "metadata": {
+              "exact_definition": true,
+              "same_perimeter": true,
+              "matched_horizon": true,
+              "same_categories": true,
+              "same_denominator": true,
+              "matched_resolution": true,
+              "matched_calendar": true,
+              "same_universe": true,
+              "same_reporting_stage": true,
+              "same_definition": true,
+              "matched_forecaster": true,
+              "matched_vintage": false
+            },
+            "evidence_class": "CURRENT_VINTAGE_PROXY"
+          },
+          "parameter_basis": []
+        },
+        "stresses/Q10_same_quarter_level": {
+          "law": {
+            "kind": "reported_v1",
+            "latent": {
+              "kind": "student_mixture_v1",
+              "locations": [
+                "3.3",
+                "3.3",
+                "4.9",
+                "3.8",
+                "4.0"
+              ],
+              "scales": [
+                "0.185325",
+                "0.185325",
+                "0.185325",
+                "0.185325",
+                "0.185325"
+              ],
+              "dfs": [
+                "5.0",
+                "5.0",
+                "5.0",
+                "5.0",
+                "5.0"
+              ],
+              "weights": [
+                "0.2",
+                "0.2",
+                "0.2",
+                "0.2",
+                "0.2"
+              ],
+              "support": [
+                "0.0",
+                null
+              ],
+              "support_mode": "CONDITION",
+              "transform": "IDENTITY",
+              "recipe": {}
+            },
+            "quantum": "0.1",
+            "reporting_kind": "ROUND",
+            "tie_rule": "HALF_UP",
+            "negative_value_rule": "SYMMETRIC"
+          },
+          "payoff": {
+            "reference_stake": 1000,
+            "bullseye_tolerance": "0.29",
+            "partial_tolerance": "0.5",
+            "bullseye_payout_at_reference_stake": 2500,
+            "partial_payout_at_reference_stake": 1750,
+            "miss_payout_at_reference_stake": 0,
+            "scaling_confirmed": true,
+            "scaling_rule": "proportional",
+            "scaling_confirmation_source": "CONDITIONAL planning: observed historical gross proportional case, not universal Round5 evidence",
+            "payout_semantics": "gross",
+            "semantics_confirmation_source": "CONDITIONAL historical-case planning only"
+          },
+          "answer": "2.9",
+          "probabilities": {
+            "bullseye": "0.08967085635125795",
+            "partial_only": "0.23342693937347805",
+            "miss": "0.676902204275264",
+            "void": "0"
+          },
+          "model_spec": {
+            "engine": "E",
+            "family": "F2",
+            "frequency": "quarterly",
+            "model_id": "Q10_baseline_v1",
+            "inputs": {
+              "responses": [
+                "3.3",
+                "3.3",
+                "4.9",
+                "3.8",
+                "4.0"
+              ],
+              "baseline": "0",
+              "reporting_quantum": "0.1",
+              "support": [
+                0,
+                null
+              ]
+            },
+            "metadata": {
+              "exact_definition": true,
+              "same_perimeter": true,
+              "matched_horizon": true,
+              "same_categories": true,
+              "same_denominator": true,
+              "matched_resolution": true,
+              "matched_calendar": true,
+              "same_universe": true,
+              "same_reporting_stage": true,
+              "same_definition": true,
+              "matched_forecaster": true,
+              "matched_vintage": false
+            },
+            "evidence_class": "CURRENT_VINTAGE_PROXY"
+          },
+          "parameter_basis": []
+        }
+      }
+    },
+    "nov04_2026_v3": {
+      "format": "registered_law",
+      "law": {
+        "kind": "reported_v1",
+        "latent": {
+          "kind": "student_mixture_v1",
+          "locations": [
+            "2.6",
+            "2.5",
+            "3.2",
+            "3.0",
+            "3.1"
+          ],
+          "scales": [
+            "0.07413000000000006",
+            "0.07413000000000006",
+            "0.07413000000000006",
+            "0.07413000000000006",
+            "0.07413000000000006"
+          ],
+          "dfs": [
+            "5.0",
+            "5.0",
+            "5.0",
+            "5.0",
+            "5.0"
+          ],
+          "weights": [
+            "0.2",
+            "0.2",
+            "0.2",
+            "0.2",
+            "0.2"
+          ],
+          "support": [
+            "0.0",
+            null
+          ],
+          "support_mode": "CONDITION",
+          "transform": "IDENTITY",
+          "recipe": {}
+        },
+        "quantum": "0.1",
+        "reporting_kind": "ROUND",
+        "tie_rule": "HALF_UP",
+        "negative_value_rule": "SYMMETRIC"
+      },
+      "payoff": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "0.29",
+        "partial_tolerance": "0.5",
+        "bullseye_payout_at_reference_stake": 2500,
+        "partial_payout_at_reference_stake": 1750,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": true,
+        "scaling_rule": "proportional",
+        "scaling_confirmation_source": "CONDITIONAL planning: observed historical gross proportional case, not universal Round5 evidence",
+        "payout_semantics": "gross",
+        "semantics_confirmation_source": "CONDITIONAL historical-case planning only"
+      },
+      "answers": [
+        "0.1",
+        "0.2",
+        "0.3",
+        "0.4",
+        "0.5",
+        "0.6",
+        "0.7",
+        "0.8",
+        "0.9",
+        "1.0",
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4",
+        "1.5",
+        "1.6",
+        "1.7",
+        "1.8",
+        "1.9",
+        "2.0",
+        "2.1",
+        "2.2",
+        "2.3",
+        "2.4",
+        "2.5",
+        "2.6",
+        "2.7",
+        "2.8",
+        "2.9",
+        "3.0",
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "3.5",
+        "3.6",
+        "3.7",
+        "3.8",
+        "3.9",
+        "4.0",
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4",
+        "4.5",
+        "4.6",
+        "4.7",
+        "4.8",
+        "4.9",
+        "5.0",
+        "5.1",
+        "5.2",
+        "5.3",
+        "5.4",
+        "5.5",
+        "5.6",
+        "5.7",
+        "5.8",
+        "5.9",
+        "6.0",
+        "6.1",
+        "6.2",
+        "6.3",
+        "6.4",
+        "6.5",
+        "6.6",
+        "6.7",
+        "6.8",
+        "6.9",
+        "7.0",
+        "7.1",
+        "7.2",
+        "7.3",
+        "7.4",
+        "7.5",
+        "7.6",
+        "7.7",
+        "7.8",
+        "7.9",
+        "8.0"
+      ],
+      "answer_domain": {
+        "minimum": "0.1",
+        "maximum": "8",
+        "quantum": "0.1"
+      },
+      "decimal_places": 1,
+      "dataset": {
+        "rows": [
+          {
+            "row_id": "0",
+            "value": "1.0",
+            "observed_at": "2021-09-30T00:00:00Z",
+            "availability_status": "UNKNOWN_HISTORICAL",
+            "vintage_evidence": "CURRENT_VINTAGE_PROXY",
+            "source_match_status": "PROXY_CURRENT_VINTAGE",
+            "source_ref": "sources/sony/web_primary_responses.json"
+          },
+          {
+            "row_id": "1",
+            "value": "0.9",
+            "observed_at": "2022-09-30T00:00:00Z",
+            "availability_status": "UNKNOWN_HISTORICAL",
+            "vintage_evidence": "CURRENT_VINTAGE_PROXY",
+            "source_match_status": "PROXY_CURRENT_VINTAGE",
+            "source_ref": "sources/sony/web_primary_responses.json"
+          },
+          {
+            "row_id": "2",
+            "value": "1.6",
+            "observed_at": "2023-09-30T00:00:00Z",
+            "availability_status": "UNKNOWN_HISTORICAL",
+            "vintage_evidence": "CURRENT_VINTAGE_PROXY",
+            "source_match_status": "PROXY_CURRENT_VINTAGE",
+            "source_ref": "sources/sony/web_primary_responses.json"
+          },
+          {
+            "row_id": "3",
+            "value": "1.4",
+            "observed_at": "2024-09-30T00:00:00Z",
+            "availability_status": "UNKNOWN_HISTORICAL",
+            "vintage_evidence": "CURRENT_VINTAGE_PROXY",
+            "source_match_status": "PROXY_CURRENT_VINTAGE",
+            "source_ref": "sources/sony/web_primary_responses.json"
+          },
+          {
+            "row_id": "4",
+            "value": "1.5",
+            "observed_at": "2025-09-30T00:00:00Z",
+            "availability_status": "UNKNOWN_HISTORICAL",
+            "vintage_evidence": "CURRENT_VINTAGE_PROXY",
+            "source_match_status": "PROXY_CURRENT_VINTAGE",
+            "source_ref": "sources/sony/web_primary_responses.json"
+          }
+        ]
+      },
+      "model_spec": {
+        "engine": "E",
+        "family": "F2",
+        "frequency": "quarterly",
+        "model_id": "Q10_baseline_v1",
+        "inputs": {
+          "responses": [
+            "1.0",
+            "0.9",
+            "1.6",
+            "1.4",
+            "1.5"
+          ],
+          "baseline": "1.6",
+          "reporting_quantum": "0.1",
+          "support": [
+            0,
+            null
+          ]
+        },
+        "metadata": {
+          "exact_definition": true,
+          "same_perimeter": true,
+          "matched_horizon": true,
+          "same_categories": true,
+          "same_denominator": true,
+          "matched_resolution": true,
+          "matched_calendar": true,
+          "same_universe": true,
+          "same_reporting_stage": true,
+          "same_definition": true,
+          "matched_forecaster": true,
+          "matched_vintage": false
+        },
+        "evidence_class": "CURRENT_VINTAGE_PROXY"
+      },
+      "parameter_basis": [],
+      "limitations": [
+        "Native independent scientific reviewer tool isolation unavailable; source research and deterministic recipes continue.",
+        "Gross/proportional payout, cash forfeiture and inclusive absolute bands require explicit conditional planning.",
+        "Five Q2-minus-Q1 seasonal changes; corrected current-vintage FY25Q2=4.0 versus first3.9. Additive seasonal model is sparse provisional, not calibrated. Multiplicative seasonality and same-quarter-level alternatives retained.",
+        "HALF_UP is a conditional reporting convention, not newly verified publisher tie policy. Latent continuous laws have zero exact tie mass, so HALF_UP/HALF_EVEN/HALF_DOWN induce the identical reported law. Truncation is a separate structural stress. Reporting-rule VERIFIED inside this planning branch means the convention is fixed for the conditional calculation; original intake remains unconfirmed."
+      ],
+      "answer": "2.9",
+      "data_cutoff": "2026-11-04T17:21:39.861101+00:00",
+      "publication": {
+        "void_probability": null,
+        "valid_resolution_probability": null,
+        "conditional_case": "GIVEN_VALID_RESOLUTION"
+      },
+      "fit": {
+        "law": {
+          "kind": "reported_v1",
+          "latent": {
+            "kind": "student_mixture_v1",
+            "locations": [
+              "2.6",
+              "2.5",
+              "3.2",
+              "3.0",
+              "3.1"
+            ],
+            "scales": [
+              "0.07413000000000006",
+              "0.07413000000000006",
+              "0.07413000000000006",
+              "0.07413000000000006",
+              "0.07413000000000006"
+            ],
+            "dfs": [
+              "5.0",
+              "5.0",
+              "5.0",
+              "5.0",
+              "5.0"
+            ],
+            "weights": [
+              "0.2",
+              "0.2",
+              "0.2",
+              "0.2",
+              "0.2"
+            ],
+            "support": [
+              "0.0",
+              null
+            ],
+            "support_mode": "CONDITION",
+            "transform": "IDENTITY",
+            "recipe": {}
+          },
+          "quantum": "0.1",
+          "reporting_kind": "ROUND",
+          "tie_rule": "HALF_UP",
+          "negative_value_rule": "SYMMETRIC"
+        },
+        "recipe": {
+          "type": "registered_recipe",
+          "engine": "E",
+          "version": 1,
+          "inputs": {
+            "responses": [
+              "1.0",
+              "0.9",
+              "1.6",
+              "1.4",
+              "1.5"
+            ],
+            "reporting_quantum": "0.1",
+            "inner_origins": 0,
+            "baseline": "1.6",
+            "support": [
+              0,
+              null
+            ]
+          }
+        },
+        "parameters": {
+          "baseline": "1.6",
+          "s_ref": "0.29652000000000023",
+          "bandwidth_factor": "0.25",
+          "bandwidth": "0.07413000000000006",
+          "gamma": 0,
+          "window": 5,
+          "df": 5,
+          "s_floor": "1e-06",
+          "centers": [
+            "2.6",
+            "2.5",
+            "3.2",
+            "3.0",
+            "3.1"
+          ],
+          "weights": [
+            "0.2",
+            "0.2",
+            "0.2",
+            "0.2",
+            "0.2"
+          ],
+          "support": [
+            0,
+            null
+          ],
+          "support_conditioning": "WHOLE_MIXTURE"
+        },
+        "parameter_basis": [
+          {
+            "parameter_id": "baseline",
+            "scope_model_hash": "11587728e6600b7fd983b7272c14aea366f6c65a3c8abf0ce79b88043ed40009",
+            "value_or_distribution_ref": "1.6",
+            "units": "model_units",
+            "role": "model_parameter",
+            "basis": "JUDGMENT",
+            "data_manifest_and_rows": [],
+            "uncertainty_method_or_absence": "REFERENCE_CLASS_SENSITIVITY",
+            "rationale": "Current scientific anchor supplied in input; no historical estimator or calibrated value claimed",
+            "alternatives_refs": []
+          },
+          {
+            "parameter_id": "s_ref",
+            "scope_model_hash": "11587728e6600b7fd983b7272c14aea366f6c65a3c8abf0ce79b88043ed40009",
+            "value_or_distribution_ref": "0.29652000000000023",
+            "units": "model_units",
+            "role": "model_parameter",
+            "basis": "ESTIMATED",
+            "data_manifest_and_rows": [
+              "6834781a970b0af628921b21ef5480da84bb7dfc0dfa8272aca4a6c773875998",
+              "0",
+              "1",
+              "2",
+              "3",
+              "4"
+            ],
+            "estimator_or_prior_version": "E_v1",
+            "fit_origin": "2026-11-04T17:21:39.861101+00:00",
+            "uncertainty_method_or_absence": "REFERENCE_CLASS_SENSITIVITY",
+            "rationale": "Computed by the named estimator from admitted eligible scientific rows",
+            "alternatives_refs": []
+          },
+          {
+            "parameter_id": "bandwidth_factor",
+            "scope_model_hash": "11587728e6600b7fd983b7272c14aea366f6c65a3c8abf0ce79b88043ed40009",
+            "value_or_distribution_ref": "0.25",
+            "units": "model_units",
+            "role": "model_parameter",
+            "basis": "DESIGN_DEFAULT",
+            "data_manifest_and_rows": [],
+            "estimator_or_prior_version": "MODEL_LIBRARY_v3",
+            "uncertainty_method_or_absence": "REFERENCE_CLASS_SENSITIVITY",
+            "rationale": "Versioned predeclared recipe convention/prior",
+            "alternatives_refs": []
+          },
+          {
+            "parameter_id": "bandwidth",
+            "scope_model_hash": "11587728e6600b7fd983b7272c14aea366f6c65a3c8abf0ce79b88043ed40009",
+            "value_or_distribution_ref": "0.07413000000000006",
+            "units": "model_units",
+            "role": "model_parameter",
+            "basis": "ESTIMATED",
+            "data_manifest_and_rows": [
+              "6834781a970b0af628921b21ef5480da84bb7dfc0dfa8272aca4a6c773875998",
+              "0",
+              "1",
+              "2",
+              "3",
+              "4"
+            ],
+            "estimator_or_prior_version": "E_v1",
+            "fit_origin": "2026-11-04T17:21:39.861101+00:00",
+            "uncertainty_method_or_absence": "REFERENCE_CLASS_SENSITIVITY",
+            "rationale": "Computed by the named estimator from admitted eligible scientific rows",
+            "alternatives_refs": []
+          },
+          {
+            "parameter_id": "gamma",
+            "scope_model_hash": "11587728e6600b7fd983b7272c14aea366f6c65a3c8abf0ce79b88043ed40009",
+            "value_or_distribution_ref": 0,
+            "units": "model_units",
+            "role": "model_parameter",
+            "basis": "DESIGN_DEFAULT",
+            "data_manifest_and_rows": [],
+            "estimator_or_prior_version": "MODEL_LIBRARY_v3",
+            "uncertainty_method_or_absence": "REFERENCE_CLASS_SENSITIVITY",
+            "rationale": "Versioned predeclared recipe convention/prior",
+            "alternatives_refs": []
+          },
+          {
+            "parameter_id": "window",
+            "scope_model_hash": "11587728e6600b7fd983b7272c14aea366f6c65a3c8abf0ce79b88043ed40009",
+            "value_or_distribution_ref": 5,
+            "units": "model_units",
+            "role": "model_parameter",
+            "basis": "DESIGN_DEFAULT",
+            "data_manifest_and_rows": [],
+            "estimator_or_prior_version": "MODEL_LIBRARY_v3",
+            "uncertainty_method_or_absence": "REFERENCE_CLASS_SENSITIVITY",
+            "rationale": "Versioned predeclared recipe convention/prior",
+            "alternatives_refs": []
+          },
+          {
+            "parameter_id": "df",
+            "scope_model_hash": "11587728e6600b7fd983b7272c14aea366f6c65a3c8abf0ce79b88043ed40009",
+            "value_or_distribution_ref": 5,
+            "units": "model_units",
+            "role": "model_parameter",
+            "basis": "DESIGN_DEFAULT",
+            "data_manifest_and_rows": [],
+            "estimator_or_prior_version": "MODEL_LIBRARY_v3",
+            "uncertainty_method_or_absence": "REFERENCE_CLASS_SENSITIVITY",
+            "rationale": "Versioned predeclared recipe convention/prior",
+            "alternatives_refs": []
+          },
+          {
+            "parameter_id": "s_floor",
+            "scope_model_hash": "11587728e6600b7fd983b7272c14aea366f6c65a3c8abf0ce79b88043ed40009",
+            "value_or_distribution_ref": "1e-06",
+            "units": "model_units",
+            "role": "model_parameter",
+            "basis": "DESIGN_DEFAULT",
+            "data_manifest_and_rows": [],
+            "estimator_or_prior_version": "MODEL_LIBRARY_v3",
+            "uncertainty_method_or_absence": "REFERENCE_CLASS_SENSITIVITY",
+            "rationale": "Versioned predeclared recipe convention/prior",
+            "alternatives_refs": []
+          },
+          {
+            "parameter_id": "centers",
+            "scope_model_hash": "11587728e6600b7fd983b7272c14aea366f6c65a3c8abf0ce79b88043ed40009",
+            "value_or_distribution_ref": [
+              "2.6",
+              "2.5",
+              "3.2",
+              "3.0",
+              "3.1"
+            ],
+            "units": "model_units",
+            "role": "model_parameter",
+            "basis": "ESTIMATED",
+            "data_manifest_and_rows": [
+              "6834781a970b0af628921b21ef5480da84bb7dfc0dfa8272aca4a6c773875998",
+              "0",
+              "1",
+              "2",
+              "3",
+              "4"
+            ],
+            "estimator_or_prior_version": "E_v1",
+            "fit_origin": "2026-11-04T17:21:39.861101+00:00",
+            "uncertainty_method_or_absence": "REFERENCE_CLASS_SENSITIVITY",
+            "rationale": "Computed by the named estimator from admitted eligible scientific rows",
+            "alternatives_refs": []
+          },
+          {
+            "parameter_id": "weights",
+            "scope_model_hash": "11587728e6600b7fd983b7272c14aea366f6c65a3c8abf0ce79b88043ed40009",
+            "value_or_distribution_ref": [
+              "0.2",
+              "0.2",
+              "0.2",
+              "0.2",
+              "0.2"
+            ],
+            "units": "model_units",
+            "role": "model_parameter",
+            "basis": "DESIGN_DEFAULT",
+            "data_manifest_and_rows": [],
+            "estimator_or_prior_version": "MODEL_LIBRARY_v3",
+            "uncertainty_method_or_absence": "REFERENCE_CLASS_SENSITIVITY",
+            "rationale": "Versioned predeclared recipe convention/prior",
+            "alternatives_refs": []
+          },
+          {
+            "parameter_id": "support",
+            "scope_model_hash": "11587728e6600b7fd983b7272c14aea366f6c65a3c8abf0ce79b88043ed40009",
+            "value_or_distribution_ref": [
+              0,
+              null
+            ],
+            "units": "model_units",
+            "role": "model_parameter",
+            "basis": "DESIGN_DEFAULT",
+            "data_manifest_and_rows": [],
+            "estimator_or_prior_version": "MODEL_LIBRARY_v3",
+            "uncertainty_method_or_absence": "REFERENCE_CLASS_SENSITIVITY",
+            "rationale": "Versioned predeclared recipe convention/prior",
+            "alternatives_refs": []
+          },
+          {
+            "parameter_id": "support_conditioning",
+            "scope_model_hash": "11587728e6600b7fd983b7272c14aea366f6c65a3c8abf0ce79b88043ed40009",
+            "value_or_distribution_ref": "WHOLE_MIXTURE",
+            "units": "model_units",
+            "role": "model_parameter",
+            "basis": "DESIGN_DEFAULT",
+            "data_manifest_and_rows": [],
+            "estimator_or_prior_version": "MODEL_LIBRARY_v3",
+            "uncertainty_method_or_absence": "REFERENCE_CLASS_SENSITIVITY",
+            "rationale": "Versioned predeclared recipe convention/prior",
+            "alternatives_refs": []
+          }
+        ],
+        "diagnostics": {
+          "raw_n": 5,
+          "usable_n": 5,
+          "effective_n": 5,
+          "removed_support_mass": "1.2326458276312735e-07",
+          "support_review_required": false,
+          "degenerate_history": false,
+          "window_excluded_row_ids": [],
+          "eligibility": {
+            "eligible": true,
+            "central_eligible": true,
+            "reasons": [],
+            "evidence_class": "CURRENT_VINTAGE_PROXY",
+            "raw_n": 5,
+            "prior_sensitive": true
+          },
+          "card_hash": "11587728e6600b7fd983b7272c14aea366f6c65a3c8abf0ce79b88043ed40009",
+          "manifest_hash": "6834781a970b0af628921b21ef5480da84bb7dfc0dfa8272aca4a6c773875998",
+          "fit_is_not_evaluation": true
+        },
+        "evidence_class": "CURRENT_VINTAGE_PROXY",
+        "fit_hash": "cdb2e380125932947d48f31bfdea2578089b3d4e403d92b391c8903fd455ffe5",
+        "card": {
+          "model_id": "Q10_baseline_v1",
+          "family": "F2",
+          "engine": "E",
+          "target_hash": "d0f3315a5b7ac138e30509398fbaf45852345d004fa6a235d43c573bb10b1b76",
+          "frequency": "quarterly",
+          "baseline_definition": "FROZEN_EXACT_ADAPTER",
+          "response_definition": "SIGNED_EXACT_HORIZON_CHANGE",
+          "reporting_quantum": "0.1",
+          "physical_support": [
+            0,
+            null
+          ],
+          "features": [],
+          "setting": {},
+          "primary_loss": "LOG_DENSITY",
+          "baseline": true,
+          "evidence_class": "CURRENT_VINTAGE_PROXY",
+          "uncertainty_channels": [],
+          "version": "model_card_v1"
+        }
+      },
+      "sensitivity_cases": {
+        "stresses/Q10_ratio_seasonality": {
+          "law": {
+            "kind": "reported_v1",
+            "latent": {
+              "kind": "student_mixture_v1",
+              "locations": [
+                "2.2956521739130435",
+                "2.2",
+                "2.375757575757576",
+                "2.5333333333333337",
+                "2.56"
+              ],
+              "scales": [
+                "0.05840545454545459",
+                "0.05840545454545459",
+                "0.05840545454545459",
+                "0.05840545454545459",
+                "0.05840545454545459"
+              ],
+              "dfs": [
+                "5.0",
+                "5.0",
+                "5.0",
+                "5.0",
+                "5.0"
+              ],
+              "weights": [
+                "0.2",
+                "0.2",
+                "0.2",
+                "0.2",
+                "0.2"
+              ],
+              "support": [
+                "0.0",
+                null
+              ],
+              "support_mode": "CONDITION",
+              "transform": "IDENTITY",
+              "recipe": {}
+            },
+            "quantum": "0.1",
+            "reporting_kind": "ROUND",
+            "tie_rule": "HALF_UP",
+            "negative_value_rule": "SYMMETRIC"
+          },
+          "payoff": {
+            "reference_stake": 1000,
+            "bullseye_tolerance": "0.29",
+            "partial_tolerance": "0.5",
+            "bullseye_payout_at_reference_stake": 2500,
+            "partial_payout_at_reference_stake": 1750,
+            "miss_payout_at_reference_stake": 0,
+            "scaling_confirmed": true,
+            "scaling_rule": "proportional",
+            "scaling_confirmation_source": "CONDITIONAL planning: observed historical gross proportional case, not universal Round5 evidence",
+            "payout_semantics": "gross",
+            "semantics_confirmation_source": "CONDITIONAL historical-case planning only"
+          },
+          "answer": "2.9",
+          "probabilities": {
+            "bullseye": "0.029354421229119618",
+            "partial_only": "0.543241436185694782",
+            "miss": "0.4274041425851856",
+            "void": "0"
+          },
+          "model_spec": {
+            "engine": "E",
+            "family": "F2",
+            "frequency": "quarterly",
+            "model_id": "Q10_baseline_v1",
+            "inputs": {
+              "responses": [
+                "2.2956521739130435",
+                "2.2",
+                "2.375757575757576",
+                "2.5333333333333337",
+                "2.56"
+              ],
+              "baseline": "0",
+              "reporting_quantum": "0.1",
+              "support": [
+                0,
+                null
+              ]
+            },
+            "metadata": {
+              "exact_definition": true,
+              "same_perimeter": true,
+              "matched_horizon": true,
+              "same_categories": true,
+              "same_denominator": true,
+              "matched_resolution": true,
+              "matched_calendar": true,
+              "same_universe": true,
+              "same_reporting_stage": true,
+              "same_definition": true,
+              "matched_forecaster": true,
+              "matched_vintage": false
+            },
+            "evidence_class": "CURRENT_VINTAGE_PROXY"
+          },
+          "parameter_basis": []
+        },
+        "stresses/Q10_reporting_truncate": {
+          "law": {
+            "kind": "reported_v1",
+            "latent": {
+              "kind": "student_mixture_v1",
+              "locations": [
+                "2.6",
+                "2.5",
+                "3.2",
+                "3.0",
+                "3.1"
+              ],
+              "scales": [
+                "0.07413000000000006",
+                "0.07413000000000006",
+                "0.07413000000000006",
+                "0.07413000000000006",
+                "0.07413000000000006"
+              ],
+              "dfs": [
+                "5.0",
+                "5.0",
+                "5.0",
+                "5.0",
+                "5.0"
+              ],
+              "weights": [
+                "0.2",
+                "0.2",
+                "0.2",
+                "0.2",
+                "0.2"
+              ],
+              "support": [
+                "0.0",
+                null
+              ],
+              "support_mode": "CONDITION",
+              "transform": "IDENTITY",
+              "recipe": {}
+            },
+            "quantum": "0.1",
+            "reporting_kind": "TRUNCATE",
+            "tie_rule": "HALF_UP",
+            "negative_value_rule": "SYMMETRIC"
+          },
+          "payoff": {
+            "reference_stake": 1000,
+            "bullseye_tolerance": "0.29",
+            "partial_tolerance": "0.5",
+            "bullseye_payout_at_reference_stake": 2500,
+            "partial_payout_at_reference_stake": 1750,
+            "miss_payout_at_reference_stake": 0,
+            "scaling_confirmed": true,
+            "scaling_rule": "proportional",
+            "scaling_confirmation_source": "CONDITIONAL planning: observed historical gross proportional case, not universal Round5 evidence",
+            "payout_semantics": "gross",
+            "semantics_confirmation_source": "CONDITIONAL historical-case planning only"
+          },
+          "answer": "2.9",
+          "probabilities": {
+            "bullseye": "0.49854151106611305",
+            "partial_only": "0.47216733334159215",
+            "miss": "0.0292911555922948",
+            "void": "0"
+          },
+          "model_spec": {
+            "engine": "E",
+            "family": "F2",
+            "frequency": "quarterly",
+            "model_id": "Q10_baseline_v1",
+            "inputs": {
+              "responses": [
+                "1.0",
+                "0.9",
+                "1.6",
+                "1.4",
+                "1.5"
+              ],
+              "baseline": "1.6",
+              "reporting_quantum": "0.1",
+              "support": [
+                0,
+                null
+              ]
+            },
+            "metadata": {
+              "exact_definition": true,
+              "same_perimeter": true,
+              "matched_horizon": true,
+              "same_categories": true,
+              "same_denominator": true,
+              "matched_resolution": true,
+              "matched_calendar": true,
+              "same_universe": true,
+              "same_reporting_stage": true,
+              "same_definition": true,
+              "matched_forecaster": true,
+              "matched_vintage": false
+            },
+            "evidence_class": "CURRENT_VINTAGE_PROXY"
+          },
+          "parameter_basis": []
+        },
+        "stresses/Q10_same_quarter_level": {
+          "law": {
+            "kind": "reported_v1",
+            "latent": {
+              "kind": "student_mixture_v1",
+              "locations": [
+                "3.3",
+                "3.3",
+                "4.9",
+                "3.8",
+                "4.0"
+              ],
+              "scales": [
+                "0.185325",
+                "0.185325",
+                "0.185325",
+                "0.185325",
+                "0.185325"
+              ],
+              "dfs": [
+                "5.0",
+                "5.0",
+                "5.0",
+                "5.0",
+                "5.0"
+              ],
+              "weights": [
+                "0.2",
+                "0.2",
+                "0.2",
+                "0.2",
+                "0.2"
+              ],
+              "support": [
+                "0.0",
+                null
+              ],
+              "support_mode": "CONDITION",
+              "transform": "IDENTITY",
+              "recipe": {}
+            },
+            "quantum": "0.1",
+            "reporting_kind": "ROUND",
+            "tie_rule": "HALF_UP",
+            "negative_value_rule": "SYMMETRIC"
+          },
+          "payoff": {
+            "reference_stake": 1000,
+            "bullseye_tolerance": "0.29",
+            "partial_tolerance": "0.5",
+            "bullseye_payout_at_reference_stake": 2500,
+            "partial_payout_at_reference_stake": 1750,
+            "miss_payout_at_reference_stake": 0,
+            "scaling_confirmed": true,
+            "scaling_rule": "proportional",
+            "scaling_confirmation_source": "CONDITIONAL planning: observed historical gross proportional case, not universal Round5 evidence",
+            "payout_semantics": "gross",
+            "semantics_confirmation_source": "CONDITIONAL historical-case planning only"
+          },
+          "answer": "2.9",
+          "probabilities": {
+            "bullseye": "0.08967085635125795",
+            "partial_only": "0.23342693937347805",
+            "miss": "0.676902204275264",
+            "void": "0"
+          },
+          "model_spec": {
+            "engine": "E",
+            "family": "F2",
+            "frequency": "quarterly",
+            "model_id": "Q10_baseline_v1",
+            "inputs": {
+              "responses": [
+                "3.3",
+                "3.3",
+                "4.9",
+                "3.8",
+                "4.0"
+              ],
+              "baseline": "0",
+              "reporting_quantum": "0.1",
+              "support": [
+                0,
+                null
+              ]
+            },
+            "metadata": {
+              "exact_definition": true,
+              "same_perimeter": true,
+              "matched_horizon": true,
+              "same_categories": true,
+              "same_denominator": true,
+              "matched_resolution": true,
+              "matched_calendar": true,
+              "same_universe": true,
+              "same_reporting_stage": true,
+              "same_definition": true,
+              "matched_forecaster": true,
+              "matched_vintage": false
+            },
+            "evidence_class": "CURRENT_VINTAGE_PROXY"
+          },
+          "parameter_basis": []
+        }
+      }
+    }
+  },
+  "selection_note": "Qualified analysis: retain the methodological and withdrawal limitations in analysis.md; this saved version does not establish final selection."
+}

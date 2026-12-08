@@ -1,0 +1,732 @@
+{
+  "round": {
+    "number": 2,
+    "complete": true,
+    "started_at": "2026-10-13T11:44:03Z",
+    "started_at_kind": "local_intake_recorded_time_not_official_round_start",
+    "timezone": "Europe/London",
+    "expected_lock_at": null,
+    "lock_time_confirmed": false,
+    "confirmed_lock_at": null,
+    "timing_source": "User reports approximately5.5hfromOct14initialmessage and plansmanualsubmissionabout5h; exact absolute official timestamp unconfirmed",
+    "user_submission_plan": "Relative user report preserved, no fabricated lock or submission"
+  },
+  "dashboard_observation": {
+    "number": 2,
+    "total_rounds": 6,
+    "questions": 10,
+    "starting_coins": 10000,
+    "already_staked_observed": 0,
+    "available_observed": 10000,
+    "answered_observed": 0,
+    "min_stake": 250,
+    "max_stake": 2500,
+    "unallocated_coins_lost": true,
+    "unallocated_rule_exact": "You will be given 10000 coins to back up your answers. Every round, unallocated coins will be lost.",
+    "all_coins_must_be_deployed": "UNKNOWN: forfeiture confirmed, mandatory deployment not separately stated",
+    "minimum_answers_for_next_balance": 1,
+    "minimum_answers_rule_exact": "Answer at least one question in this round to qualify for a balance update in the next round.",
+    "points_per_answer": 2,
+    "points_cap": 40,
+    "bonuses_available": 4,
+    "bonuses_earned_observed": 0,
+    "next_bonus": {
+      "question_id": "Q03",
+      "displayed_points": 5,
+      "condition": "UNKNOWN"
+    },
+    "other_bonus_questions": "UNKNOWN",
+    "confidence_prompt_exact": "How confident are you in your forecast?",
+    "confidence_required": true,
+    "confidence_labels_exact": [
+      "Not at all (0)",
+      "Not set — drag to answer",
+      "Certain (100)",
+      "Required",
+      "Set your confidence to continue"
+    ],
+    "confidence_scoring_role": "UNKNOWN",
+    "trade_removal_rule_exact": "Trades cannot be fully removed once placed. Minimum stake per trade is 250 coins.",
+    "forecasts_editable_pre_lock": "UNVERIFIED in live Round 2; prior local transcription says yes",
+    "stakes_editable_pre_lock": "UNVERIFIED in live Round 2; prior local transcription says yes",
+    "stake_increments": "UNKNOWN",
+    "confidence_increments": "UNKNOWN",
+    "lock_at": null,
+    "lock_timezone": "UNKNOWN",
+    "deadline_display_exact": "Time Left: 1 Days 11 Hours 20 Minutes",
+    "deadline_observation_note": "Home page read around 12:40 BST on October 13. Countdown is consistent with October 15 around 00:00 BST, but that is an inference, not an exact official timestamp. Overview only says '1 Days left to answer'.",
+    "payout_scaling": "UNKNOWN for Round 2: previews were not changed",
+    "payout_gross_or_profit": "UNKNOWN; displayed earn-up-to labels suggest profit multiple, but no winning Round 1 settlement is available to confirm",
+    "miss_rule": "0 · stake lost",
+    "reference_stake_note": "All ten question pages showed a 1,000-coin preview stake, with no entered forecast and confidence not set. Preview is not a placed trade.",
+    "mechanics_changes_relative_to_round1": "No confirmed round-wide change. Different questions/tolerances/payout families; remaining semantics still unknown.",
+    "confidence_interpretation": "Participant-entered certainty value. Accuracy is separately described by the site as how close the forecast landed; exact score formula unknown.",
+    "prior_scaling_evidence": "Round1 live previews Q01/Q03/Q08 were tested at1000 and1225 stake, proportional within half-coin rounding. No Round2 preview or actual winning settlement test."
+  },
+  "questions": [
+    {
+      "question_id": "Q01",
+      "title": "UK June–August unemployment",
+      "title_provenance": "Analytical title; official wording preserved below",
+      "wording": "On Tuesday, October 20, the Office for National Statistics will publish its labour market report. What will be the official UK unemployment rate reported for the three months to August?",
+      "analysis_category": "UK June–August unemployment",
+      "analysis_category_provenance": "Analytical label",
+      "unit": "percentage_points",
+      "forecast_decimal_places": 1,
+      "resolution": {
+        "authority": "Office for National Statistics",
+        "definition": "Resolves on the headline UK unemployment rate (aged 16+, June–August) as first published in the ONS labour market release on October 20. Later revisions do not change the result.",
+        "scheduled_at": "2026-10-20T07:00:00+01:00",
+        "scheduled_date": "2026-10-20",
+        "first_publication_only": true,
+        "publication_display_exact": "07:00 UK time on Tuesday, October 20",
+        "observation_window": null,
+        "observation_date": null,
+        "observation_period": null
+      },
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": ".11",
+        "partial_tolerance": ".2",
+        "bullseye_payout_at_reference_stake": 2500,
+        "partial_payout_at_reference_stake": 1750,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±0.11%",
+        "partial_display_exact": "within ±0.2%",
+        "unit_conversion_note": "Exact display retained; absolute unit-distance interpretation follows existing research convention"
+      },
+      "consensus_forecast_published": true,
+      "source": {
+        "document": "data/round_02/official-intake-reference.json",
+        "section": "Q01",
+        "full_transcription": "{\n  \"question_id\": \"Q01\",\n  \"wording\": \"On Tuesday, October 20, the Office for National Statistics will publish its labour market report. What will be the official UK unemployment rate reported for the three months to August?\",\n  \"input_exact\": \"Enter your prediction to one decimal place, e.g., 4.7%\",\n  \"unit\": \"percent; percentage-point interpretation of bands requires confirmation\",\n  \"forecast_decimal_places\": 1,\n  \"resolution_authority\": \"Office for National Statistics\",\n  \"resolution_exact\": \"Resolves on the headline UK unemployment rate (aged 16+, June–August) as first published in the ONS labour market release on October 20. Later revisions do not change the result.\",\n  \"publication_display_exact\": \"07:00 UK time on Tuesday, October 20\",\n  \"scheduled_at\": \"2026-10-20T07:00:00+01:00\",\n  \"background_exact\": [\n    \"The unemployment rate is the share of people aged 16 and over who are out of work, available to work and actively looking, as a percentage of everyone in work or looking for it.\",\n    \"It comes from the ONS Labour Force Survey and is reported as a three-month average; this release covers June to August.\",\n    \"The headline rate is published to one decimal place at 07:00 UK time on Tuesday, October 20.\",\n    \"A published survey median exists for this figure.\"\n  ],\n  \"payout\": {\n    \"reference_stake\": 1000,\n    \"earn_up_to_exact\": \"1.5x\",\n    \"bullseye_band_exact\": \"within ±0.11%\",\n    \"partial_band_exact\": \"within ±0.2%\",\n    \"bullseye_displayed_coins\": 2500,\n    \"partial_displayed_coins\": 1750,\n    \"miss_displayed_coins\": 0\n  },\n  \"bonus\": \"UNKNOWN; not identified as next bonus\"\n}",
+        "provenance": {
+          "source": "Participant's open Chrome MarketMind tab; visible accessibility text and screenshots only",
+          "source_page": "https://jpmorgan.amplifyme.com/",
+          "overview_page": "https://jpmorgan.amplifyme.com/",
+          "access_date": "2026-10-13",
+          "timestamp_recorded_after_collection": "2026-10-13T11:44:03Z",
+          "timestamp_precision_note": "Individual question capture timestamps were not logged; this is the recorded timestamp after collection, not an invented exact per-question access time.",
+          "timezone": "Europe/London",
+          "official_source_hyperlinks": "UNKNOWN: question pages name authorities but exposed no resolution-source hyperlinks",
+          "scope": "Official UI transcription, not independent certification of published data or scoring implementation",
+          "user_screenshot": {
+            "original": "local-source",
+            "copy": "q04-user-screenshot.png",
+            "sha256": "4569c7408c8918f61595331950b76bc28d0d491b9113cdc523aa89229487bf21",
+            "purpose": "Q04 bps definition and payout display confirmation"
+          }
+        }
+      },
+      "unknowns": [],
+      "bonus": "UNKNOWN; not identified as next bonus",
+      "analysis_path": "questions/q01_uk_unemployment/analysis.md"
+    },
+    {
+      "question_id": "Q02",
+      "title": "China Q3 real GDP YoY",
+      "title_provenance": "Analytical title; official wording preserved below",
+      "wording": "On Monday, October 19, China's National Bureau of Statistics will publish third-quarter GDP. What will be the official year-on-year growth rate reported for Q3 2026?",
+      "analysis_category": "China Q3 real GDP YoY",
+      "analysis_category_provenance": "Analytical label",
+      "unit": "percentage_points",
+      "forecast_decimal_places": 1,
+      "resolution": {
+        "authority": "National Bureau of Statistics of China",
+        "definition": "Resolves on the real year-on-year GDP growth rate for Q3 2026 as first published by the National Bureau of Statistics on October 19. Later revisions do not change the result.",
+        "scheduled_at": "2026-10-19T10:00:00+08:00",
+        "scheduled_date": "2026-10-19",
+        "first_publication_only": true,
+        "publication_display_exact": "10:00 Beijing time",
+        "observation_window": null,
+        "observation_date": null,
+        "observation_period": null
+      },
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": ".11",
+        "partial_tolerance": ".2",
+        "bullseye_payout_at_reference_stake": 2500,
+        "partial_payout_at_reference_stake": 1750,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±0.11%",
+        "partial_display_exact": "within ±0.2%",
+        "unit_conversion_note": "Exact display retained; absolute unit-distance interpretation follows existing research convention"
+      },
+      "consensus_forecast_published": true,
+      "source": {
+        "document": "data/round_02/official-intake-reference.json",
+        "section": "Q02",
+        "full_transcription": "{\n  \"question_id\": \"Q02\",\n  \"wording\": \"On Monday, October 19, China's National Bureau of Statistics will publish third-quarter GDP. What will be the official year-on-year growth rate reported for Q3 2026?\",\n  \"input_exact\": \"Enter your prediction to one decimal place, e.g., 0.8%\",\n  \"unit\": \"percent real year-on-year GDP growth\",\n  \"forecast_decimal_places\": 1,\n  \"resolution_authority\": \"National Bureau of Statistics of China\",\n  \"resolution_exact\": \"Resolves on the real year-on-year GDP growth rate for Q3 2026 as first published by the National Bureau of Statistics on October 19. Later revisions do not change the result.\",\n  \"publication_display_exact\": \"10:00 Beijing time\",\n  \"scheduled_at\": \"2026-10-19T10:00:00+08:00\",\n  \"background_exact\": [\n    \"GDP measures the total value of goods and services produced in China; the year-on-year figure compares the third quarter of 2026 with the third quarter of 2025, adjusted for inflation.\",\n    \"It is published by the National Bureau of Statistics at 10:00 Beijing time, alongside September activity data.\",\n    \"The headline rate is reported to one decimal place.\",\n    \"A published survey median exists for this figure.\"\n  ],\n  \"payout\": {\n    \"reference_stake\": 1000,\n    \"earn_up_to_exact\": \"1.5x\",\n    \"bullseye_band_exact\": \"within ±0.11%\",\n    \"partial_band_exact\": \"within ±0.2%\",\n    \"bullseye_displayed_coins\": 2500,\n    \"partial_displayed_coins\": 1750,\n    \"miss_displayed_coins\": 0\n  },\n  \"bonus\": \"UNKNOWN; not identified as next bonus\"\n}",
+        "provenance": {
+          "source": "Participant's open Chrome MarketMind tab; visible accessibility text and screenshots only",
+          "source_page": "https://jpmorgan.amplifyme.com/",
+          "overview_page": "https://jpmorgan.amplifyme.com/",
+          "access_date": "2026-10-13",
+          "timestamp_recorded_after_collection": "2026-10-13T11:44:03Z",
+          "timestamp_precision_note": "Individual question capture timestamps were not logged; this is the recorded timestamp after collection, not an invented exact per-question access time.",
+          "timezone": "Europe/London",
+          "official_source_hyperlinks": "UNKNOWN: question pages name authorities but exposed no resolution-source hyperlinks",
+          "scope": "Official UI transcription, not independent certification of published data or scoring implementation",
+          "user_screenshot": {
+            "original": "local-source",
+            "copy": "q04-user-screenshot.png",
+            "sha256": "4569c7408c8918f61595331950b76bc28d0d491b9113cdc523aa89229487bf21",
+            "purpose": "Q04 bps definition and payout display confirmation"
+          }
+        }
+      },
+      "unknowns": [],
+      "bonus": "UNKNOWN; not identified as next bonus",
+      "analysis_path": "questions/q02_china_gdp/analysis.md"
+    },
+    {
+      "question_id": "Q03",
+      "title": "OBR fiscal-mandate headroom",
+      "title_provenance": "Analytical title; official wording preserved below",
+      "wording": "On Wednesday, October 28, the Chancellor delivers the Autumn Budget and the Office for Budget Responsibility publishes its forecast alongside it. The OBR states how much \"headroom\" the Chancellor has: the margin by which the government is forecast to meet its main fiscal rule in the target year. What will the OBR report as the headroom against the fiscal mandate, in £ billions?",
+      "analysis_category": "OBR fiscal-mandate headroom",
+      "analysis_category_provenance": "Analytical label",
+      "unit": "gbp_billions",
+      "forecast_decimal_places": 1,
+      "resolution": {
+        "authority": "Office for Budget Responsibility Economic and Fiscal Outlook",
+        "definition": "Resolves on the headroom against the fiscal mandate in the target year as stated in the OBR's Economic and Fiscal Outlook published October 28, in £ billions to one decimal place.",
+        "scheduled_at": "2026-10-28T12:30:00+00:00",
+        "scheduled_date": "2026-10-28",
+        "first_publication_only": null,
+        "publication_display_exact": "12:30 UK time on Budget day",
+        "observation_window": null,
+        "observation_date": null,
+        "observation_period": null
+      },
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": ".7",
+        "partial_tolerance": "5",
+        "bullseye_payout_at_reference_stake": 3500,
+        "partial_payout_at_reference_stake": 2250,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±0.7",
+        "partial_display_exact": "within ±5",
+        "unit_conversion_note": "Exact display retained; absolute unit-distance interpretation follows existing research convention"
+      },
+      "consensus_forecast_published": false,
+      "source": {
+        "document": "data/round_02/official-intake-reference.json",
+        "section": "Q03",
+        "full_transcription": "{\n  \"question_id\": \"Q03\",\n  \"wording\": \"On Wednesday, October 28, the Chancellor delivers the Autumn Budget and the Office for Budget Responsibility publishes its forecast alongside it. The OBR states how much \\\"headroom\\\" the Chancellor has: the margin by which the government is forecast to meet its main fiscal rule in the target year. What will the OBR report as the headroom against the fiscal mandate, in £ billions?\",\n  \"input_exact\": \"Enter your prediction in £ billions to one decimal place, e.g., 12.5\",\n  \"unit\": \"GBP billions\",\n  \"forecast_decimal_places\": 1,\n  \"resolution_authority\": \"Office for Budget Responsibility Economic and Fiscal Outlook\",\n  \"resolution_exact\": \"Resolves on the headroom against the fiscal mandate in the target year as stated in the OBR's Economic and Fiscal Outlook published October 28, in £ billions to one decimal place.\",\n  \"publication_display_exact\": \"12:30 UK time on Budget day\",\n  \"scheduled_at\": \"2026-10-28T12:30:00+00:00\",\n  \"background_exact\": [\n    \"The Office for Budget Responsibility is the UK's independent fiscal watchdog; it publishes a five-year economic and fiscal forecast with every Budget.\",\n    \"The fiscal mandate is the government's main borrowing rule: the current budget (day-to-day spending against revenue) must be in balance in the target year of the forecast.\",\n    \"\\\"Headroom\\\" is the amount by which the forecast beats that rule; a small number means little room for new spending or tax cuts.\",\n    \"The OBR states the figure in its Economic and Fiscal Outlook, published at 12:30 UK time on Budget day.\"\n  ],\n  \"payout\": {\n    \"reference_stake\": 1000,\n    \"earn_up_to_exact\": \"2.5x\",\n    \"bullseye_band_exact\": \"within ±0.7\",\n    \"partial_band_exact\": \"within ±5\",\n    \"bullseye_displayed_coins\": 3500,\n    \"partial_displayed_coins\": 2250,\n    \"miss_displayed_coins\": 0\n  },\n  \"bonus\": {\n    \"displayed_points\": 5,\n    \"condition\": \"UNKNOWN\"\n  },\n  \"unknowns\": [\n    \"Exact target fiscal year not specified\",\n    \"Negative headroom input/sign convention not explicitly specified\",\n    \"Revision/correction policy not stated\"\n  ]\n}",
+        "provenance": {
+          "source": "Participant's open Chrome MarketMind tab; visible accessibility text and screenshots only",
+          "source_page": "https://jpmorgan.amplifyme.com/",
+          "overview_page": "https://jpmorgan.amplifyme.com/",
+          "access_date": "2026-10-13",
+          "timestamp_recorded_after_collection": "2026-10-13T11:44:03Z",
+          "timestamp_precision_note": "Individual question capture timestamps were not logged; this is the recorded timestamp after collection, not an invented exact per-question access time.",
+          "timezone": "Europe/London",
+          "official_source_hyperlinks": "UNKNOWN: question pages name authorities but exposed no resolution-source hyperlinks",
+          "scope": "Official UI transcription, not independent certification of published data or scoring implementation",
+          "user_screenshot": {
+            "original": "local-source",
+            "copy": "q04-user-screenshot.png",
+            "sha256": "4569c7408c8918f61595331950b76bc28d0d491b9113cdc523aa89229487bf21",
+            "purpose": "Q04 bps definition and payout display confirmation"
+          }
+        }
+      },
+      "unknowns": [
+        "Exact target fiscal year not specified",
+        "Negative headroom input/sign convention not explicitly specified",
+        "Revision/correction policy not stated"
+      ],
+      "bonus": {
+        "displayed_points": 5,
+        "condition": "UNKNOWN"
+      },
+      "analysis_path": "questions/q03_obr_fiscal_headroom/analysis.md"
+    },
+    {
+      "question_id": "Q04",
+      "title": "Treasury 2s10s weekly spread range",
+      "title_provenance": "Analytical title; official wording preserved below",
+      "wording": "The gap between 10-year and 2-year US Treasury yields, known as the \"2s10s\" spread, is the market's most watched measure of the shape of the yield curve. What will be the difference between the widest and narrowest daily 2s10s spread over the five sessions from Monday, October 19 to Friday, October 23, in basis points?",
+      "analysis_category": "Treasury 2s10s weekly spread range",
+      "analysis_category_provenance": "Analytical label",
+      "unit": "basis_points",
+      "forecast_decimal_places": 0,
+      "resolution": {
+        "authority": "US Treasury daily par yield curve rates",
+        "definition": "Resolves on the US Treasury's daily par yield curve rates for October 19 to 23. For each day the spread is the 10-year rate minus the 2-year rate, in basis points; the result is the highest daily spread minus the lowest, to one decimal place.",
+        "scheduled_at": null,
+        "scheduled_date": null,
+        "first_publication_only": null,
+        "publication_display_exact": "at the close of every trading day; precise clock time UNKNOWN",
+        "observation_window": {
+          "start": "2026-10-19",
+          "end": "2026-10-23",
+          "sessions": 5
+        },
+        "observation_date": null,
+        "observation_period": null
+      },
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "1.6",
+        "partial_tolerance": "5",
+        "bullseye_payout_at_reference_stake": 3000,
+        "partial_payout_at_reference_stake": 2000,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±0.016%",
+        "partial_display_exact": "within ±0.05%",
+        "unit_conversion_note": "Q04 percent display converted using1bp=.01percentage point; raw labels retained; site scoring implementation unverified"
+      },
+      "consensus_forecast_published": false,
+      "source": {
+        "document": "data/round_02/official-intake-reference.json",
+        "section": "Q04",
+        "full_transcription": "{\n  \"question_id\": \"Q04\",\n  \"wording\": \"The gap between 10-year and 2-year US Treasury yields, known as the \\\"2s10s\\\" spread, is the market's most watched measure of the shape of the yield curve. What will be the difference between the widest and narrowest daily 2s10s spread over the five sessions from Monday, October 19 to Friday, October 23, in basis points?\",\n  \"input_exact\": \"Please enter your answer as a whole number between 1 and 100 (eg 25).\",\n  \"unit\": \"basis points\",\n  \"forecast_decimal_places\": 0,\n  \"resolution_authority\": \"US Treasury daily par yield curve rates\",\n  \"resolution_exact\": \"Resolves on the US Treasury's daily par yield curve rates for October 19 to 23. For each day the spread is the 10-year rate minus the 2-year rate, in basis points; the result is the highest daily spread minus the lowest, to one decimal place.\",\n  \"publication_display_exact\": \"at the close of every trading day; precise clock time UNKNOWN\",\n  \"observation_window\": {\n    \"start\": \"2026-10-19\",\n    \"end\": \"2026-10-23\",\n    \"sessions\": 5\n  },\n  \"background_exact\": [\n    \"A basis point is one hundredth of a percentage point; a yield moving from 4.00% to 4.10% has risen 10 basis points.\",\n    \"The 2s10s spread is the 10-year Treasury yield minus the 2-year Treasury yield; a positive number means longer-dated bonds yield more than shorter-dated ones.\",\n    \"The US Treasury publishes official daily yields for each maturity at the close of every trading day.\",\n    \"This question asks for the spread's range over the week: the highest daily spread minus the lowest.\"\n  ],\n  \"payout\": {\n    \"reference_stake\": 1000,\n    \"earn_up_to_exact\": \"2x\",\n    \"bullseye_band_exact\": \"within ±0.016%\",\n    \"partial_band_exact\": \"within ±0.05%\",\n    \"bullseye_displayed_coins\": 3000,\n    \"partial_displayed_coins\": 2000,\n    \"miss_displayed_coins\": 0,\n    \"working_bullseye_tolerance_bps\": \"1.6\",\n    \"working_partial_tolerance_bps\": \"5\",\n    \"conversion_basis\": \"1bp=0.01 percentage point. User screenshot confirms displayed percent bands and bps explanation. Treat as unit conversion for briefing; do not rewrite official raw text or claim empirically tested scoring.\"\n  },\n  \"bonus\": \"UNKNOWN\",\n  \"unknowns\": [\n    \"Whole-number input versus one-decimal resolution precision\",\n    \"Actual boundary/rounding implementation and revision/correction policy remain untested\"\n  ]\n}",
+        "provenance": {
+          "source": "Participant's open Chrome MarketMind tab; visible accessibility text and screenshots only",
+          "source_page": "https://jpmorgan.amplifyme.com/",
+          "overview_page": "https://jpmorgan.amplifyme.com/",
+          "access_date": "2026-10-13",
+          "timestamp_recorded_after_collection": "2026-10-13T11:44:03Z",
+          "timestamp_precision_note": "Individual question capture timestamps were not logged; this is the recorded timestamp after collection, not an invented exact per-question access time.",
+          "timezone": "Europe/London",
+          "official_source_hyperlinks": "UNKNOWN: question pages name authorities but exposed no resolution-source hyperlinks",
+          "scope": "Official UI transcription, not independent certification of published data or scoring implementation",
+          "user_screenshot": {
+            "original": "local-source",
+            "copy": "q04-user-screenshot.png",
+            "sha256": "4569c7408c8918f61595331950b76bc28d0d491b9113cdc523aa89229487bf21",
+            "purpose": "Q04 bps definition and payout display confirmation"
+          }
+        }
+      },
+      "unknowns": [
+        "Whole-number input versus one-decimal resolution precision",
+        "Actual boundary/rounding implementation and revision/correction policy remain untested"
+      ],
+      "bonus": "UNKNOWN",
+      "analysis_path": "questions/q04_treasury_yield_spread_range/analysis.md"
+    },
+    {
+      "question_id": "Q05",
+      "title": "Treasury General Account Wednesday balance",
+      "title_provenance": "Analytical title; official wording preserved below",
+      "wording": "Every Thursday the Federal Reserve publishes its weekly balance sheet, the H.4.1 release. One line is the US Treasury General Account, the government's main bank account at the Fed. What will the Treasury General Account balance be as of Wednesday, October 21, as published on Thursday, October 22?",
+      "analysis_category": "Treasury General Account Wednesday balance",
+      "analysis_category_provenance": "Analytical label",
+      "unit": "usd_billions",
+      "forecast_decimal_places": 0,
+      "resolution": {
+        "authority": "Federal Reserve H.4.1",
+        "definition": "Resolves on the \"U.S. Treasury, General Account\" Wednesday level in the H.4.1 release published October 22, in $ billions rounded to the nearest billion.",
+        "scheduled_at": "2026-10-22T16:30:00-04:00",
+        "scheduled_date": "2026-10-22",
+        "first_publication_only": null,
+        "publication_display_exact": "16:30 ET",
+        "observation_window": null,
+        "observation_date": "2026-10-21",
+        "observation_period": null
+      },
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "28",
+        "partial_tolerance": "50",
+        "bullseye_payout_at_reference_stake": 2500,
+        "partial_payout_at_reference_stake": 1750,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±28",
+        "partial_display_exact": "within ±50",
+        "unit_conversion_note": "Exact display retained; absolute unit-distance interpretation follows existing research convention"
+      },
+      "consensus_forecast_published": false,
+      "source": {
+        "document": "data/round_02/official-intake-reference.json",
+        "section": "Q05",
+        "full_transcription": "{\n  \"question_id\": \"Q05\",\n  \"wording\": \"Every Thursday the Federal Reserve publishes its weekly balance sheet, the H.4.1 release. One line is the US Treasury General Account, the government's main bank account at the Fed. What will the Treasury General Account balance be as of Wednesday, October 21, as published on Thursday, October 22?\",\n  \"input_exact\": \"Enter your prediction in $ billions to the nearest billion, e.g., 815\",\n  \"unit\": \"USD billions\",\n  \"forecast_decimal_places\": 0,\n  \"resolution_authority\": \"Federal Reserve H.4.1\",\n  \"resolution_exact\": \"Resolves on the \\\"U.S. Treasury, General Account\\\" Wednesday level in the H.4.1 release published October 22, in $ billions rounded to the nearest billion.\",\n  \"publication_display_exact\": \"16:30 ET\",\n  \"scheduled_at\": \"2026-10-22T16:30:00-04:00\",\n  \"observation_date\": \"2026-10-21\",\n  \"background_exact\": [\n    \"The Treasury General Account is the account from which the US government pays its bills and into which tax receipts and bond proceeds are deposited.\",\n    \"Its balance is published every Thursday at 16:30 ET in the Federal Reserve's H.4.1 statistical release, as of the previous Wednesday.\",\n    \"The balance rises when the Treasury takes in more than it spends and falls when it spends more than it takes in.\",\n    \"No consensus forecast is published for this figure.\"\n  ],\n  \"payout\": {\n    \"reference_stake\": 1000,\n    \"earn_up_to_exact\": \"1.5x\",\n    \"bullseye_band_exact\": \"within ±28\",\n    \"partial_band_exact\": \"within ±50\",\n    \"bullseye_displayed_coins\": 2500,\n    \"partial_displayed_coins\": 1750,\n    \"miss_displayed_coins\": 0\n  },\n  \"bonus\": \"UNKNOWN\",\n  \"unknowns\": [\n    \"Tie rounding and later correction policy not stated\"\n  ]\n}",
+        "provenance": {
+          "source": "Participant's open Chrome MarketMind tab; visible accessibility text and screenshots only",
+          "source_page": "https://jpmorgan.amplifyme.com/",
+          "overview_page": "https://jpmorgan.amplifyme.com/",
+          "access_date": "2026-10-13",
+          "timestamp_recorded_after_collection": "2026-10-13T11:44:03Z",
+          "timestamp_precision_note": "Individual question capture timestamps were not logged; this is the recorded timestamp after collection, not an invented exact per-question access time.",
+          "timezone": "Europe/London",
+          "official_source_hyperlinks": "UNKNOWN: question pages name authorities but exposed no resolution-source hyperlinks",
+          "scope": "Official UI transcription, not independent certification of published data or scoring implementation",
+          "user_screenshot": {
+            "original": "local-source",
+            "copy": "q04-user-screenshot.png",
+            "sha256": "4569c7408c8918f61595331950b76bc28d0d491b9113cdc523aa89229487bf21",
+            "purpose": "Q04 bps definition and payout display confirmation"
+          }
+        }
+      },
+      "unknowns": [
+        "Tie rounding and later correction policy not stated"
+      ],
+      "bonus": "UNKNOWN",
+      "analysis_path": "questions/q05_treasury_general_account/analysis.md"
+    },
+    {
+      "question_id": "Q06",
+      "title": "Fed opening inflation word count",
+      "title_provenance": "Analytical title; official wording preserved below",
+      "wording": "The Federal Reserve announces its policy decision on Wednesday, October 28, and the Chair reads a prepared statement to open the press conference. How many times will the word \"inflation\" appear in the Chair's opening statement, as published in the Fed's official transcript?",
+      "analysis_category": "Fed opening inflation word count",
+      "analysis_category_provenance": "Analytical label",
+      "unit": "occurrences",
+      "forecast_decimal_places": 0,
+      "resolution": {
+        "authority": "Federal Reserve official prepared opening statement/transcript",
+        "definition": "Resolves on the number of occurrences of the word \"inflation\" in the Chair's prepared opening statement for the October 28 press conference, as published by the Federal Reserve. Occurrences inside longer phrases (for example \"inflation expectations\") count; \"inflationary\" does not.",
+        "scheduled_at": "2026-10-28T14:30:00-04:00",
+        "scheduled_date": "2026-10-28",
+        "first_publication_only": null,
+        "publication_display_exact": "Press conference at 14:30 ET; opening statement published same day, complete transcript following",
+        "observation_window": null,
+        "observation_date": null,
+        "observation_period": null
+      },
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "0",
+        "partial_tolerance": "3",
+        "bullseye_payout_at_reference_stake": 3500,
+        "partial_payout_at_reference_stake": 2250,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±0",
+        "partial_display_exact": "within ±3",
+        "unit_conversion_note": "Exact display retained; absolute unit-distance interpretation follows existing research convention"
+      },
+      "consensus_forecast_published": false,
+      "source": {
+        "document": "data/round_02/official-intake-reference.json",
+        "section": "Q06",
+        "full_transcription": "{\n  \"question_id\": \"Q06\",\n  \"wording\": \"The Federal Reserve announces its policy decision on Wednesday, October 28, and the Chair reads a prepared statement to open the press conference. How many times will the word \\\"inflation\\\" appear in the Chair's opening statement, as published in the Fed's official transcript?\",\n  \"input_exact\": \"Enter your prediction as a whole number, e.g., 14\",\n  \"unit\": \"word occurrences\",\n  \"forecast_decimal_places\": 0,\n  \"resolution_authority\": \"Federal Reserve official prepared opening statement/transcript\",\n  \"resolution_exact\": \"Resolves on the number of occurrences of the word \\\"inflation\\\" in the Chair's prepared opening statement for the October 28 press conference, as published by the Federal Reserve. Occurrences inside longer phrases (for example \\\"inflation expectations\\\") count; \\\"inflationary\\\" does not.\",\n  \"publication_display_exact\": \"Press conference at 14:30 ET; opening statement published same day, complete transcript following\",\n  \"scheduled_at\": \"2026-10-28T14:30:00-04:00\",\n  \"scheduled_time_kind\": \"press conference start, not exact transcript publication time\",\n  \"background_exact\": [\n    \"The Federal Open Market Committee meets eight times a year to set US interest rates; the October meeting concludes on Wednesday, October 28.\",\n    \"The Chair holds a press conference at 14:30 ET, beginning with prepared remarks of around five to ten minutes before taking questions.\",\n    \"The Fed publishes the opening statement in full on its website the same day, with a complete transcript following.\",\n    \"Only the prepared opening statement counts, not the question-and-answer session.\"\n  ],\n  \"payout\": {\n    \"reference_stake\": 1000,\n    \"earn_up_to_exact\": \"2.5x\",\n    \"bullseye_band_exact\": \"within ±0\",\n    \"partial_band_exact\": \"within ±3\",\n    \"bullseye_displayed_coins\": 3500,\n    \"partial_displayed_coins\": 2250,\n    \"miss_displayed_coins\": 0\n  },\n  \"bonus\": \"UNKNOWN\",\n  \"unknowns\": [\n    \"Case, hyphenation, prepared text versus spoken transcript differences, corrections not fully specified\"\n  ]\n}",
+        "provenance": {
+          "source": "Participant's open Chrome MarketMind tab; visible accessibility text and screenshots only",
+          "source_page": "https://jpmorgan.amplifyme.com/",
+          "overview_page": "https://jpmorgan.amplifyme.com/",
+          "access_date": "2026-10-13",
+          "timestamp_recorded_after_collection": "2026-10-13T11:44:03Z",
+          "timestamp_precision_note": "Individual question capture timestamps were not logged; this is the recorded timestamp after collection, not an invented exact per-question access time.",
+          "timezone": "Europe/London",
+          "official_source_hyperlinks": "UNKNOWN: question pages name authorities but exposed no resolution-source hyperlinks",
+          "scope": "Official UI transcription, not independent certification of published data or scoring implementation",
+          "user_screenshot": {
+            "original": "local-source",
+            "copy": "q04-user-screenshot.png",
+            "sha256": "4569c7408c8918f61595331950b76bc28d0d491b9113cdc523aa89229487bf21",
+            "purpose": "Q04 bps definition and payout display confirmation"
+          }
+        }
+      },
+      "unknowns": [
+        "Case, hyphenation, prepared text versus spoken transcript differences, corrections not fully specified"
+      ],
+      "bonus": "UNKNOWN",
+      "analysis_path": "questions/q06_fed_inflation_word_count/analysis.md"
+    },
+    {
+      "question_id": "Q07",
+      "title": "Brazil presidential runoff attendance",
+      "title_provenance": "Analytical title; official wording preserved below",
+      "wording": "Brazil's presidential election goes to a second round on Sunday, October 25. Around 155 million Brazilians are registered to vote, and voting is compulsory for most adults. How many people will cast a vote in the second round of the presidential election, as reported by the Superior Electoral Court?",
+      "analysis_category": "Brazil presidential runoff attendance",
+      "analysis_category_provenance": "Analytical label",
+      "unit": "millions_of_voters",
+      "forecast_decimal_places": 2,
+      "resolution": {
+        "authority": "Superior Electoral Court (TSE)",
+        "definition": "Resolves on the total number of voters recorded by the TSE for the presidential second round on October 25, in millions to two decimal places.",
+        "scheduled_at": null,
+        "scheduled_date": null,
+        "first_publication_only": null,
+        "publication_display_exact": "election night as electronic count is completed; exact timestamp UNKNOWN",
+        "observation_window": null,
+        "observation_date": "2026-10-25",
+        "observation_period": null
+      },
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": ".8",
+        "partial_tolerance": "2.5",
+        "bullseye_payout_at_reference_stake": 3000,
+        "partial_payout_at_reference_stake": 2000,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±0.8",
+        "partial_display_exact": "within ±2.5",
+        "unit_conversion_note": "Exact display retained; absolute unit-distance interpretation follows existing research convention"
+      },
+      "consensus_forecast_published": false,
+      "source": {
+        "document": "data/round_02/official-intake-reference.json",
+        "section": "Q07",
+        "full_transcription": "{\n  \"question_id\": \"Q07\",\n  \"wording\": \"Brazil's presidential election goes to a second round on Sunday, October 25. Around 155 million Brazilians are registered to vote, and voting is compulsory for most adults. How many people will cast a vote in the second round of the presidential election, as reported by the Superior Electoral Court?\",\n  \"input_exact\": \"Enter your prediction in millions to two decimal places, e.g., 124.35\",\n  \"unit\": \"millions of voters\",\n  \"forecast_decimal_places\": 2,\n  \"resolution_authority\": \"Superior Electoral Court (TSE)\",\n  \"resolution_exact\": \"Resolves on the total number of voters recorded by the TSE for the presidential second round on October 25, in millions to two decimal places.\",\n  \"publication_display_exact\": \"election night as electronic count is completed; exact timestamp UNKNOWN\",\n  \"observation_date\": \"2026-10-25\",\n  \"background_exact\": [\n    \"Brazil elects its president by two rounds: if no candidate wins more than half of the valid votes in the first round, the top two meet in a runoff three weeks later.\",\n    \"Voting is compulsory for citizens aged 18 to 70 and optional for 16- and 17-year-olds and the over-70s; non-voters face a small fine.\",\n    \"The Superior Electoral Court (TSE) publishes turnout (\\\"comparecimento\\\") on election night as the electronic count is completed.\",\n    \"No consensus forecast is published for turnout.\"\n  ],\n  \"payout\": {\n    \"reference_stake\": 1000,\n    \"earn_up_to_exact\": \"2x\",\n    \"bullseye_band_exact\": \"within ±0.8\",\n    \"partial_band_exact\": \"within ±2.5\",\n    \"bullseye_displayed_coins\": 3000,\n    \"partial_displayed_coins\": 2000,\n    \"miss_displayed_coins\": 0\n  },\n  \"bonus\": \"UNKNOWN\",\n  \"unknowns\": [\n    \"Final versus election-night snapshot cutoff\",\n    \"Overseas electorate inclusion not explicitly spelled out\",\n    \"Actual electorate must be checked; approximate 155m is official question wording, not independently confirmed\"\n  ]\n}",
+        "provenance": {
+          "source": "Participant's open Chrome MarketMind tab; visible accessibility text and screenshots only",
+          "source_page": "https://jpmorgan.amplifyme.com/",
+          "overview_page": "https://jpmorgan.amplifyme.com/",
+          "access_date": "2026-10-13",
+          "timestamp_recorded_after_collection": "2026-10-13T11:44:03Z",
+          "timestamp_precision_note": "Individual question capture timestamps were not logged; this is the recorded timestamp after collection, not an invented exact per-question access time.",
+          "timezone": "Europe/London",
+          "official_source_hyperlinks": "UNKNOWN: question pages name authorities but exposed no resolution-source hyperlinks",
+          "scope": "Official UI transcription, not independent certification of published data or scoring implementation",
+          "user_screenshot": {
+            "original": "local-source",
+            "copy": "q04-user-screenshot.png",
+            "sha256": "4569c7408c8918f61595331950b76bc28d0d491b9113cdc523aa89229487bf21",
+            "purpose": "Q04 bps definition and payout display confirmation"
+          }
+        }
+      },
+      "unknowns": [
+        "Final versus election-night snapshot cutoff",
+        "Overseas electorate inclusion not explicitly spelled out",
+        "Actual electorate must be checked; approximate 155m is official question wording, not independently confirmed"
+      ],
+      "bonus": "UNKNOWN",
+      "analysis_path": "questions/q07_brazil_runoff_attendance/analysis.md"
+    },
+    {
+      "question_id": "Q08",
+      "title": "Tesla automotive regulatory credits",
+      "title_provenance": "Analytical title; official wording preserved below",
+      "wording": "Tesla reports third-quarter results on Wednesday, October 21. Part of its automotive revenue comes not from selling cars but from selling regulatory credits to other carmakers who need them to meet emissions rules. What will Tesla report as automotive regulatory credits revenue for Q3 2026, in $ millions?",
+      "analysis_category": "Tesla automotive regulatory credits",
+      "analysis_category_provenance": "Analytical label",
+      "unit": "usd_millions",
+      "forecast_decimal_places": 0,
+      "resolution": {
+        "authority": "Tesla Q3 shareholder update",
+        "definition": "Resolves on the \"Automotive regulatory credits\" revenue figure for Q3 2026 in Tesla's shareholder update published October 21, in $ millions.",
+        "scheduled_at": null,
+        "scheduled_date": null,
+        "first_publication_only": null,
+        "publication_display_exact": "after the US market close; exact timestamp UNKNOWN",
+        "observation_window": null,
+        "observation_date": null,
+        "observation_period": "Q3 2026"
+      },
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "31",
+        "partial_tolerance": "100",
+        "bullseye_payout_at_reference_stake": 3000,
+        "partial_payout_at_reference_stake": 2000,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±31",
+        "partial_display_exact": "within ±100",
+        "unit_conversion_note": "Exact display retained; absolute unit-distance interpretation follows existing research convention"
+      },
+      "consensus_forecast_published": false,
+      "source": {
+        "document": "data/round_02/official-intake-reference.json",
+        "section": "Q08",
+        "full_transcription": "{\n  \"question_id\": \"Q08\",\n  \"wording\": \"Tesla reports third-quarter results on Wednesday, October 21. Part of its automotive revenue comes not from selling cars but from selling regulatory credits to other carmakers who need them to meet emissions rules. What will Tesla report as automotive regulatory credits revenue for Q3 2026, in $ millions?\",\n  \"input_exact\": \"Enter your prediction in $ millions as a whole number, e.g., 430\",\n  \"unit\": \"USD millions\",\n  \"forecast_decimal_places\": 0,\n  \"resolution_authority\": \"Tesla Q3 shareholder update\",\n  \"resolution_exact\": \"Resolves on the \\\"Automotive regulatory credits\\\" revenue figure for Q3 2026 in Tesla's shareholder update published October 21, in $ millions.\",\n  \"publication_display_exact\": \"after the US market close; exact timestamp UNKNOWN\",\n  \"observation_period\": \"Q3 2026\",\n  \"background_exact\": [\n    \"Governments in the US, Europe and China require carmakers to meet emissions or zero-emission sales targets; those that fall short can buy credits from those that exceed them.\",\n    \"Tesla, selling only electric vehicles, earns credits it does not need and sells them; the revenue is close to pure profit.\",\n    \"Tesla reports this line, \\\"Automotive regulatory credits\\\", separately in the revenue table of its quarterly shareholder update, published after the US market close.\",\n    \"No consensus forecast is published for this line.\"\n  ],\n  \"payout\": {\n    \"reference_stake\": 1000,\n    \"earn_up_to_exact\": \"2x\",\n    \"bullseye_band_exact\": \"within ±31\",\n    \"partial_band_exact\": \"within ±100\",\n    \"bullseye_displayed_coins\": 3000,\n    \"partial_displayed_coins\": 2000,\n    \"miss_displayed_coins\": 0\n  },\n  \"bonus\": \"UNKNOWN\",\n  \"unknowns\": [\n    \"Later correction/revision policy not stated\"\n  ]\n}",
+        "provenance": {
+          "source": "Participant's open Chrome MarketMind tab; visible accessibility text and screenshots only",
+          "source_page": "https://jpmorgan.amplifyme.com/",
+          "overview_page": "https://jpmorgan.amplifyme.com/",
+          "access_date": "2026-10-13",
+          "timestamp_recorded_after_collection": "2026-10-13T11:44:03Z",
+          "timestamp_precision_note": "Individual question capture timestamps were not logged; this is the recorded timestamp after collection, not an invented exact per-question access time.",
+          "timezone": "Europe/London",
+          "official_source_hyperlinks": "UNKNOWN: question pages name authorities but exposed no resolution-source hyperlinks",
+          "scope": "Official UI transcription, not independent certification of published data or scoring implementation",
+          "user_screenshot": {
+            "original": "local-source",
+            "copy": "q04-user-screenshot.png",
+            "sha256": "4569c7408c8918f61595331950b76bc28d0d491b9113cdc523aa89229487bf21",
+            "purpose": "Q04 bps definition and payout display confirmation"
+          }
+        }
+      },
+      "unknowns": [
+        "Later correction/revision policy not stated"
+      ],
+      "bonus": "UNKNOWN",
+      "analysis_path": "questions/q08_tesla_regulatory_credits/analysis.md"
+    },
+    {
+      "question_id": "Q09",
+      "title": "Equal-weight G10 currency basket return",
+      "title_provenance": "Analytical title; official wording preserved below",
+      "wording": "The US dollar's strength is usually summarised by an index dominated by the euro. A broader view takes all nine other G10 currencies equally. Between 5pm New York on Friday, October 16 and 5pm New York on Friday, October 23, by what percentage will an equal-weighted basket of the euro, yen, pound, Swiss franc, Canadian dollar, Australian dollar, New Zealand dollar, Swedish krona and Norwegian krone move against the US dollar? A positive number means the dollar weakened.",
+      "analysis_category": "Equal-weight G10 currency basket return",
+      "analysis_category_provenance": "Analytical label",
+      "unit": "percentage_points",
+      "forecast_decimal_places": 2,
+      "resolution": {
+        "authority": "WM/Refinitiv 5pm New York closing spot rates",
+        "definition": "Resolves on WM/Refinitiv 5pm New York closing spot rates on October 16 and October 23. For each currency, the percentage change in its value against the dollar is calculated; the result is the simple average of the nine, to two decimal places, positive when the dollar weakens.",
+        "scheduled_at": null,
+        "scheduled_date": null,
+        "first_publication_only": null,
+        "publication_display_exact": null,
+        "observation_window": {
+          "start": "2026-10-16T17:00:00-04:00",
+          "end": "2026-10-23T17:00:00-04:00"
+        },
+        "observation_date": null,
+        "observation_period": null
+      },
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": ".26",
+        "partial_tolerance": ".45",
+        "bullseye_payout_at_reference_stake": 2500,
+        "partial_payout_at_reference_stake": 1750,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±0.26%",
+        "partial_display_exact": "within ±0.45%",
+        "unit_conversion_note": "Exact display retained; absolute unit-distance interpretation follows existing research convention"
+      },
+      "consensus_forecast_published": false,
+      "source": {
+        "document": "data/round_02/official-intake-reference.json",
+        "section": "Q09",
+        "full_transcription": "{\n  \"question_id\": \"Q09\",\n  \"wording\": \"The US dollar's strength is usually summarised by an index dominated by the euro. A broader view takes all nine other G10 currencies equally. Between 5pm New York on Friday, October 16 and 5pm New York on Friday, October 23, by what percentage will an equal-weighted basket of the euro, yen, pound, Swiss franc, Canadian dollar, Australian dollar, New Zealand dollar, Swedish krona and Norwegian krone move against the US dollar? A positive number means the dollar weakened.\",\n  \"input_exact\": \"Enter your prediction to two decimal places, e.g., 0.45 or -0.30\",\n  \"unit\": \"percent arithmetic average of nine currency returns\",\n  \"forecast_decimal_places\": 2,\n  \"resolution_authority\": \"WM/Refinitiv 5pm New York closing spot rates\",\n  \"resolution_exact\": \"Resolves on WM/Refinitiv 5pm New York closing spot rates on October 16 and October 23. For each currency, the percentage change in its value against the dollar is calculated; the result is the simple average of the nine, to two decimal places, positive when the dollar weakens.\",\n  \"observation_window\": {\n    \"start\": \"2026-10-16T17:00:00-04:00\",\n    \"end\": \"2026-10-23T17:00:00-04:00\"\n  },\n  \"background_exact\": [\n    \"The G10 currencies are the ten most traded in the world: the US dollar plus the nine listed in the question.\",\n    \"The currency market has no closing bell; by convention 5pm New York time marks the end of each trading day, and the WM/Refinitiv 5pm rate is the standard reference.\",\n    \"An equal-weighted basket gives each currency the same importance, unlike the dollar index, in which the euro alone is more than half the weight.\",\n    \"The answer is the simple average of the nine currencies' percentage changes against the dollar over the week.\"\n  ],\n  \"payout\": {\n    \"reference_stake\": 1000,\n    \"earn_up_to_exact\": \"1.5x\",\n    \"bullseye_band_exact\": \"within ±0.26%\",\n    \"partial_band_exact\": \"within ±0.45%\",\n    \"bullseye_displayed_coins\": 2500,\n    \"partial_displayed_coins\": 1750,\n    \"miss_displayed_coins\": 0\n  },\n  \"bonus\": \"UNKNOWN\",\n  \"unknowns\": [\n    \"Accessible exact fixing dataset and source link\",\n    \"Rate correction policy\",\n    \"Intermediate rounding convention not specified\"\n  ]\n}",
+        "provenance": {
+          "source": "Participant's open Chrome MarketMind tab; visible accessibility text and screenshots only",
+          "source_page": "https://jpmorgan.amplifyme.com/",
+          "overview_page": "https://jpmorgan.amplifyme.com/",
+          "access_date": "2026-10-13",
+          "timestamp_recorded_after_collection": "2026-10-13T11:44:03Z",
+          "timestamp_precision_note": "Individual question capture timestamps were not logged; this is the recorded timestamp after collection, not an invented exact per-question access time.",
+          "timezone": "Europe/London",
+          "official_source_hyperlinks": "UNKNOWN: question pages name authorities but exposed no resolution-source hyperlinks",
+          "scope": "Official UI transcription, not independent certification of published data or scoring implementation",
+          "user_screenshot": {
+            "original": "local-source",
+            "copy": "q04-user-screenshot.png",
+            "sha256": "4569c7408c8918f61595331950b76bc28d0d491b9113cdc523aa89229487bf21",
+            "purpose": "Q04 bps definition and payout display confirmation"
+          }
+        }
+      },
+      "unknowns": [
+        "Accessible exact fixing dataset and source link",
+        "Rate correction policy",
+        "Intermediate rounding convention not specified"
+      ],
+      "bonus": "UNKNOWN",
+      "analysis_path": "questions/q09_g10_currency_basket_return/analysis.md"
+    },
+    {
+      "question_id": "Q10",
+      "title": "First-published Red Book PDF pages",
+      "title_provenance": "Analytical title; official wording preserved below",
+      "wording": "On Wednesday, October 28, HM Treasury publishes the main Budget document, known as the \"Red Book\", alongside the Chancellor's speech. It sets out every policy decision, the costings and the fiscal tables. How many pages will the Autumn Budget 2026 Red Book run to, as published on gov.uk?",
+      "analysis_category": "First-published Red Book PDF pages",
+      "analysis_category_provenance": "Analytical label",
+      "unit": "pages",
+      "forecast_decimal_places": 0,
+      "resolution": {
+        "authority": "HM Treasury / gov.uk first-published main HC-numbered Budget PDF",
+        "definition": "Resolves on the total number of pages in the PDF of the main Autumn Budget 2026 document (the HC-numbered Treasury paper, not the OBR forecast or separate annexes) as first published on gov.uk on October 28.",
+        "scheduled_at": null,
+        "scheduled_date": "2026-10-28",
+        "first_publication_only": true,
+        "publication_display_exact": "at the moment the Chancellor sits down; exact timestamp UNKNOWN",
+        "observation_window": null,
+        "observation_date": null,
+        "observation_period": null
+      },
+      "payout": {
+        "reference_stake": 1000,
+        "bullseye_tolerance": "9",
+        "partial_tolerance": "15",
+        "bullseye_payout_at_reference_stake": 2500,
+        "partial_payout_at_reference_stake": 1750,
+        "miss_payout_at_reference_stake": 0,
+        "scaling_confirmed": false,
+        "scaling_rule": null,
+        "scaling_confirmation_source": null,
+        "payout_semantics": "unknown",
+        "semantics_confirmation_source": null,
+        "bullseye_display_exact": "within ±9",
+        "partial_display_exact": "within ±15",
+        "unit_conversion_note": "Exact display retained; absolute unit-distance interpretation follows existing research convention"
+      },
+      "consensus_forecast_published": false,
+      "source": {
+        "document": "data/round_02/official-intake-reference.json",
+        "section": "Q10",
+        "full_transcription": "{\n  \"question_id\": \"Q10\",\n  \"wording\": \"On Wednesday, October 28, HM Treasury publishes the main Budget document, known as the \\\"Red Book\\\", alongside the Chancellor's speech. It sets out every policy decision, the costings and the fiscal tables. How many pages will the Autumn Budget 2026 Red Book run to, as published on gov.uk?\",\n  \"input_exact\": \"Enter your prediction as a whole number of pages, e.g., 168\",\n  \"unit\": \"PDF pages\",\n  \"forecast_decimal_places\": 0,\n  \"resolution_authority\": \"HM Treasury / gov.uk first-published main HC-numbered Budget PDF\",\n  \"resolution_exact\": \"Resolves on the total number of pages in the PDF of the main Autumn Budget 2026 document (the HC-numbered Treasury paper, not the OBR forecast or separate annexes) as first published on gov.uk on October 28.\",\n  \"publication_display_exact\": \"at the moment the Chancellor sits down; exact timestamp UNKNOWN\",\n  \"scheduled_date\": \"2026-10-28\",\n  \"background_exact\": [\n    \"The Red Book is HM Treasury's official Budget document, presented to Parliament as a House of Commons paper and published on gov.uk at the moment the Chancellor sits down.\",\n    \"It contains the economic and fiscal summary, every policy decision with its costing, and the distributional analysis.\",\n    \"Its length varies from Budget to Budget with the number of measures announced.\",\n    \"The page count includes the cover, contents and any blank pages in the PDF.\"\n  ],\n  \"payout\": {\n    \"reference_stake\": 1000,\n    \"earn_up_to_exact\": \"1.5x\",\n    \"bullseye_band_exact\": \"within ±9\",\n    \"partial_band_exact\": \"within ±15\",\n    \"bullseye_displayed_coins\": 2500,\n    \"partial_displayed_coins\": 1750,\n    \"miss_displayed_coins\": 0\n  },\n  \"bonus\": \"UNKNOWN\",\n  \"unknowns\": [\n    \"Which PDF if web and print versions are simultaneously published\",\n    \"First-published PDF needs preservation to distinguish later replacements\"\n  ]\n}",
+        "provenance": {
+          "source": "Participant's open Chrome MarketMind tab; visible accessibility text and screenshots only",
+          "source_page": "https://jpmorgan.amplifyme.com/",
+          "overview_page": "https://jpmorgan.amplifyme.com/",
+          "access_date": "2026-10-13",
+          "timestamp_recorded_after_collection": "2026-10-13T11:44:03Z",
+          "timestamp_precision_note": "Individual question capture timestamps were not logged; this is the recorded timestamp after collection, not an invented exact per-question access time.",
+          "timezone": "Europe/London",
+          "official_source_hyperlinks": "UNKNOWN: question pages name authorities but exposed no resolution-source hyperlinks",
+          "scope": "Official UI transcription, not independent certification of published data or scoring implementation",
+          "user_screenshot": {
+            "original": "local-source",
+            "copy": "q04-user-screenshot.png",
+            "sha256": "4569c7408c8918f61595331950b76bc28d0d491b9113cdc523aa89229487bf21",
+            "purpose": "Q04 bps definition and payout display confirmation"
+          }
+        }
+      },
+      "unknowns": [
+        "Which PDF if web and print versions are simultaneously published",
+        "First-published PDF needs preservation to distinguish later replacements"
+      ],
+      "bonus": "UNKNOWN",
+      "analysis_path": "questions/q10_red_book_page_count/analysis.md"
+    }
+  ]
+}

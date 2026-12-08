@@ -1,0 +1,708 @@
+{
+  "round": 2,
+  "budget_coins": 10000,
+  "submitted_stakes": {
+    "Q01": 2500,
+    "Q02": 750,
+    "Q03": 250,
+    "Q04": 1750,
+    "Q05": 1250,
+    "Q06": 750,
+    "Q07": 1750,
+    "Q08": 500,
+    "Q09": 250,
+    "Q10": 250
+  },
+  "policy": "Saved scenarios retain their original model assumptions; submitted stakes record my final entries.",
+  "saved_scenarios": {
+    "round2_probability_review_20261014/allocation-comparison.json": {
+      "research_only": true,
+      "human_approved": false,
+      "selected_candidates": {
+        "Q01": {
+          "answer": "4.9",
+          "central": {
+            "answer": "4.9",
+            "p_bullseye": 0.6851428571432739,
+            "p_partial_only": 0.17792857142870783,
+            "p_miss": 0.13692857142801826,
+            "p_partial_or_better": 0.8630714285719817,
+            "p_outside_bullseye": 0.3148571428567261,
+            "expected_displayed_payout": 2024.2321428584235,
+            "displayed_payout_variance": 729533.3389646747,
+            "displayed_payout_sd": 854.1272381587387,
+            "profit_if_display_is_gross": 1024.2321428584235,
+            "profit_if_display_is_win_profit": 1887.3035714304053
+          },
+          "stress_lowest_ev": {
+            "answer": "4.9",
+            "p_bullseye": 0.5782547699858811,
+            "p_partial_only": 0.16549245819085134,
+            "p_miss": 0.25625277182326756,
+            "p_partial_or_better": 0.7437472281767324,
+            "p_outside_bullseye": 0.4217452300141189,
+            "expected_displayed_payout": 1735.2487267986926,
+            "displayed_payout_variance": 1109824.8217647555,
+            "displayed_payout_sd": 1053.4822360935923,
+            "profit_if_display_is_gross": 735.2487267986926,
+            "profit_if_display_is_win_profit": 1478.995954975425
+          },
+          "lowest_ev_model": "wide_measurement_risk"
+        },
+        "Q02": {
+          "answer": "4.4",
+          "central": {
+            "answer": "4.4",
+            "p_bullseye": 0.42265041739471326,
+            "p_partial_only": 0.21529550661682348,
+            "p_miss": 0.3620540759884633,
+            "p_partial_or_better": 0.6379459240115367,
+            "p_outside_bullseye": 0.5773495826052868,
+            "expected_displayed_payout": 1433.3931800662242,
+            "displayed_payout_variance": 1246291.5890706168,
+            "displayed_payout_sd": 1116.3743050924347,
+            "profit_if_display_is_gross": 433.3931800662242,
+            "profit_if_display_is_win_profit": 1071.339104077761
+          },
+          "stress_lowest_ev": {
+            "answer": "4.4",
+            "p_bullseye": 0.3181836479982656,
+            "p_partial_only": 0.17662910400346873,
+            "p_miss": 0.5051872479982656,
+            "p_partial_or_better": 0.49481275200173436,
+            "p_outside_bullseye": 0.6818163520017344,
+            "expected_displayed_payout": 1104.5600520017342,
+            "displayed_payout_variance": 1309521.522521709,
+            "displayed_payout_sd": 1144.3432712790814,
+            "profit_if_display_is_gross": 104.5600520017343,
+            "profit_if_display_is_win_profit": 599.3728040034687
+          },
+          "lowest_ev_model": "broader_kernels_and_tail_reserve"
+        },
+        "Q03": {
+          "answer": "17.0",
+          "central": {
+            "answer": "17.0",
+            "p_bullseye": 0.10008982483330872,
+            "p_partial_only": 0.46278854737841096,
+            "p_miss": 0.43712162778828034,
+            "p_partial_or_better": 0.5628783722117197,
+            "p_outside_bullseye": 0.8999101751666913,
+            "expected_displayed_payout": 1391.5886185180052,
+            "displayed_payout_variance": 1632448.4921223873,
+            "displayed_payout_sd": 1277.6730771689554,
+            "profit_if_display_is_gross": 391.58861851800515,
+            "profit_if_display_is_win_profit": 954.4669907297248
+          },
+          "stress_lowest_ev": {
+            "answer": "17.0",
+            "p_bullseye": 0.039957846741795304,
+            "p_partial_only": 0.2788416277730196,
+            "p_miss": 0.6812005254851852,
+            "p_partial_or_better": 0.3187994745148149,
+            "p_outside_bullseye": 0.9600421532582047,
+            "expected_displayed_payout": 767.2461260855777,
+            "displayed_payout_variance": 1312452.745194578,
+            "displayed_payout_sd": 1145.6232998654393,
+            "profit_if_display_is_gross": -232.75387391442237,
+            "profit_if_display_is_win_profit": 86.0456006003925
+          },
+          "lowest_ev_model": "buffer_restoration"
+        },
+        "Q04": {
+          "answer": "6",
+          "central": {
+            "answer": "6",
+            "p_bullseye": 0.25615079365079363,
+            "p_partial_only": 0.5535714285714286,
+            "p_miss": 0.19027777777777777,
+            "p_partial_or_better": 0.8097222222222222,
+            "p_outside_bullseye": 0.7438492063492064,
+            "expected_displayed_payout": 1875.595238095238,
+            "displayed_payout_variance": 1001785.3599773243,
+            "displayed_payout_sd": 1000.892281905163,
+            "profit_if_display_is_gross": 875.5952380952381,
+            "profit_if_display_is_win_profit": 1685.3174603174602
+          },
+          "stress_lowest_ev": {
+            "answer": "6",
+            "p_bullseye": 0.2427777777777779,
+            "p_partial_only": 0.4327777777777777,
+            "p_miss": 0.32444444444444437,
+            "p_partial_or_better": 0.6755555555555556,
+            "p_outside_bullseye": 0.7572222222222221,
+            "expected_displayed_payout": 1593.8888888888891,
+            "displayed_payout_variance": 1375629.3209876544,
+            "displayed_payout_sd": 1172.8722526292684,
+            "profit_if_display_is_gross": 593.8888888888891,
+            "profit_if_display_is_win_profit": 1269.4444444444448
+          },
+          "lowest_ev_model": "recent10_only_plus_tail"
+        },
+        "Q05": {
+          "answer": "946",
+          "central": {
+            "answer": "946",
+            "p_bullseye": 0.5769029531155426,
+            "p_partial_only": 0.19734330790338103,
+            "p_miss": 0.22575373898107634,
+            "p_partial_or_better": 0.7742462610189237,
+            "p_outside_bullseye": 0.4230970468844574,
+            "expected_displayed_payout": 1787.6081716197734,
+            "displayed_payout_variance": 1014464.3621844567,
+            "displayed_payout_sd": 1007.2062163154359,
+            "profit_if_display_is_gross": 787.6081716197733,
+            "profit_if_display_is_win_profit": 1561.854432638697
+          },
+          "stress_lowest_ev": {
+            "answer": "946",
+            "p_bullseye": 0.17977819148777688,
+            "p_partial_only": 0.1951321298804303,
+            "p_miss": 0.6250896786317929,
+            "p_partial_or_better": 0.3749103213682072,
+            "p_outside_bullseye": 0.8202218085122231,
+            "expected_displayed_payout": 790.9267060101952,
+            "displayed_payout_variance": 1095640.7902772855,
+            "displayed_payout_sd": 1046.7286134797719,
+            "profit_if_display_is_gross": -209.0732939898048,
+            "profit_if_display_is_win_profit": 165.83702737840238
+          },
+          "lowest_ev_model": "persistence_empirical_only"
+        },
+        "Q06": {
+          "answer": "7",
+          "central": {
+            "answer": "7",
+            "p_bullseye": 0.12365274603385568,
+            "p_partial_only": 0.5599115755980018,
+            "p_miss": 0.3164356783681426,
+            "p_partial_or_better": 0.6835643216318574,
+            "p_outside_bullseye": 0.8763472539661443,
+            "expected_displayed_payout": 1692.5856562139988,
+            "displayed_payout_variance": 1484452.286758243,
+            "displayed_payout_sd": 1218.3810105046134,
+            "profit_if_display_is_gross": 692.5856562139987,
+            "profit_if_display_is_win_profit": 1376.1499778458563
+          },
+          "stress_lowest_ev": {
+            "answer": "7",
+            "p_bullseye": 0.09186872393081404,
+            "p_partial_only": 0.4605561723888878,
+            "p_miss": 0.4475751036802982,
+            "p_partial_or_better": 0.5524248963197018,
+            "p_outside_bullseye": 0.908131276069186,
+            "expected_displayed_payout": 1357.7919216328467,
+            "displayed_payout_variance": 1613358.588419798,
+            "displayed_payout_sd": 1270.1805337902947,
+            "profit_if_display_is_gross": 357.79192163284665,
+            "profit_if_display_is_win_profit": 910.2168179525485
+          },
+          "lowest_ev_model": "wide_parameter_and_unknown_counts"
+        },
+        "Q07": {
+          "answer": "125.10",
+          "central": {
+            "answer": "125.10",
+            "p_bullseye": 0.34155140608252776,
+            "p_partial_only": 0.4693211828999532,
+            "p_miss": 0.18912741101751904,
+            "p_partial_or_better": 0.8108725889824809,
+            "p_outside_bullseye": 0.6584485939174722,
+            "expected_displayed_payout": 1963.2965840474897,
+            "displayed_payout_variance": 1096713.9094100208,
+            "displayed_payout_sd": 1047.241094213754,
+            "profit_if_display_is_gross": 963.2965840474897,
+            "profit_if_display_is_win_profit": 1774.1691730299706
+          },
+          "stress_lowest_ev": {
+            "answer": "125.10",
+            "p_bullseye": 0.24894561573252832,
+            "p_partial_only": 0.3819142861383221,
+            "p_miss": 0.36914009812914955,
+            "p_partial_or_better": 0.6308599018708504,
+            "p_outside_bullseye": 0.7510543842674717,
+            "expected_displayed_payout": 1510.665419474229,
+            "displayed_payout_variance": 1486057.6765507946,
+            "displayed_payout_sd": 1219.0396533955713,
+            "profit_if_display_is_gross": 510.66541947422917,
+            "profit_if_display_is_win_profit": 1141.5253213450796
+          },
+          "lowest_ev_model": "wide_tail"
+        },
+        "Q08": {
+          "answer": "145",
+          "central": {
+            "answer": "145",
+            "p_bullseye": 0.2421837670477656,
+            "p_partial_only": 0.375208270916218,
+            "p_miss": 0.38260796203601644,
+            "p_partial_or_better": 0.6173920379639836,
+            "p_outside_bullseye": 0.7578162329522344,
+            "expected_displayed_payout": 1476.9678429757328,
+            "displayed_payout_variance": 1499052.9779103736,
+            "displayed_payout_sd": 1224.3581902002263,
+            "profit_if_display_is_gross": 476.9678429757327,
+            "profit_if_display_is_win_profit": 1094.3598809397163
+          },
+          "stress_lowest_ev": {
+            "answer": "145",
+            "p_bullseye": 0.19381559804502632,
+            "p_partial_only": 0.3090106057330006,
+            "p_miss": 0.49717379622197305,
+            "p_partial_or_better": 0.5028262037780269,
+            "p_outside_bullseye": 0.8061844019549737,
+            "expected_displayed_payout": 1199.4680056010802,
+            "displayed_payout_variance": 1541659.3088766064,
+            "displayed_payout_sd": 1241.6357392071986,
+            "profit_if_display_is_gross": 199.4680056010802,
+            "profit_if_display_is_win_profit": 702.2942093791072
+          },
+          "lowest_ev_model": "timing_rebound_heavier"
+        },
+        "Q09": {
+          "answer": "-0.25",
+          "central": {
+            "answer": "-0.25",
+            "p_bullseye": 0.1953318858560794,
+            "p_partial_only": 0.15285359801488835,
+            "p_miss": 0.6518145161290323,
+            "p_partial_or_better": 0.34818548387096776,
+            "p_outside_bullseye": 0.8046681141439206,
+            "expected_displayed_payout": 755.8235111662531,
+            "displayed_payout_variance": 1117669.2504894086,
+            "displayed_payout_sd": 1057.1987752969678,
+            "profit_if_display_is_gross": -244.17648883374687,
+            "profit_if_display_is_win_profit": 104.00899503722087
+          },
+          "stress_lowest_ev": {
+            "answer": "-0.25",
+            "p_bullseye": 0.13516077336641852,
+            "p_partial_only": 0.11718103804797356,
+            "p_miss": 0.747658188585608,
+            "p_partial_or_better": 0.25234181141439205,
+            "p_outside_bullseye": 0.8648392266335815,
+            "expected_displayed_payout": 542.96875,
+            "displayed_payout_variance": 908806.6990854723,
+            "displayed_payout_sd": 953.3135366108426,
+            "profit_if_display_is_gross": -457.03125,
+            "profit_if_display_is_win_profit": -204.68943858560792
+          },
+          "lowest_ev_model": "volatility135"
+        },
+        "Q10": {
+          "answer": "163",
+          "central": {
+            "answer": "163",
+            "p_bullseye": 0.31691672657599107,
+            "p_partial_only": 0.17288992228597133,
+            "p_miss": 0.5101933511380375,
+            "p_partial_or_better": 0.4898066488619624,
+            "p_outside_bullseye": 0.6830832734240089,
+            "expected_displayed_payout": 1094.8491804404275,
+            "displayed_payout_variance": 1311510.2001896556,
+            "displayed_payout_sd": 1145.2118582121195,
+            "profit_if_display_is_gross": 94.84918044042755,
+            "profit_if_display_is_win_profit": 584.65582930239
+          },
+          "stress_lowest_ev": {
+            "answer": "163",
+            "p_bullseye": 0.22257801531693983,
+            "p_partial_only": 0.12452567435198433,
+            "p_miss": 0.6528963103310759,
+            "p_partial_or_better": 0.34710368966892413,
+            "p_outside_bullseye": 0.7774219846830602,
+            "expected_displayed_payout": 774.3649684083222,
+            "displayed_payout_variance": 1172831.3691358042,
+            "displayed_payout_sd": 1082.9733926259703,
+            "profit_if_display_is_gross": -225.63503159167786,
+            "profit_if_display_is_win_profit": 121.4686580772463
+          },
+          "lowest_ev_model": "compact_heavy"
+        }
+      },
+      "plans": [
+        {
+          "name": "return_and_risk_balanced",
+          "stakes": {
+            "Q01": 2500,
+            "Q02": 750,
+            "Q03": 250,
+            "Q04": 1500,
+            "Q05": 1750,
+            "Q06": 750,
+            "Q07": 1500,
+            "Q08": 500,
+            "Q09": 250,
+            "Q10": 250
+          },
+          "central_independent": {
+            "expected_displayed_payout": 17840.765766923963,
+            "profit_if_display_is_gross": 7840.765766923963,
+            "p_displayed_return_below10000": 0.03241657015437011,
+            "payout_variance": 14552662.254897062,
+            "dependence_assumption": "independent scoring events",
+            "planning_assumptions": [
+              "proportional payouts at other stakes",
+              "display is total returned coins",
+              "zero bonus value"
+            ]
+          },
+          "all_question_stress_independent": {
+            "expected_displayed_payout": 13346.717959209203,
+            "profit_if_display_is_gross": 3346.7179592092034,
+            "p_displayed_return_below10000": 0.22234374369931106,
+            "payout_variance": 18972266.36617766,
+            "dependence_assumption": "independent scoring events",
+            "planning_assumptions": [
+              "proportional payouts at other stakes",
+              "display is total returned coins",
+              "zero bonus value"
+            ]
+          },
+          "central_macro_alignment": {
+            "expected_displayed_payout": 17840.76576692396,
+            "profit_if_display_is_gross": 7840.76576692396,
+            "p_displayed_return_below10000": 0.1464047258517133,
+            "payout_variance": 34837697.15195416,
+            "dependence_assumption": "shared adverse rank:Q01,Q02,Q03,Q04,Q06,Q09",
+            "planning_assumptions": [
+              "proportional payouts at other stakes",
+              "display is total returned coins",
+              "zero bonus value"
+            ]
+          },
+          "all_stress_all_alignment": {
+            "expected_displayed_payout": 13346.717959209202,
+            "profit_if_display_is_gross": 3346.7179592092016,
+            "p_displayed_return_below10000": 0.36914009812914955,
+            "payout_variance": 102454144.92723008,
+            "dependence_assumption": "shared adverse rank:Q01,Q02,Q03,Q04,Q05,Q06,Q07,Q08,Q09,Q10",
+            "planning_assumptions": [
+              "proportional payouts at other stakes",
+              "display is total returned coins",
+              "zero bonus value"
+            ]
+          }
+        },
+        {
+          "name": "more_diversified",
+          "stakes": {
+            "Q01": 2000,
+            "Q02": 1000,
+            "Q03": 250,
+            "Q04": 1500,
+            "Q05": 1500,
+            "Q06": 1000,
+            "Q07": 1750,
+            "Q08": 500,
+            "Q09": 250,
+            "Q10": 250
+          },
+          "central_independent": {
+            "expected_displayed_payout": 17654.066507671734,
+            "profit_if_display_is_gross": 7654.066507671734,
+            "p_displayed_return_below10000": 0.03031876046613287,
+            "payout_variance": 14172740.445022441,
+            "dependence_assumption": "independent scoring events",
+            "planning_assumptions": [
+              "proportional payouts at other stakes",
+              "display is total returned coins",
+              "zero bonus value"
+            ]
+          },
+          "all_question_stress_independent": {
+            "expected_displayed_payout": 13274.61626758451,
+            "profit_if_display_is_gross": 3274.61626758451,
+            "p_displayed_return_below10000": 0.2199762723600007,
+            "payout_variance": 18071134.285841096,
+            "dependence_assumption": "independent scoring events",
+            "planning_assumptions": [
+              "proportional payouts at other stakes",
+              "display is total returned coins",
+              "zero bonus value"
+            ]
+          },
+          "central_macro_alignment": {
+            "expected_displayed_payout": 17654.06650767173,
+            "profit_if_display_is_gross": 7654.0665076717305,
+            "p_displayed_return_below10000": 0.14579089232745615,
+            "payout_variance": 36390982.292060025,
+            "dependence_assumption": "shared adverse rank:Q01,Q02,Q03,Q04,Q06,Q09",
+            "planning_assumptions": [
+              "proportional payouts at other stakes",
+              "display is total returned coins",
+              "zero bonus value"
+            ]
+          },
+          "all_stress_all_alignment": {
+            "expected_displayed_payout": 13274.616267584508,
+            "profit_if_display_is_gross": 3274.616267584508,
+            "p_displayed_return_below10000": 0.36914009812914955,
+            "payout_variance": 105816247.04333152,
+            "dependence_assumption": "shared adverse rank:Q01,Q02,Q03,Q04,Q05,Q06,Q07,Q08,Q09,Q10",
+            "planning_assumptions": [
+              "proportional payouts at other stakes",
+              "display is total returned coins",
+              "zero bonus value"
+            ]
+          }
+        },
+        {
+          "name": "less_cash_model_exposure",
+          "stakes": {
+            "Q01": 2500,
+            "Q02": 750,
+            "Q03": 250,
+            "Q04": 1750,
+            "Q05": 1250,
+            "Q06": 750,
+            "Q07": 1750,
+            "Q08": 500,
+            "Q09": 250,
+            "Q10": 250
+          },
+          "central_independent": {
+            "expected_displayed_payout": 17906.684636649756,
+            "profit_if_display_is_gross": 7906.684636649756,
+            "p_displayed_return_below10000": 0.032090447236134315,
+            "payout_variance": 14735996.367997594,
+            "dependence_assumption": "independent scoring events",
+            "planning_assumptions": [
+              "proportional payouts at other stakes",
+              "display is total returned coins",
+              "zero bonus value"
+            ]
+          },
+          "all_question_stress_independent": {
+            "expected_displayed_payout": 13727.393183294884,
+            "profit_if_display_is_gross": 3727.393183294884,
+            "p_displayed_return_below10000": 0.20334427860550935,
+            "payout_variance": 19653925.86626172,
+            "dependence_assumption": "independent scoring events",
+            "planning_assumptions": [
+              "proportional payouts at other stakes",
+              "display is total returned coins",
+              "zero bonus value"
+            ]
+          },
+          "central_macro_alignment": {
+            "expected_displayed_payout": 17906.684636649756,
+            "profit_if_display_is_gross": 7906.684636649756,
+            "p_displayed_return_below10000": 0.15155509563418668,
+            "payout_variance": 36758363.51845265,
+            "dependence_assumption": "shared adverse rank:Q01,Q02,Q03,Q04,Q06,Q09",
+            "planning_assumptions": [
+              "proportional payouts at other stakes",
+              "display is total returned coins",
+              "zero bonus value"
+            ]
+          },
+          "all_stress_all_alignment": {
+            "expected_displayed_payout": 13727.393183294884,
+            "profit_if_display_is_gross": 3727.393183294884,
+            "p_displayed_return_below10000": 0.36914009812914955,
+            "payout_variance": 105131274.16991112,
+            "dependence_assumption": "shared adverse rank:Q01,Q02,Q03,Q04,Q05,Q06,Q07,Q08,Q09,Q10",
+            "planning_assumptions": [
+              "proportional payouts at other stakes",
+              "display is total returned coins",
+              "zero bonus value"
+            ]
+          }
+        }
+      ],
+      "note": "Explicit plans; no optimizer or numerical writer. Stress choices include model diagnostics, not equally likely joint states. Portfolio probabilities depend on stated dependence/scaling/gross assumptions."
+    },
+    "round2_implementation_20261014/final-allocation-comparison.json": [
+      {
+        "all_question_stress_independent": {
+          "dependence_assumption": "independent scoring events",
+          "expected_displayed_payout": 13822.38433346821,
+          "p_displayed_return_below10000": 0.19740053500295443,
+          "payout_variance": 19590539.855295226,
+          "planning_assumptions": [
+            "proportional payouts at other stakes",
+            "display is total returned coins",
+            "zero bonus value"
+          ],
+          "profit_if_display_is_gross": 3822.3843334682097
+        },
+        "all_stress_all_alignment": {
+          "dependence_assumption": "shared adverse rank:Q01,Q02,Q03,Q04,Q05,Q06,Q07,Q08,Q09,Q10",
+          "expected_displayed_payout": 13822.38433346821,
+          "p_displayed_return_below10000": 0.36914009812914955,
+          "payout_variance": 108297658.09299564,
+          "planning_assumptions": [
+            "proportional payouts at other stakes",
+            "display is total returned coins",
+            "zero bonus value"
+          ],
+          "profit_if_display_is_gross": 3822.3843334682097
+        },
+        "central_independent": {
+          "dependence_assumption": "independent scoring events",
+          "expected_displayed_payout": 17913.550971880708,
+          "p_displayed_return_below10000": 0.031019854164285335,
+          "payout_variance": 14423507.179749085,
+          "planning_assumptions": [
+            "proportional payouts at other stakes",
+            "display is total returned coins",
+            "zero bonus value"
+          ],
+          "profit_if_display_is_gross": 7913.550971880708
+        },
+        "central_macro_alignment": {
+          "dependence_assumption": "shared adverse rank:Q01,Q02,Q03,Q04,Q06,Q09",
+          "expected_displayed_payout": 17913.550971880708,
+          "p_displayed_return_below10000": 0.14501995467678191,
+          "payout_variance": 34708542.07680619,
+          "planning_assumptions": [
+            "proportional payouts at other stakes",
+            "display is total returned coins",
+            "zero bonus value"
+          ],
+          "profit_if_display_is_gross": 7913.550971880708
+        },
+        "name": "return_and_risk_balanced",
+        "stakes": {
+          "Q01": 2500,
+          "Q02": 750,
+          "Q03": 250,
+          "Q04": 1500,
+          "Q05": 1750,
+          "Q06": 750,
+          "Q07": 1500,
+          "Q08": 500,
+          "Q09": 250,
+          "Q10": 250
+        }
+      },
+      {
+        "all_question_stress_independent": {
+          "dependence_assumption": "independent scoring events",
+          "expected_displayed_payout": 13682.330302663659,
+          "p_displayed_return_below10000": 0.19699088109001256,
+          "payout_variance": 18525376.03294788,
+          "planning_assumptions": [
+            "proportional payouts at other stakes",
+            "display is total returned coins",
+            "zero bonus value"
+          ],
+          "profit_if_display_is_gross": 3682.3303026636586
+        },
+        "all_stress_all_alignment": {
+          "dependence_assumption": "shared adverse rank:Q01,Q02,Q03,Q04,Q05,Q06,Q07,Q08,Q09,Q10",
+          "expected_displayed_payout": 13682.330302663659,
+          "p_displayed_return_below10000": 0.36914009812914955,
+          "payout_variance": 110941351.02326111,
+          "planning_assumptions": [
+            "proportional payouts at other stakes",
+            "display is total returned coins",
+            "zero bonus value"
+          ],
+          "profit_if_display_is_gross": 3682.3303026636586
+        },
+        "central_independent": {
+          "dependence_assumption": "independent scoring events",
+          "expected_displayed_payout": 17716.45382620609,
+          "p_displayed_return_below10000": 0.029119664131448605,
+          "payout_variance": 14077851.002056582,
+          "planning_assumptions": [
+            "proportional payouts at other stakes",
+            "display is total returned coins",
+            "zero bonus value"
+          ],
+          "profit_if_display_is_gross": 7716.453826206089
+        },
+        "central_macro_alignment": {
+          "dependence_assumption": "shared adverse rank:Q01,Q02,Q03,Q04,Q06,Q09",
+          "expected_displayed_payout": 17716.453826206085,
+          "p_displayed_return_below10000": 0.1442819316353058,
+          "payout_variance": 36296092.84909416,
+          "planning_assumptions": [
+            "proportional payouts at other stakes",
+            "display is total returned coins",
+            "zero bonus value"
+          ],
+          "profit_if_display_is_gross": 7716.453826206085
+        },
+        "name": "more_diversified",
+        "stakes": {
+          "Q01": 2000,
+          "Q02": 1000,
+          "Q03": 250,
+          "Q04": 1500,
+          "Q05": 1500,
+          "Q06": 1000,
+          "Q07": 1750,
+          "Q08": 500,
+          "Q09": 250,
+          "Q10": 250
+        }
+      },
+      {
+        "all_question_stress_independent": {
+          "dependence_assumption": "independent scoring events",
+          "expected_displayed_payout": 14067.154879194175,
+          "p_displayed_return_below10000": 0.18583952080521127,
+          "payout_variance": 19969371.523974765,
+          "planning_assumptions": [
+            "proportional payouts at other stakes",
+            "display is total returned coins",
+            "zero bonus value"
+          ],
+          "profit_if_display_is_gross": 4067.154879194175
+        },
+        "all_stress_all_alignment": {
+          "dependence_assumption": "shared adverse rank:Q01,Q02,Q03,Q04,Q05,Q06,Q07,Q08,Q09,Q10",
+          "expected_displayed_payout": 14067.154879194175,
+          "p_displayed_return_below10000": 0.36914009812914955,
+          "payout_variance": 109393106.24194904,
+          "planning_assumptions": [
+            "proportional payouts at other stakes",
+            "display is total returned coins",
+            "zero bonus value"
+          ],
+          "profit_if_display_is_gross": 4067.154879194175
+        },
+        "central_independent": {
+          "dependence_assumption": "independent scoring events",
+          "expected_displayed_payout": 17958.67406876172,
+          "p_displayed_return_below10000": 0.031150353599139462,
+          "payout_variance": 14670100.921493525,
+          "planning_assumptions": [
+            "proportional payouts at other stakes",
+            "display is total returned coins",
+            "zero bonus value"
+          ],
+          "profit_if_display_is_gross": 7958.67406876172
+        },
+        "central_macro_alignment": {
+          "dependence_assumption": "shared adverse rank:Q01,Q02,Q03,Q04,Q06,Q09",
+          "expected_displayed_payout": 17958.674068761717,
+          "p_displayed_return_below10000": 0.15058572011971239,
+          "payout_variance": 36692468.07194858,
+          "planning_assumptions": [
+            "proportional payouts at other stakes",
+            "display is total returned coins",
+            "zero bonus value"
+          ],
+          "profit_if_display_is_gross": 7958.674068761717
+        },
+        "name": "less_cash_model_exposure",
+        "stakes": {
+          "Q01": 2500,
+          "Q02": 750,
+          "Q03": 250,
+          "Q04": 1750,
+          "Q05": 1250,
+          "Q06": 750,
+          "Q07": 1750,
+          "Q08": 500,
+          "Q09": 250,
+          "Q10": 250
+        }
+      }
+    ]
+  }
+}

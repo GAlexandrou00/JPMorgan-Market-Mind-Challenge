@@ -1,0 +1,259 @@
+{
+  "round": 1,
+  "question_id": "Q03",
+  "versions": {
+    "desktop_20261007_v1": {
+      "answer": "12.5",
+      "probabilities": {
+        "bullseye": "0.29",
+        "partial_only": "0.44",
+        "miss": "0.27"
+      },
+      "law": {
+        "type": "discrete",
+        "nodes": [
+          {
+            "value": "12.1",
+            "weight": "0.01"
+          },
+          {
+            "value": "14.1",
+            "weight": "0.03"
+          },
+          {
+            "value": "16.1",
+            "weight": "0.01"
+          },
+          {
+            "value": "10.9",
+            "weight": "0.01"
+          },
+          {
+            "value": "12.9",
+            "weight": "0.03"
+          },
+          {
+            "value": "14.9",
+            "weight": "0.01"
+          },
+          {
+            "value": "8.2",
+            "weight": "0.01"
+          },
+          {
+            "value": "10.2",
+            "weight": "0.03"
+          },
+          {
+            "value": "12.2",
+            "weight": "0.01"
+          },
+          {
+            "value": "7.2",
+            "weight": "0.01"
+          },
+          {
+            "value": "9.2",
+            "weight": "0.03"
+          },
+          {
+            "value": "11.2",
+            "weight": "0.01"
+          },
+          {
+            "value": "10.8",
+            "weight": "0.01"
+          },
+          {
+            "value": "12.8",
+            "weight": "0.03"
+          },
+          {
+            "value": "14.8",
+            "weight": "0.01"
+          },
+          {
+            "value": "8.9",
+            "weight": "0.01"
+          },
+          {
+            "value": "10.9",
+            "weight": "0.03"
+          },
+          {
+            "value": "12.9",
+            "weight": "0.01"
+          },
+          {
+            "value": "11.9",
+            "weight": "0.01"
+          },
+          {
+            "value": "13.9",
+            "weight": "0.03"
+          },
+          {
+            "value": "15.9",
+            "weight": "0.01"
+          },
+          {
+            "value": "13.5",
+            "weight": "0.01"
+          },
+          {
+            "value": "15.5",
+            "weight": "0.03"
+          },
+          {
+            "value": "17.5",
+            "weight": "0.01"
+          },
+          {
+            "value": "18.2",
+            "weight": "0.01"
+          },
+          {
+            "value": "20.2",
+            "weight": "0.03"
+          },
+          {
+            "value": "22.2",
+            "weight": "0.01"
+          },
+          {
+            "value": "9.7",
+            "weight": "0.01"
+          },
+          {
+            "value": "11.7",
+            "weight": "0.03"
+          },
+          {
+            "value": "13.7",
+            "weight": "0.01"
+          },
+          {
+            "value": "10.4",
+            "weight": "0.01"
+          },
+          {
+            "value": "12.4",
+            "weight": "0.03"
+          },
+          {
+            "value": "14.4",
+            "weight": "0.01"
+          },
+          {
+            "value": "8.9",
+            "weight": "0.01"
+          },
+          {
+            "value": "10.9",
+            "weight": "0.03"
+          },
+          {
+            "value": "12.9",
+            "weight": "0.01"
+          },
+          {
+            "value": "7.8",
+            "weight": "0.01"
+          },
+          {
+            "value": "9.8",
+            "weight": "0.03"
+          },
+          {
+            "value": "11.8",
+            "weight": "0.01"
+          },
+          {
+            "value": "9.9",
+            "weight": "0.01"
+          },
+          {
+            "value": "11.9",
+            "weight": "0.03"
+          },
+          {
+            "value": "13.9",
+            "weight": "0.01"
+          },
+          {
+            "value": "9.9",
+            "weight": "0.01"
+          },
+          {
+            "value": "11.9",
+            "weight": "0.03"
+          },
+          {
+            "value": "13.9",
+            "weight": "0.01"
+          },
+          {
+            "value": "11.3",
+            "weight": "0.01"
+          },
+          {
+            "value": "13.3",
+            "weight": "0.03"
+          },
+          {
+            "value": "15.3",
+            "weight": "0.01"
+          },
+          {
+            "value": "11.8",
+            "weight": "0.01"
+          },
+          {
+            "value": "13.8",
+            "weight": "0.03"
+          },
+          {
+            "value": "15.8",
+            "weight": "0.01"
+          },
+          {
+            "value": "6.0",
+            "weight": "0.01"
+          },
+          {
+            "value": "8.0",
+            "weight": "0.03"
+          },
+          {
+            "value": "10.0",
+            "weight": "0.01"
+          },
+          {
+            "value": "19.1",
+            "weight": "0.01"
+          },
+          {
+            "value": "21.1",
+            "weight": "0.03"
+          },
+          {
+            "value": "23.1",
+            "weight": "0.01"
+          },
+          {
+            "value": "12.5",
+            "weight": "0.01"
+          },
+          {
+            "value": "14.5",
+            "weight": "0.03"
+          },
+          {
+            "value": "16.5",
+            "weight": "0.01"
+          }
+        ]
+      }
+    }
+  }
+}
